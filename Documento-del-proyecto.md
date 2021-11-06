@@ -76,8 +76,8 @@ d
 ### Proceso definido para las entregas
 ### Política de nombrado e identificación de los entregables
 
-### **Ejercicio de propuesta de cambio**
+## **Ejercicio de propuesta de cambio**
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
-### **Conclusiones y trabajo futuro**
+## **Conclusiones y trabajo futuro**
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
