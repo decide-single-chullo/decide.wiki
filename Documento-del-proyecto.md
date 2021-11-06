@@ -12,8 +12,8 @@ Tenga en cuenta los siguientes comentarios generales:
 
 * Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo markdown
 
-#**Apartados del documento**
+# **Apartados del documento**
 El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
 
-##**Indicadores del proyecto**
+## **Indicadores del proyecto**
 (debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
