@@ -28,9 +28,9 @@
 * Fecha 30/10/2021
 * Asistentes: Baños González, Alejandro, Bueno Gómez, Manuel, González Boza, Enrique, Muñoz Navarro, Juan Luis y Santos Ortiz, Pablo
 * Acuerdos tomados:
-> ** Acuerdo 2020-01-01: Realización del acta fundacional del equipo
-> ** Acuerdo 2020-01-02: Aclaración de las normas con las que se regirá el grupo
-> ** Acuerdo 2020-01-03: Discusión de la gestión de conflictos y de las sanciones o medidas a tomar.
-> ** Acuerdo 2020-01-04: Planificación para el milestone M1 y discusión sobre la interpretación el Pliego de Condiciones
+   * Acuerdo 2020-01-01: Realización del acta fundacional del equipo
+   * Acuerdo 2020-01-02: Aclaración de las normas con las que se regirá el grupo
+   * Acuerdo 2020-01-03: Discusión de la gestión de conflictos y de las sanciones o medidas a tomar.
+   * Acuerdo 2020-01-04: Planificación para el milestone M1 y discusión sobre la interpretación el Pliego de Condiciones
 
 ## ACTA 2021-02
