@@ -53,7 +53,7 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 * Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
    * Título: nombre de la tarea (si es una incidencia comenzará por incidencia)
    * Personas asignadas
-   * Etiquetas
+   * Etiquetas: una definirá el tipo de issue (feature, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
    * Proyecto
 Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
 
