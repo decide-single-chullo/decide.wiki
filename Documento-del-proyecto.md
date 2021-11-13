@@ -72,7 +72,10 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 * Heroku: Herramienta de despliegue de nuestra aplicación.
 
 ## **4. Entorno de desarrollo (800 palabras aproximadamente)**
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+
+Todos los miembros del equipo comparten entorno de desarrollo:
+Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando ambos la versión 3.8.5 de Python y Visual Studio Code para programar.
+
 
 ## **5. Gestión de incidencias**
 -
