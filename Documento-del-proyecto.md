@@ -74,7 +74,31 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 ## **4. Entorno de desarrollo (800 palabras aproximadamente)**
 
 Todos los miembros del equipo comparten entorno de desarrollo:
-Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando ambos la versión 3.8.5 de Python y Visual Studio Code para programar.
+
+* Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando ambos la versión 3.8.5 de Python y Visual Studio Code para programar.
+
+A continuación, se exponen los pasos que se deben seguir para la instalación del sistema y desplegarlo en nuestra máquina local:
+
+Para realizar estos pasos, es necesario tener instalado git, postgres, Python 3.6.9 y tener un archivo local_settings.py.
+
+* Primero, para obtener el proyecto en nuestro equipo hacemos git clone https://github.com/decide-single-chullo/decide.git
+* Luego, en la misma carpeta en la que tengamos el repositorio, hacemos python3 -m venv nombredelentorno para crear nuestro entorno virtual. Hacemos source nombredelentorno/bin/activate/ para abrir el entorno virtual.
+* Dentro del entorno, hacemos cd decide y ejecutamos el comando pip install -r requirements.txt para tener las dependencias.
+* Creamos nuestra base de datos en postgres con los siguientes comandos:
+  * sudo su – postgres, para abrir postgres.
+  * psql -c "create user decide with password 'complexpassword'", para crear nuestro usuario.
+  * psql -c "create database decidedb owner decide", para crear la base de datos asociada a nuestro usuario.
+  * exit, para salir de postgres.
+* Ahora, haremos cd decide para entrar en la carpeta decide donde se encuentra el archivo manage.py y una vez dentro hacemos:
+  * ./manage.py migrate, para realizar las migraciones necesarias a nuestra base de datos.
+  * ./manage.py createsuperuser, que iniciará el proceso para crearnos un superusuario en la aplicación y poder acceder a la parte de administración de django. Rellenamos los campos que nos pide.
+  * ./manage.py runserver para lanzar la aplicación, a la cual podremos acceder en http://localhost:8000, y ya tendríamos corriendo decide, solo haría falta ejecutar este comando cada vez que queramos arrancar la aplicación.
+
+Por último, para el que solo quisiera desplegar decide en su máquina y no quiera tocar nada del código, puede optar por usar Docker y seguir los siguientes pasos:
+
+* git clone https://github.com/decide-single-chullo/decide.git para obtener el proyecto.
+* Luego, cd decide y entramos en la carpeta docker con cd Docker
+* Por último, dentro de la carpeta hacemos docker-compose up
 
 
 ## **5. Gestión de incidencias**
