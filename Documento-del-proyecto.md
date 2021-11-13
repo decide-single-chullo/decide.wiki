@@ -42,7 +42,32 @@ Al tratarse de un proyecto de tipo 'single', no procede.
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
 ## **3. Visión global del proceso de desarrollo (1.500 palabras aproximadamente)**
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
+En esta sección se explicarán los procesos que se han seguido durante el desarrollo del proyecto.
+
+La herramienta de gestión principal del proyecto será Github. Al tratarse se un proyecto single tendremos un repositorio general como grupo.
+
+Durante el desarrollo, existen distintas fases y metodologías a seguir (como hacer eventos que se repiten a lo largo del desarrollo):
+
+* Reuniones: Principalmente sesiones online a través de discord. Se repartirán las tareas, atenderán los ruegos y peticiones de los miembros y se trataran temas referentes al proyecto.
+
+* Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
+   * Título: nombre de la tarea (si es una incidencia comenzará por incidencia)
+   * Personas asignadas
+   * Etiquetas
+   * Proyecto
+Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
+
+* Política de ramas: Utilizaremos el sistema que conocemos bien llamado GitFlow. Con esta metodología, crearemos una rama "develop" a partir de "master". La rama master contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama "feature" a partir de "develop" y cuando esté finializada se incorporará de nuevo a "develop". Siempre que haya que solucionar algun bug se creará una rama "fix" a partir de "develop".
+
+* Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la issue. Para subir las nuevas funcionalidades, se utilizará la política de commits.
+
+* Pull Request: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una pull request con los cambios. Los nuevos cambios irán a la rama develop y será revisada por otra pareja para aceptarse o rechazarse.
+
+* Travis: no procede por ahora
+
+* Codacy: Se utilizará para realizar un análisis del código para buscar la máxima calidad y evitar posibles problemas de seguridad y bad smells.
+
+* Heroku: Herramienta de despliegue de nuestra aplicación.
 
 ## **4. Entorno de desarrollo (800 palabras aproximadamente)**
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
