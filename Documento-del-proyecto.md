@@ -52,14 +52,14 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 
 * Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
    * Título: nombre de la tarea (si es una incidencia comenzará por incidencia)
-   * Personas asignadas
+   * Personas asignadas: Un desarrollador y una persona encargada de revisar y
    * Etiquetas: una definirá el tipo de issue (feature, configuration, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
    * Proyecto
 
   Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será * * 
   revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
 
-* Política de ramas: Utilizaremos el sistema que conocemos bien llamado GitFlow. Con esta metodología, crearemos una rama "develop" a partir de "master". La rama master contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama "feature" a partir de "develop" y cuando esté finializada se incorporará de nuevo a "develop". Siempre que haya que solucionar algun bug se creará una rama "fix" a partir de "develop".
+* Política de ramas: Utilizaremos el sistema que conocemos llamado GitFlow. Con esta metodología, crearemos una rama "develop" a partir de "master". La rama master contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama "feature" a partir de "develop" y cuando esté finializada se incorporará de nuevo a "develop". Siempre que haya que solucionar algun bug se creará una rama "fix" a partir de "develop".
 
 * Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la issue. Para subir las nuevas funcionalidades, se utilizará la política de commits.
 
@@ -70,6 +70,8 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 * Codacy: Se utilizará para realizar un análisis del código para buscar la máxima calidad y evitar posibles problemas de seguridad y bad smells.
 
 * Heroku: Herramienta de despliegue de nuestra aplicación.
+
+* Clockify: Herramienta de gestión y control del tiempo invertido en tareas. Para contabilizar el tiempo de desarrollo en una issue, se creará una tarea en el proyecto en cuestión con el nombre "Issue #XX desarrollo" y en el caso de contabilizar el tiempo de revisión, será "Issue #XX revisión", siendo XX el código de la issue en cuestión.
 
 ## **4. Entorno de desarrollo (800 palabras aproximadamente)**
 
@@ -103,9 +105,11 @@ Por último, para el que solo quisiera desplegar decide en su máquina y no quie
 
 ## **5. Gestión de incidencias**
 
-Tras identificarse una incidencia, se añadirá al proyecto del repositorio de Github para que esté gestionada en el tablero Kanbam (columna "To Do" nada más crearse). Tras ser asignada a un miembro, este pasará a completar información sobre la misma y a moverla a la columna "In progress" en el momento en el que empiece a trabajar en ella. Cuando esté terminada y en la columna "Done", el revisor de la incidencia será el responsable de verificar que está resuelta, mergear los cambios y cerrar la issue. Si hubiera algún problema (como detectarse que no está resuelta correctamente), se volvería a mover a "In progress".
+Tras identificarse una incidencia, se añadirá al proyecto del repositorio de Github para que esté gestionada en el tablero Kanban (columna "To Do" nada más crearse). Tras ser asignada a un miembro, este pasará a completar información sobre la misma y a moverla a la columna "In progress" en el momento en el que empiece a trabajar en ella. Cuando esté terminada y en la columna "Done", el revisor de la incidencia será el responsable de verificar que está resuelta, mergear los cambios y cerrar la issue. Si hubiera algún problema (como detectarse que no está resuelta correctamente), se volvería a mover a "In progress".
 
-La incidencia tendrá un título corto y representativo, una persona asignada para solucionar la incidencia y otra para su revisión, una descripción detallada de lo que hay que hacer e información sobre la incidencia (relevante) y por último, etiqueta de tipo y prioridad.
+El identificador principal de cada issue será el número identificativo que le da Github (#XX), siendo XX este número en cuestión.
+
+La incidencia tendrá un título corto y representativo, tendrá una persona asignada para solucionar la incidencia y otra para su revisión, una descripción detallada de lo que hay que hacer e información sobre la incidencia (relevante) y por último, etiqueta de tipo y prioridad.
 
 Nuestro equipo ha distinguido los siguientes tipos:
 
@@ -116,21 +120,60 @@ Nuestro equipo ha distinguido los siguientes tipos:
 * deployment
 * high/medium/low priority
 
+Según que etiqueta contenga la incidencia, se definen los tipos:
+
+* Para las issues de **Documentation**: Son aquellas en las que se requiere la redacción de algún tipo de documento que luego debe ser añadido al proyecto. Su título será el nombre del documento o apartado dentro de la wiki a desarrollar. No requieren creación de rama y pueden ser autoasignables. Todas estas tareas serán revisadas en común, en la revisión final de la wiki del repositorio.
+
+* Para las issues de **Bug**: aquellas relacionadas con la resolución de algún fallo de nuestro sistema. Si alguien observa un problema, debe redactar él mismo una incidencia en la que lo explique. Esta incidencia, en caso de tratarse de un fallo, contará de un título descriptivo que indique brevemente dónde está el fallo y luego en la descripción de la misma se explicará más detalladamente cuál es el problema, los pasos que hay que seguir para replicarlo y opcionalmente una imagen que lo muestre. Si se tratara de un comportamiento no deseado, simplemente se indicará qué es lo que está mal y el comportamiento que se desea obtener. En ambos casos, el título sería del estilo “Incidencia: título descriptivo”.
+
+* Para las issues de **Feature**: se produce un incremento en la funcionalidad del sistema. En este caso, el título sería de la forma “Título descriptivo”, y la descripción contendría un breve resumen de lo que hay que hacer y los roles asignados, como se explicaba más arriba.
+
+* Para las issues de **Configuration**: se configuran y modifican elementos que no suponen un incremento de la funcionalidad como tal, pero que nos permite hacer cosas como desplegar la aplicación en Docker. La creación de este tipo de incidencias sería igual a las de la etiqueta Feature.
+
+* Para las issues de **Deployment**: son aquellas relacionadas con el despliegue de la página en la web, en nuestro caso en una app de Heroku. La creación de este tipo de incidencias también sigue el mismo procedimiento que las incidencias con la etiqueta Feature. 
+
 
 ## **6. Gestión del código fuente**
-d
 
 ### **6.1 Estructura de la organización**
-f
+Trabajaremos en nuestro repositorio de grupo al ser un proyecto de tipo single. Aquí iremos subiendo los cambios y gestionando las incidencias y cambios que surjan.
 
 ### **6.2 Política de ramas**
-f
+
+En nuestro repositorio, estamos usando una política de ramas basada en GitFlow puesto que ya estamos habituados a ellas de asignaturas previas y consideramos que nos facilita la gestión de las ramas y optimiza el flujo de trabajo.
+
+Por tanto, podemos distinguir dos ramas principales:
+
+* Master: versión en producción, todo lo que se suba a esta rama tiene que estar preparado y revisado correctamente.
+* Develop: rama en la cual se introducen las nuevas funcionalidades y se desarrollarán futuras versiones principales del proyecto.
+
+**Ramas para features:**
+* Se crea una rama desde develop. El nombre será "feature/XX" siendo XX el identificador de la issue asociada a la feature.
+
+**Ramas para bugs durante la fase de implementación:**
+* Para esto, deberemos crear una incidencia como se indicó anteriormente. Una vez que un miembro del equipo sea asignado a su resolución, deberá crearse una rama de fix desde develop que se llamará fix/nombre, donde nombre sea un resumen en dos o tres palabras del fallo que se va solucionar.
+
+**Ramas para bugs durante la fase de producción:**
+* Se debe crear una rama hotfix desde la rama master. El nombre sera hotfix/X.Y.Z, donde "X.Y.Z" será la versión de master en ese momento. Es importante destacar que esta rama debe mergearse a master y a develop, puesto que ambas contendrán el bug.
 
 ### **6.3 Commits**
-f
+
+Se va a definir una política sencilla para proceder en caso de realizar commits:
+
+* Tipo: feature, fix, docs, refactor y test.
+* Asunto: tras el tipo correspondiente. Breve descripción del commit.
+* Cuerpo: descripción de lo realizado en el commit. Se menciona la issue asociada al commit.  
+
 
 ### **6.4 Pull requests**
-f
+
+Cada desarrollador tendrá una pareja a la que revisará los pull requests que haga y se encargará de hacer el merge una vez compruebe que todo está correcto, y viceversa.
+
+Las parejas son:
+
+* Enrique González y Alejandro Baños.
+* Manuel Bueno y Juan Luis Muñoz.
+* Pablo Santos y José Martin.
 
 ## **7. Gestión de la construcción e integración continua**
 d
