@@ -34,3 +34,9 @@
    * Acuerdo 2021-01-04: Planificación para el milestone M1 y discusión sobre la interpretación el Pliego de Condiciones
 
 ## ACTA 2021-02
+
+* Fecha 13/11/2021
+* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, Pablo Santos Ortiz y José Martin Sánchez
+* Acuerdos tomados:
+   * Acuerdo 2021-02-01: Reparto de tareas de los incrementos del proyecto
+   * Acuerdo 2021-02-02: Aclaración de procesos de trabajo a seguir durante el desarrollo.
