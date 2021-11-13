@@ -53,7 +53,7 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 * Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
    * Título: nombre de la tarea (si es una incidencia comenzará por incidencia)
    * Personas asignadas
-   * Etiquetas: una definirá el tipo de issue (feature, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
+   * Etiquetas: una definirá el tipo de issue (feature, configuration, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
    * Proyecto
 
   Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será * * 
@@ -102,7 +102,20 @@ Por último, para el que solo quisiera desplegar decide en su máquina y no quie
 
 
 ## **5. Gestión de incidencias**
--
+
+Tras identificarse una incidencia, se añadirá al proyecto del repositorio de Github para que esté gestionada en el tablero Kanbam (columna "To Do" nada más crearse). Tras ser asignada a un miembro, este pasará a completar información sobre la misma y a moverla a la columna "In progress" en el momento en el que empiece a trabajar en ella. Cuando esté terminada y en la columna "Done", el revisor de la incidencia será el responsable de verificar que está resuelta, mergear los cambios y cerrar la issue. Si hubiera algún problema (como detectarse que no está resuelta correctamente), se volvería a mover a "In progress".
+
+La incidencia tendrá un título corto y representativo, una persona asignada para solucionar la incidencia y otra para su revisión, una descripción detallada de lo que hay que hacer e información sobre la incidencia (relevante) y por último, etiqueta de tipo y prioridad.
+
+Nuestro equipo ha distinguido los siguientes tipos:
+
+* documentation
+* bug
+* feature
+* configuration
+* deployment
+* high/medium/low priority
+
 
 ## **6. Gestión del código fuente**
 d
