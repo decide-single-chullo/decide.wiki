@@ -161,7 +161,7 @@ Por tanto, podemos distinguir dos ramas principales:
 Se va a definir una política sencilla para proceder en caso de realizar commits:
 
 * Tipo: feature, fix, docs, refactor y test.
-* Asunto: tras el tipo correspondiente. Breve descripción del commit.
+* Asunto: tras el tipo correspondiente, una breve descripción del commit. Ej: feature:Se ha añadido el borrado de X.
 * Cuerpo: descripción de lo realizado en el commit. Se menciona la issue asociada al commit.  
 
 
