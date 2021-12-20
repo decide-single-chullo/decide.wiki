@@ -151,7 +151,7 @@ La incidencia tendrá una **plantilla** (ejemplo para una feature):
 
 * Descripción: Detallando lo que hay que hacer e información sobre la incidencia (relevante) y por último, 
 
-* etiqueta de tipo y prioridad.
+* Etiqueta: indicando el tipo de issue y prioridad de la misma.
 
 Nuestro equipo ha distinguido los siguientes tipos:
 
