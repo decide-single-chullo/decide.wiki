@@ -206,6 +206,11 @@ Se va a definir una política sencilla para proceder en caso de realizar commits
 * Asunto: tras el tipo correspondiente, una breve descripción del commit. Ej: feature:Se ha añadido el borrado de X.
 * Cuerpo: descripción de lo realizado en el commit. Se menciona la issue asociada al commit.  
 
+A continuación un ejemplo de un commit realizado correctamente:
+
+
+
+
 
 ### **6.4 Pull requests**
 
