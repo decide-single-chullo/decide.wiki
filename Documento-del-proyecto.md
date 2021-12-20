@@ -181,11 +181,6 @@ d
 ## **8. Gestión de liberaciones, despliegue y entregas**
 d
 
-### Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-### Proceso definido para el despliegue
-### Proceso definido para las entregas
-### Política de nombrado e identificación de los entregables
-
 ## **Ejercicio de propuesta de cambio**
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
