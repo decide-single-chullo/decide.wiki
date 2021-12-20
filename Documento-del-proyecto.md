@@ -95,7 +95,7 @@ Todos los miembros del equipo comparten entorno de desarrollo:
 
 A continuación, se exponen los pasos que se deben seguir para la instalación del sistema y desplegarlo en nuestra máquina local:
 
-*Para realizar estos pasos, es necesario tener instalado git, postgres, Python, entorno virtual y librerias y tener un archivo local_settings.py.
+* Para realizar estos pasos, es necesario tener instalado git, postgres, Python, entorno virtual y librerias y tener un archivo local_settings.py.
 
   * sudo apt-get update
   * sudo apt-get install python3 python3-venv python3-pip postgresql libpq-dev                      
@@ -104,22 +104,22 @@ A continuación, se exponen los pasos que se deben seguir para la instalación d
 * Luego, en la misma carpeta en la que tengamos el repositorio, hacemos python3 -m venv nombredelentorno para crear nuestro entorno virtual. Hacemos source nombredelentorno/bin/activate/ para abrir el entorno virtual.
 * Dentro del entorno, hacemos cd decide y ejecutamos el comando pip install wheel y después pip install -r requirements.txt para tener las dependencias instaladas.
 * Las dependencias dentro de requirements.txt son las siguientes:
-  *Django==2.0
-  *pycryptodome==3.6.6
-  *djangorestframework==3.7.7
-  *django-cors-headers==2.1.0
-  *requests==2.18.4
-  *django-filter==1.1.0
-  *psycopg2==2.8.4
-  *django-rest-swagger==2.2.0
-  *coverage==4.5.2
-  *django-nose==1.4.6
-  *jsonnet==0.12.1
-  *django-heroku
-  *gunicorn
+  * Django==2.0
+  * pycryptodome==3.6.6
+  * djangorestframework==3.7.7
+  * django-cors-headers==2.1.0
+  * requests==2.18.4
+  * django-filter==1.1.0
+  * psycopg2==2.8.4
+  * django-rest-swagger==2.2.0
+  * coverage==4.5.2
+  * django-nose==1.4.6
+  * jsonnet==0.12.1
+  * django-heroku
+  * gunicorn
 
 Estas dependencias nos permiten tanto desplegar en local como ser capaces de desplegar en Heroku. Además de estas nombradas, se necesitan otras herramientas para pruebas, virtualización,... entre otras cosas. Estas son:
-*Locust, Selenium, Chromium y su chromedriver, Docker y sus dependencias, Vagrant y Ansible
+* Locust, Selenium, Chromium y su chromedriver, Docker y sus dependencias, Vagrant y Ansible
 
 * Creamos nuestra base de datos en postgres con los siguientes comandos:
   * sudo su – postgres, para abrir postgres.
