@@ -144,7 +144,14 @@ Tras identificarse una incidencia, se añadirá al proyecto del repositorio de G
 
 El identificador principal de cada issue será el número identificativo que le da Github (#XX), siendo XX este número en cuestión.
 
-La incidencia tendrá un título corto y representativo, tendrá una persona asignada para solucionar la incidencia y otra para su revisión, una descripción detallada de lo que hay que hacer e información sobre la incidencia (relevante) y por último, etiqueta de tipo y prioridad.
+La incidencia tendrá una **plantilla** (ejemplo para una feature):
+* Título: Implementar la creación de votaciones con más de una pregunta.
+
+* Asignados: Una persona asignada para solucionar la incidencia y otra para su posterior revisión. En las incidencias 
+
+* Descripción: Detallando lo que hay que hacer e información sobre la incidencia (relevante) y por último, 
+
+* etiqueta de tipo y prioridad.
 
 Nuestro equipo ha distinguido los siguientes tipos:
 
