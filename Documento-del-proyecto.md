@@ -45,33 +45,47 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 En esta sección se explicarán los procesos que se han seguido durante el desarrollo del proyecto.
 
 La herramienta de gestión principal del proyecto será Github. Al tratarse se un proyecto single tendremos un repositorio general como grupo.
+Para poder realizar nuestras tareas durante el proceso de desarrollo del proyecto se ha creado nuestro repositorio de grupo a partir del que nos aporta la asignatura como proyecto base "Decide"
 
 Durante el desarrollo, existen distintas fases y metodologías a seguir (como hacer eventos que se repiten a lo largo del desarrollo):
 
 * Reuniones: Principalmente sesiones online a través de discord. Se repartirán las tareas, atenderán los ruegos y peticiones de los miembros y se trataran temas referentes al proyecto.
 
 * Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
-   * Título: nombre de la tarea (si es una incidencia comenzará por incidencia)
-   * Personas asignadas: Un desarrollador y una persona encargada de revisar y
+   * Título: nombre de la tarea. Si es una nueva feature, empezará por Implementar..., si es una incidencia, comenzará por Incidencia:
+   * Personas asignadas: Un desarrollador y una persona encargada de revisar la pull request que genere la task cuando esté lista.
    * Etiquetas: una definirá el tipo de issue (feature, configuration, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
-   * Proyecto
+   * Proyecto: El proyecto será uno único durante toda la linea de tiempo de desarrollo del proyecto.
+   * Milestone: Relacionará la tarea con un milestone próximo para el cual deberá estar la tarea realizada.
 
   Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será * * 
   revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
 
 * Política de ramas: Utilizaremos el sistema que conocemos llamado GitFlow. Con esta metodología, crearemos una rama "develop" a partir de "master". La rama master contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama "feature" a partir de "develop" y cuando esté finializada se incorporará de nuevo a "develop". Siempre que haya que solucionar algun bug se creará una rama "fix" a partir de "develop".
 
-* Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la issue. Para subir las nuevas funcionalidades, se utilizará la política de commits.
+* Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la issue (EJ: para la issue de feature #18 -> feature/18). Para subir las nuevas funcionalidades, se utilizará la política de commits descrita en esta documentación.
 
 * Pull Request: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una pull request con los cambios. Los nuevos cambios irán a la rama develop y será revisada por otra pareja para aceptarse o rechazarse.
 
 * Travis: no procede por ahora
 
-* Codacy: Se utilizará para realizar un análisis del código para buscar la máxima calidad y evitar posibles problemas de seguridad y bad smells.
+* Codacy: Se utilizará para realizar un análisis del código para buscar la máxima calidad y encontrar posibles problemas de seguridad y bad smells a corregir.
 
-* Heroku: Herramienta de despliegue de nuestra aplicación.
+* Heroku: Mediante esta herramienta vamos a ser capaces de desplegar nuestra aplicación de manera remota, ya que al tratarse de un servicio de computación en la nube nos permitirá realizar un alojamiento de la aplicación que estamos desarrollando.
 
 * Clockify: Herramienta de gestión y control del tiempo invertido en tareas. Para contabilizar el tiempo de desarrollo en una issue, se creará una tarea en el proyecto en cuestión con el nombre "Issue #XX desarrollo" y en el caso de contabilizar el tiempo de revisión, será "Issue #XX revisión", siendo XX el código de la issue en cuestión.
+
+Como ejemplo, se sugiere una incidencia generada debido a cambios en otras features de compañeros, y habría que añadir por ejemplo, nuevos atributos en algún modelo:
+
+Creamos la issue atendiendo al apartado que explica la Gestión de Incidencias. Esta issue se completará añadiendo una persona encargada y otra revisora, así como sus etiquetas correspondientes. Después, la issue se pasará a “To Do” cuando se empiece a abordar y se resolverá creando la rama “fix” tal y como se explica en el apartado Gestión del código fuente. El desarrollador trabajará en local y una vez haya finalizado realizará el commit siguiendo las pautas comentadas a modo de plantilla en el apartado de Gestión del código fuente y se subirán los cambios a la rama correspondiente, asociando la issue en el mensaje de commit junto a una breve explicación.
+
+Una vez hecho el push y observado que los cambios están presentes en la rama, se debe realizar la pull request a develop, donde el compañero asignado para revisión deberá realizar esta revisión para poder después aceptar o rechazar los cambios sugeridos en la pull request. Si se acepta, se mergeará la rama a develop y si se rechaza, se continuará desarrollando en la rama hasta resolverse las incidencias.
+
+A continuación de aceptarse la pull request, la issue pasará a la columna "Done", y se cerrará.
+
+Tras haberse implementado los cambios en develop, se realizará un análisis de integración con la herramienta vista en prácticas "GitHub Actions", donde se comprobarán errores previos a la integración con master.
+
+Por último, en master se volverán a realizar pruebas de cobertura y se tendrá configurado el despliegue automático con Heroku, para que cuando todo termine sin errores se despliegue correctamente.
 
 ## **4. Entorno de desarrollo (800 palabras aproximadamente)**
 
