@@ -41,7 +41,7 @@ Al tratarse de un proyecto de tipo 'single', no procede.
 ## **2. Descripción del sistema (1.500 palabras aproximadamente)**
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
-## **3. Visión global del proceso de desarrollo (1.500 palabras aproximadamente)**
+## **3. Visión global del proceso de desarrollo**
 En esta sección se explicarán los procesos que se han seguido durante el desarrollo del proyecto.
 
 La herramienta de gestión principal del proyecto será Github. Al tratarse se un proyecto single tendremos un repositorio general como grupo.
