@@ -149,7 +149,7 @@ La incidencia tendrá una **plantilla** (ejemplo para una feature):
 
 * **Asignados**: Una persona asignada para solucionar la incidencia y otra para su posterior revisión. En las incidencias 
 
-* **Descripción**: Detallando lo que hay que hacer e información sobre la incidencia (relevante) y la issue# 
+* **Descripción**: Detallando lo que hay que hacer e información sobre la issue (relevante). Si fuese una incidencia, se debe especificar mucho más sobre el bug a fixear, como por ejemplo, la manera de replicarlo y una posible solución propuesta si se tiene a modo de pista.
 
 * **Etiqueta**: indicando el tipo de issue y prioridad de la misma.
 
