@@ -1,7 +1,7 @@
 # decide-single-chullo
 
 * Grupo 1 y 3 de teoría
-* Curso escolar: 2020/2021
+* Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del equipo
