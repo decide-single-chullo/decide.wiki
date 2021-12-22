@@ -52,8 +52,8 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 * Reuniones: Principalmente sesiones online a través de discord. Se repartirán las tareas, atenderán los ruegos y peticiones de los miembros y se trataran temas referentes al proyecto.
 
 * Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
-   * Título: nombre de la tarea. Si es una nueva feature, empezará por Implementar..., si es una incidencia, comenzará por Incidencia:
-   * Personas asignadas: Un desarrollador y una persona encargada de revisar la pull request que genere la task cuando esté lista.
+   * Título: nombre de la tarea. Si es una nueva feature, empezará por "Implementar...", si es una incidencia, comenzará por "Incidencia:"
+   * Personas asignadas: Un desarrollador y una persona encargada de revisar la pull request que cierre la task cuando esté lista.
    * Etiquetas: una definirá el tipo de issue (feature, configuration, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
    * Proyecto: El proyecto será uno único durante toda la linea de tiempo de desarrollo del proyecto.
    * Milestone: Relacionará la tarea con un milestone próximo para el cual deberá estar la tarea realizada.
@@ -147,7 +147,7 @@ El identificador principal de cada issue será el número identificativo que le 
 La incidencia tendrá una **plantilla** (ejemplo para una feature):
 * **Título**: Implementar la creación de votaciones con más de una pregunta.
 
-* **Asignados**: Una persona asignada para solucionar la incidencia y otra para su posterior revisión. En las incidencias 
+* **Asignados**: Una persona asignada para solucionar la incidencia y otra para su posterior revisión. 
 
 * **Descripción**: Detallando lo que hay que hacer e información sobre la issue (relevante). 
 
@@ -219,7 +219,7 @@ Se va a definir una política sencilla para proceder en caso de realizar commits
 A continuación un ejemplo de un commit realizado correctamente:
 
 
-
+**FOTO POR ADJUNTAR**
 
 
 ### **6.4 Pull requests**
@@ -231,6 +231,14 @@ Las parejas son:
 * Enrique González y Alejandro Baños.
 * Manuel Bueno y Juan Luis Muñoz.
 * Pablo Santos y José Martin.
+
+El proceso definido para la revisión de una tarea que esté lista para ser revisada será el siguiente.
+
+* El desarrollador pasará la tarea a la columna "Done".
+* El desarrollador creará la Pull Request de la rama en cuestión a mergear.
+* El revisor desplegará el sistema en su máquina y probará su implementación.
+* Si no encuentra ningún problema comentará la PR y la aprobará dando por cerrada la PR y mergeandose. También cerrará la Issue.
+* Si encuentra algún problema lo comentará en los comentarios y rechazará el mergeo, devolviendo la tarea a "In progress" (issues).
 
 ## **7. Gestión de la construcción e integración continua**
 d
