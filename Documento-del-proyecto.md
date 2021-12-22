@@ -149,7 +149,7 @@ La incidencia tendrá una **plantilla** (ejemplo para una feature):
 
 * **Asignados**: Una persona asignada para solucionar la incidencia y otra para su posterior revisión. En las incidencias 
 
-* **Descripción**: Detallando lo que hay que hacer e información sobre la issue (relevante). Si fuese una incidencia, se debe especificar mucho más sobre el bug a fixear, como por ejemplo, la manera de replicarlo y una posible solución propuesta si se tiene a modo de pista.
+* **Descripción**: Detallando lo que hay que hacer e información sobre la issue (relevante). 
 
 * **Etiqueta**: indicando el tipo de issue y prioridad de la misma.
 
@@ -166,7 +166,17 @@ Según que etiqueta contenga la incidencia, se definen los tipos:
 
 * Para las issues de **Documentation**: Son aquellas en las que se requiere la redacción de algún tipo de documento que luego debe ser añadido al proyecto. Su título será el nombre del documento o apartado dentro de la wiki a desarrollar. No requieren creación de rama y pueden ser autoasignables. Todas estas tareas serán revisadas en común, en la revisión final de la wiki del repositorio.
 
-* Para las issues de **Bug**: aquellas relacionadas con la resolución de algún fallo de nuestro sistema. Si alguien observa un problema, debe redactar él mismo una incidencia en la que lo explique. Esta incidencia, en caso de tratarse de un fallo, contará de un título descriptivo que indique brevemente dónde está el fallo y luego en la descripción de la misma se explicará más detalladamente cuál es el problema, los pasos que hay que seguir para replicarlo y opcionalmente una imagen que lo muestre. Si se tratara de un comportamiento no deseado, simplemente se indicará qué es lo que está mal y el comportamiento que se desea obtener. En ambos casos, el título sería del estilo “Incidencia: título descriptivo”.
+* Para las issues de **Bug**: aquellas relacionadas con la resolución de algún fallo de nuestro sistema. Si alguien observa un problema, debe redactar él mismo una incidencia en la que lo explique. Esta incidencia, en caso de tratarse de un fallo, contará de un título descriptivo que indique brevemente dónde está el fallo y luego en la descripción de la misma se explicará más detalladamente cuál es el problema, los pasos que hay que seguir para replicarlo y una imagen que lo muestre, opcionalmente. Si se tratara de un comportamiento no deseado, simplemente se indicará qué es lo que está mal y el comportamiento que se desea obtener. En ambos casos, la **plantilla** es la siguiente:
+La incidencia tendrá una **plantilla** (ejemplo para una feature):
+
+* **Título**: Incidencia - + titulo breve descriptivo de la incidencia.
+
+* **Asignados**: Una persona asignada para solucionar la incidencia y la misma persona que la abre como revisor. 
+
+* **Descripción**: Descripción del bug en general, comentar como proceder para replicar el problema y por ultimo dar algunas posibles claves de lo que puede estar fallando si se conoce.
+
+* **Etiqueta**: indicando que es de tipo bug y su prioridad.
+
 
 * Para las issues de **Feature**: se produce un incremento en la funcionalidad del sistema. En este caso, el título sería de la forma “Título descriptivo”, y la descripción contendría un breve resumen de lo que hay que hacer y los roles asignados, como se explicaba más arriba.
 
