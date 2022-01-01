@@ -15,11 +15,11 @@
 
 # **Resumen de total de reuniones empleadas en el equipo:**
 
-* Total de reuniones: 2
+* Total de reuniones: 3
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 2
+* Total de reuniones virtuales: 3
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 2h 25m 
+* Total de tiempo empleado en reuniones virtuales: 3h 25m 
 
 # **Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes**
 
@@ -40,3 +40,13 @@
 * Acuerdos tomados:
    * Acuerdo 2021-02-01: Reparto de tareas de los incrementos del proyecto
    * Acuerdo 2021-02-02: Aclaración de procesos de trabajo a seguir durante el desarrollo.
+
+## ACTA 2021-03
+
+* Fecha 30/12/2021
+* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro y José Martin Sánchez
+* Acuerdos tomados:
+   * Acuerdo 2021-03-01: Fecha para terminar incrementos del m2 que han dado problemas.
+   * Acuerdo 2021-03-02: Puesto en conocimiento el 20% restante del proyecto y las fechas de finalización para entrega de M3.
+   * Acuerdo 2021-03-03: Priorizar tareas de arreglos como incidencias en incrementos y sus pruebas (tests.py)
+   * Acuerdo 2021-03-04: Finalizar la wiki y revisión posterior en grupo.
