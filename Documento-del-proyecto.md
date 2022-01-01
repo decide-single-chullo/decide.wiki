@@ -171,7 +171,7 @@ La incidencia tendrá una **plantilla** (ejemplo para una feature):
   
   * **Título**: Incidencia: titulo breve descriptivo de la incidencia.
 
-  * **Asignados**: Una persona asignada para solucionar la incidencia y la misma persona que la abre como revisor. 
+  * **Asignados**: Una persona asignada para solucionar la incidencia (puede ser quien crea la issue u otra, a decidir por quien cree la issue), y asignará otra como revisor (su pareja). 
 
   * **Descripción**: Descripción del bug en general, comentar como proceder para replicar el problema y por ultimo dar algunas posibles claves de lo que puede estar fallando si se conoce.
 
