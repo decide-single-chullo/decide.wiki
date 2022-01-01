@@ -203,7 +203,7 @@ Por tanto, podemos distinguir dos ramas principales:
 * Se crea una rama desde develop. El nombre será "feature/XX" siendo XX el identificador de la issue asociada a la feature.
 
 **Ramas para bugs durante la fase de implementación:**
-* Para esto, deberemos crear una incidencia como se indicó anteriormente. Una vez que un miembro del equipo sea asignado a su resolución, deberá crearse una rama de fix desde develop que se llamará fix/nombre, donde nombre sea un resumen en dos o tres palabras del fallo que se va solucionar.
+* Para esto, deberemos crear una incidencia como se indicó anteriormente. Una vez que un miembro del equipo sea asignado a su resolución, deberá crearse una rama de fix desde develop que se llamará fix/nombre, donde el nombre sea lo más parecido posible a la issue de la incidencia.
 
 **Ramas para bugs durante la fase de producción:**
 * Se debe crear una rama hotfix desde la rama master. El nombre sera hotfix/X.Y.Z, donde "X.Y.Z" será la versión de master en ese momento. Es importante destacar que esta rama debe mergearse a master y a develop, puesto que ambas contendrán el bug.
