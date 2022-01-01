@@ -173,7 +173,7 @@ La incidencia tendrá una **plantilla** (ejemplo para una feature):
 
   * **Asignados**: Una persona asignada para solucionar la incidencia (puede ser quien crea la issue u otra, a decidir por quien cree la issue), y asignará otra como revisor (su pareja). 
 
-  * **Descripción**: Descripción del bug en general, comentar como proceder para replicar el problema y por ultimo dar algunas posibles claves de lo que puede estar fallando si se conoce.
+  * **Descripción**: Descripción del bug en general, comentar como proceder para replicar el problema y por ultimo dar algunas posibles claves de lo que puede estar fallando si se conoce. Añadir al final de la descripción quien es el revisor de los dos miembros asignados en la issue.
 
   * **Etiqueta**: indicando que es de tipo bug y su prioridad.
 
