@@ -238,6 +238,7 @@ El proceso definido para la revisión de una tarea que esté lista para ser revi
 * El desarrollador creará la Pull Request de la rama en cuestión a mergear.
 * El revisor desplegará el sistema en su máquina y probará su implementación.
 * Si no encuentra ningún problema comentará la PR y la aprobará dando por cerrada la PR y mergeandose. También cerrará la Issue.
+* Si el mergeo tiene conflictos, es el revisor quien con ayuda del que abre la PR, resuelve y después, mergea.
 * Si encuentra algún problema lo comentará en los comentarios y rechazará el mergeo, devolviendo la tarea a "In progress" (issues).
 
 ## **7. Gestión de la construcción e integración continua**
