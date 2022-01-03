@@ -250,5 +250,38 @@ d
 ## **Ejercicio de propuesta de cambio**
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
+En este apartado se detallarán los pasos necesarios para llevar a cabo de manera correcta un cambio en el proyecto. Para ello, analizaremos una [tarea real ](https://github.com/decide-single-chullo/decide/issues/12) ya existente en el proyecto: poder crear un censo a partir de un csv.
+
+En primer lugar, uno de los miembros del equipo accede al panel de Issues del repositorio y pulsa el botón de crear issue:
+
+Aquí se crea la tarea según la plantilla que se encuentra en el apartado **Gestión de incidencias**, se añaden las etiquetas y los asignados pertinentes: 
+
+A continuación, uno de los asignados de la tarea, encargado de desarrollarla, clona el repositorio en local: 
+
+`git clone https://github.com/decide-single-chullo`
+
+Y creamos una rama con el formato descrito en el apartado **Visión global del proceso de desarrollo**, a partir de develop con los comandos:
+
+`git checkout devevelop`
+
+`git checkout -b "feature/12"`
+
+A continuación se usará VScode para editar el código del proyecto lo necesario para llevar a cabo el incremento. Se realizarán pruebas informales y crearán tests pertinentes para cerciorarnos de que el cambio en la aplicación se efectúa de manera correcta y sin afectar a los demás módulos. Para ejecutar los tests del proyecto se usa el comando:
+
+`./manage.py test voting --exe`
+
+Después de haber pasado los tests y comprobado que tanto el cambio como la aplicación en general funcionan correctamente, pasamos a subir el cambio al repositorio con los comandos. Para ello, primero miramos los distintos cambios que hemos realizado en los documentos y seleccionamos aquellos archivos que realmente queremos subir, pera no subir archivos de configuración o migraciones de django:
+
+`git status` para ver los cambios que hemos realizado
+
+`git add nombre_del_archivo` para poner un archivo en stage.
+
+`git commit -m "feature: Implementacion de importación de censo desde csv" -m "Se ha implementado la funcionalidad para importar censos desde un archivo csv. El formato del archivo debe ser: primera columna, id de la votacion, segunda columna, id del votante. Cada fila es un nuevo censo. Se permite la duplicacion de censos mediante la importacion, se abordara el problema mas adelante. Issue#12."` para subir los cambios al repositorio local
+
+`git push` para subir los cambios al repositorio remoto
+
+A continuación, la persona que ha desarrollado la tarea abre la pestaña de pull request del repositorio en github y  crea una pull request desde la rama en la que ha estado trabajando hasta develop, explicando a su vez todos los cambios que lleva dicha pull request. Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la tarea y que tanto el incremento como la aplicación en general funcionan correctamente. Después de haberlo comprobado, pone un comentario en la pull request, la confirma y se lleva a cabo el merge a develop. Por último, el encargado de la revisión de la tarea se encarga también de pasarla a la columna Done en el tablero
+
+
 ## **Conclusiones y trabajo futuro**
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
