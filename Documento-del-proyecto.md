@@ -248,7 +248,6 @@ d
 d
 
 ## **Ejercicio de propuesta de cambio**
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 En este apartado se detallarán los pasos necesarios para llevar a cabo de manera correcta un cambio en el proyecto. Para ello, analizaremos una [tarea real ](https://github.com/decide-single-chullo/decide/issues/12) ya existente en el proyecto: poder crear un censo a partir de un csv.
 
