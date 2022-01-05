@@ -267,7 +267,7 @@ Y creamos una rama con el formato descrito en el apartado **Visión global del p
 
 A continuación se usará VScode para editar el código del proyecto lo necesario para llevar a cabo el incremento. Se realizarán pruebas informales y crearán tests pertinentes para cerciorarnos de que el cambio en la aplicación se efectúa de manera correcta y sin afectar a los demás módulos. Para ejecutar los tests del proyecto se usa el comando:
 
-`./manage.py test voting --exe`
+`./manage.py test`
 
 Después de haber pasado los tests y comprobado que tanto el cambio como la aplicación en general funcionan correctamente, pasamos a subir el cambio al repositorio con los comandos. Para ello, primero miramos los distintos cambios que hemos realizado en los documentos y seleccionamos aquellos archivos que realmente queremos subir, pera no subir archivos de configuración o migraciones de django:
 
