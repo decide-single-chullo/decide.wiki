@@ -67,7 +67,7 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 
 * Pull Request: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una pull request con los cambios. Los nuevos cambios irán a la rama develop y será revisada por otra pareja para aceptarse o rechazarse.
 
-* Travis: no procede por ahora
+* Github Actions (integración continua): no procede por ahora
 
 * Codacy: Se utilizará para realizar un análisis del código para buscar la máxima calidad y encontrar posibles problemas de seguridad y bad smells a corregir.
 
@@ -77,9 +77,9 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 
 Como ejemplo, se sugiere una incidencia generada debido a cambios en otras features de compañeros, y habría que añadir por ejemplo, nuevos atributos en algún modelo:
 
-Creamos la issue atendiendo al apartado que explica la Gestión de Incidencias. Esta issue se completará añadiendo una persona encargada y otra revisora, así como sus etiquetas correspondientes. Después, la issue se pasará a “To Do” cuando se empiece a abordar y se resolverá creando la rama “fix” tal y como se explica en el apartado Gestión del código fuente. El desarrollador trabajará en local y una vez haya finalizado realizará el commit siguiendo las pautas comentadas a modo de plantilla en el apartado de Gestión del código fuente y se subirán los cambios a la rama correspondiente, asociando la issue en el mensaje de commit junto a una breve explicación.
+Creamos la issue atendiendo al apartado que explica la _Gestión de Incidencias_. Esta issue se completará añadiendo una persona encargada y otra revisora, así como sus etiquetas correspondientes. Después, la issue se pasará a “To Do” cuando se empiece a abordar y se resolverá creando la rama “_fix/editModel_” tal y como se explica en el apartado _Gestión del código fuente_. El desarrollador trabajará en local y una vez haya finalizado realizará el _commit_ siguiendo las pautas comentadas a modo de plantilla en el apartado de _Gestión del código_ _fuente_, asociando la _issue_ en el mensaje de _commit_ (Issue #X) junto a una breve explicación.
 
-Una vez hecho el push y observado que los cambios están presentes en la rama, se debe realizar la pull request a develop, donde el compañero asignado para revisión deberá realizar esta revisión para poder después aceptar o rechazar los cambios sugeridos en la pull request. Si se acepta, se mergeará la rama a develop y si se rechaza, se continuará desarrollando en la rama hasta resolverse las incidencias.
+Una vez hecho el _push_ y observado que los cambios están presentes en la rama, se debe realizar la _pull request_ a _develop_, donde el compañero asignado para revisión deberá realizar esta revisión para poder después aceptar o rechazar los cambios sugeridos en la _pull request_. Si se acepta, se mergeará la rama a develop y si se rechaza, se continuará desarrollando en la rama hasta resolverse las incidencias.
 
 A continuación de aceptarse la pull request, la issue pasará a la columna "Done", y se cerrará.
 
