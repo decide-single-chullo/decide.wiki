@@ -50,3 +50,13 @@
    * Acuerdo 2021-03-02: Puesto en conocimiento el 20% restante del proyecto y las fechas de finalización para entrega de M3.
    * Acuerdo 2021-03-03: Priorizar tareas de arreglos como incidencias en incrementos y sus pruebas (tests.py)
    * Acuerdo 2021-03-04: Finalizar la wiki y revisión posterior en grupo.
+
+## ACTA 2022-01
+
+* Fecha 06/01/2022
+* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, José Martin Sánchez y Pablo Santos Ortiz
+* Acuerdos tomados:
+   * Acuerdo 2022-01-01: 
+   * Acuerdo 2022-01-02: 
+   * Acuerdo 2022-01-03: 
+   * Acuerdo 2022-01-04: Fecha máxima para terminar la documentación
