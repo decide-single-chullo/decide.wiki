@@ -22,9 +22,9 @@ _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar es
 | --- | --- | --- | --- | --- | --- | --- |
 | Baños González, Alejandro | HH | XX | Y | Z | I | API censo y mensaje con el recuento  |
 | Bueno Gómez, Manuel | HH | XX | Y | Z | I | Votación con varias preguntas |
-| González Boza, Enrique| HH | XX | Y | Z | I | Nombre votación y descripción de pregunta único |
+| González Boza, Enrique| HH | XX | Y | Z | I | Nombre votación y descripción de pregunta único, despliegue Heroku |
 | Martín Sánchez, José | HH | XX | Y | Z | I | Mostar estadísticas |
-| Muñoz Navarro, Juan Luis | HH | XX | Y | Z | I | Enviar email con el recuento, |
+| Muñoz Navarro, Juan Luis | HH | XX | Y | Z | I | Enviar email con el recuento |
 | Santos Ortiz, Pablo | HH | XX | Y | Z | I | Obtener censo mediante un archivo .csv |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
