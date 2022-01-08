@@ -13,7 +13,7 @@ Tenga en cuenta los siguientes comentarios generales:
 * Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo markdown
 
 ## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Se han implementado nuevas funcionalidades al sistema de votación ya creado:
+Nuestro objetivo como proyecto single era implementar nuevas funcionalidades al sistema de voto Decide, siguiendo buenas prácticas de la integración continua, las nuevas funcionalidades son:
 * Cargar los datos de un censo mediante un archivo .csv
 * Mostrar un mensaje y enviar un email con los datos tras realizar el recuento de los votos
 * Crear una votación con más de una pregunta, una API Rest para el módulo de censo
