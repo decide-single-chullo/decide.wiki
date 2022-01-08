@@ -262,9 +262,15 @@ d
 
 En este apartado se detallarán los pasos necesarios para llevar a cabo de manera correcta un cambio en el proyecto. Para ello, analizaremos una [tarea real ](https://github.com/decide-single-chullo/decide/issues/12) ya existente en el proyecto: poder crear un censo a partir de un csv.
 
+![image](https://user-images.githubusercontent.com/72545577/148647792-a014480a-2c05-4dc9-8ee3-2c01bf57aa94.png)
+
 En primer lugar, uno de los miembros del equipo accede al panel de Issues del repositorio y pulsa el botón de crear issue:
 
+![image](https://user-images.githubusercontent.com/72545577/148647826-944bff73-456e-4ccc-a49c-c0ee7cf69b75.png)
+
 Aquí se crea la tarea según la plantilla que se encuentra en el apartado **Gestión de incidencias**, se añaden las etiquetas y los asignados pertinentes: 
+
+![image](https://user-images.githubusercontent.com/72545577/148647877-47e2cf98-6d92-4a08-9e4e-ea7e9afb5f31.png)
 
 A continuación, uno de los asignados de la tarea, encargado de desarrollarla, clona el repositorio en local: 
 
