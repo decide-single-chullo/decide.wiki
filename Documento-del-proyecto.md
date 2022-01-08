@@ -218,8 +218,9 @@ Se va a definir una política sencilla para proceder en caso de realizar commits
 
 A continuación un ejemplo de un commit realizado correctamente:
 
+![imagen](https://user-images.githubusercontent.com/61095887/148647124-4a8ffb13-234e-42a4-b378-0fdc8150b60e.png)
 
-**FOTO POR ADJUNTAR**
+Haciendo click en la #X de la issue, podremos ver más info sobre la misma.
 
 
 ### **6.4 Pull requests**
