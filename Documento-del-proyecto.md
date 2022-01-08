@@ -13,19 +13,19 @@ Tenga en cuenta los siguientes comentarios generales:
 * Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo markdown
 
 ## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+Se han implementado nuevas funcionalidades al sistema de votación ya creado: Cargar los datos de un censo mediante un archivo .csv, mostrar un mensaje y enviar un email con los datos tras realizar el recuento de los votos, crear una votación con más de una pregunta, una API Rest para el módulo de censo, mostrar estadísticas de las votaciones, autentificación por email y por último impedir crear una votación con un nombre repetido y una pregunta con la misma descripción.
 
 ### **1.1 Indicadores del proyecto**
 _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)_
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro | HH | XX | Y | Z | I | Descripción breve |
-| Bueno Gómez, Manuel | HH | XX | Y | Z | I | Descripción breve |
-| González Boza, Enrique| HH | XX | Y | Z | I | Descripción breve |
-| Martín Sánchez, José | HH | XX | Y | Z | I | Descripción breve |
-| Muñoz Navarro, Juan Luis | HH | XX | Y | Z | I | Descripción breve |
-| Santos Ortiz, Pablo | HH | XX | Y | Z | I | Descripción breve |
+| Baños González, Alejandro | HH | XX | Y | Z | I | API censo y mensaje con el recuento  |
+| Bueno Gómez, Manuel | HH | XX | Y | Z | I | Votación con varias preguntas |
+| González Boza, Enrique| HH | XX | Y | Z | I | Nombre votación y descripción de pregunta único |
+| Martín Sánchez, José | HH | XX | Y | Z | I | Mostar estadísticas |
+| Muñoz Navarro, Juan Luis | HH | XX | Y | Z | I | Enviar email con el recuento, |
+| Santos Ortiz, Pablo | HH | XX | Y | Z | I | Leer archivo .csv |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
