@@ -309,4 +309,12 @@ A continuación, la persona que ha desarrollado la tarea, cierra la issue corres
 Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la tarea y que tanto el incremento como la aplicación en general funcionan correctamente. Después de haberlo comprobado, pone un comentario en la pull request, la confirma y se lleva a cabo el merge a develop. Por último, el encargado de la revisión de la tarea se encarga también de cerrar la tarea
 
 ## **Conclusiones y trabajo futuro**
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Nos gustaría destacar el uso de git, que aunque al principio nos costase y no estuviéramos acostumbrados a utilizarlo desde la consola. A medida que hemos avanzado en el proyecto ha sido muy útil el uso, para por ejemplo cambiar de rama, clonar el repositorios, arreglar commits y recuperar versiones de commits anteriores.
+
+Respecto, al trabajo dentro del grupo hemos seguido el "pair programming", que consistía en que un miembro de la pareja realizaba el incremento/incidencia y el otro miembro del grupo la revisaba, ya que es un modo que hemos utilizado en otras asignaturas y que nos ha resultado muy útil y fácil de aplicar.
+
+Por ultimo, nos gustaría destacar, la utilidad de esta asignatura. Ya que es algo diferente con respecto a las otras asignaturas que cursamos durante la carrera y permite iniciarnos en otra rama de la informática, como es 'DevOps', es decir la gestión de la configuración.
+
+Como posibles propuestas de mejora dentro de Decide:
+- Unificar el botón de Stop y Tally, ya que mayoritariamente cuando se para la votación se quiere hacer el recuento de esta.
+- Utilizar URLs mas acertadas para las APIS
