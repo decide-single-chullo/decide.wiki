@@ -244,6 +244,10 @@ El proceso definido para la revisión de una tarea que esté lista para ser revi
 * Si el mergeo tiene conflictos, es el revisor quien con ayuda del que abre la PR, resuelve y después, mergea.
 * Si encuentra algún problema lo comentará en los comentarios y rechazará el mergeo, devolviendo la tarea a "In progress" (issues).
 
+Ejemplo de una pull request cerrada y mergeada tras su revisión:
+
+![imagen](https://user-images.githubusercontent.com/61095887/148647436-b4d05f51-ec6d-425d-9289-b9a49a5b71ff.png)
+
 ## **7. Gestión de la construcción e integración continua**
 d
 
