@@ -13,7 +13,13 @@ Tenga en cuenta los siguientes comentarios generales:
 * Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo markdown
 
 ## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Se han implementado nuevas funcionalidades al sistema de votación ya creado: Cargar los datos de un censo mediante un archivo .csv, mostrar un mensaje y enviar un email con los datos tras realizar el recuento de los votos, crear una votación con más de una pregunta, una API Rest para el módulo de censo, mostrar estadísticas de las votaciones, autentificación por email y por último impedir crear una votación con un nombre repetido y una pregunta con la misma descripción.
+Se han implementado nuevas funcionalidades al sistema de votación ya creado:
+* Cargar los datos de un censo mediante un archivo .csv
+* Mostrar un mensaje y enviar un email con los datos tras realizar el recuento de los votos
+* Crear una votación con más de una pregunta, una API Rest para el módulo de censo
+* Mostrar estadísticas de las votaciones
+* Autentificación por email
+* Impedir crear una votación con un nombre repetido y una pregunta con la misma descripción.
 
 ### **1.1 Indicadores del proyecto**
 _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)_
