@@ -296,8 +296,11 @@ Después de haber pasado los tests y comprobado que tanto el cambio como la apli
 
 `git push` para subir los cambios al repositorio remoto
 
-A continuación, la persona que ha desarrollado la tarea abre la pestaña de pull request del repositorio en github y  crea una pull request desde la rama en la que ha estado trabajando hasta develop, explicando a su vez todos los cambios que lleva dicha pull request. Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la tarea y que tanto el incremento como la aplicación en general funcionan correctamente. Después de haberlo comprobado, pone un comentario en la pull request, la confirma y se lleva a cabo el merge a develop. Por último, el encargado de la revisión de la tarea se encarga también de pasarla a la columna Done en el tablero
+A continuación, la persona que ha desarrollado la tarea, cierra la issue correspondiente y abre la pestaña de pull request del repositorio en github y  crea una pull request desde la rama en la que ha estado trabajando hasta develop, explicando a su vez todos los cambios que lleva dicha pull request:
 
+![image](https://user-images.githubusercontent.com/72545577/148647950-97dfe046-b485-4920-a528-74c5d57883cf.png)
+
+Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la tarea y que tanto el incremento como la aplicación en general funcionan correctamente. Después de haberlo comprobado, pone un comentario en la pull request, la confirma y se lleva a cabo el merge a develop. Por último, el encargado de la revisión de la tarea se encarga también de cerrar la tarea
 
 ## **Conclusiones y trabajo futuro**
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
