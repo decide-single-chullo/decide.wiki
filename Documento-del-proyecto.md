@@ -58,10 +58,6 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
    * Proyecto: El proyecto será uno único durante toda la linea de tiempo de desarrollo del proyecto.
    * Milestone: Relacionará la tarea con un milestone próximo para el cual deberá estar la tarea realizada.
 
-Aquí un ejemplo:
-
-![imagen](https://user-images.githubusercontent.com/61095887/148647262-4f76980d-0446-4ef3-9a23-a9a08cffe037.png)
-
   Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será * * 
   revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
 
@@ -157,6 +153,10 @@ La incidencia tendrá una **plantilla** (ejemplo para una feature):
 
 * **Etiqueta**: indicando el tipo de issue y prioridad de la misma.
 
+Aquí un ejemplo:
+
+![imagen](https://user-images.githubusercontent.com/61095887/148647262-4f76980d-0446-4ef3-9a23-a9a08cffe037.png)
+
 Nuestro equipo ha distinguido los siguientes tipos:
 
 * documentation
@@ -180,6 +180,10 @@ La incidencia tendrá una **plantilla** (ejemplo para una feature):
   * **Descripción**: Descripción del bug en general, comentar como proceder para replicar el problema y por ultimo dar algunas posibles claves de lo que puede estar fallando si se conoce. Añadir al final de la descripción quien es el revisor de los dos miembros asignados en la issue.
 
   * **Etiqueta**: indicando que es de tipo bug y su prioridad.
+
+Ejemplo de una issue de bug:
+
+![imagen](https://user-images.githubusercontent.com/61095887/148647564-3dda4406-327a-43bf-b86b-fe10ae4d6509.png)
 
 
 * Para las issues de **Feature**: se produce un incremento en la funcionalidad del sistema. En este caso, el título sería de la forma “Título descriptivo”, y la descripción contendría un breve resumen de lo que hay que hacer y los roles asignados, como se explicaba más arriba.
