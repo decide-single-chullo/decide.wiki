@@ -25,7 +25,7 @@ _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar es
 | González Boza, Enrique| HH | XX | Y | Z | I | Nombre votación y descripción de pregunta único |
 | Martín Sánchez, José | HH | XX | Y | Z | I | Mostar estadísticas |
 | Muñoz Navarro, Juan Luis | HH | XX | Y | Z | I | Enviar email con el recuento, |
-| Santos Ortiz, Pablo | HH | XX | Y | Z | I | Leer archivo .csv |
+| Santos Ortiz, Pablo | HH | XX | Y | Z | I | Obtener censo mediante un archivo .csv |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
