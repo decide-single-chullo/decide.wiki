@@ -20,12 +20,12 @@ _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar es
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Apellidos, nombre | HH | XX | Y | Z | I | Descripción breve |
-| Apellidos, nombre | HH | XX | Y | Z | I | Descripción breve |
-| Apellidos, nombre | HH | XX | Y | Z | I | Descripción breve |
-| Apellidos, nombre | HH | XX | Y | Z | I | Descripción breve |
-| Apellidos, nombre | HH | XX | Y | Z | I | Descripción breve |
-| Apellidos, nombre | HH | XX | Y | Z | I | Descripción breve |
+| Baños González, Alejandro | HH | XX | Y | Z | I | Descripción breve |
+| Bueno Gómez, Manuel | HH | XX | Y | Z | I | Descripción breve |
+| González Boza, Enrique| HH | XX | Y | Z | I | Descripción breve |
+| Martín Sánchez, José | HH | XX | Y | Z | I | Descripción breve |
+| Muñoz Navarro, Juan Luis | HH | XX | Y | Z | I | Descripción breve |
+| Santos Ortiz, Pablo | HH | XX | Y | Z | I | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
