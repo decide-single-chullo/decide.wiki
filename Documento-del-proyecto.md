@@ -58,6 +58,10 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
    * Proyecto: El proyecto será uno único durante toda la linea de tiempo de desarrollo del proyecto.
    * Milestone: Relacionará la tarea con un milestone próximo para el cual deberá estar la tarea realizada.
 
+Aquí un ejemplo:
+
+![imagen](https://user-images.githubusercontent.com/61095887/148647262-4f76980d-0446-4ef3-9a23-a9a08cffe037.png)
+
   Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será * * 
   revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
 
