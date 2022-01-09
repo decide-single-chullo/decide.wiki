@@ -1,5 +1,7 @@
 ## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, que es un sistema realizado por antiguos alumnos de la asignatura hace unos años, utilizando el framework de desarrollo web Django basado en Python; siguiendo las prácticas de la integración continua, además de gestionar de forma correcta las incidencias y el código fuente. Las funcionalidades que hemos añadido se ven con detalle en la descripción del sistema. 
+Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, que es un sistema realizado por antiguos alumnos de la asignatura hace unos años, utilizando el framework de desarrollo web Django basado en Python; siguiendo las prácticas de la integración continua, además de gestionar de forma correcta las incidencias y el código fuente.
+
+Nuestro grupo, al ser de proyecto tipo single, nos hemos centrado en seguir las directrices de la guía de la wiki de la asignatura para saber como afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
 
 Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código,  Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo. En general son las herramientas proporcionadas por la asignatura, El uso de estas y su gestión se ven en los siguientes puntos. 
 
@@ -17,11 +19,11 @@ _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar es
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-* LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-* Test: solo contar los test realizados por el equipo nuevos
-* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-* Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+* Commits: solo los commits hechos por miembros del equipo, sin contar los commits previos a nuestro fork.
+* LoC (líneas de código): solo contar las líneas insertadas por el equipo indivualmente y no las que ya existían.
+* Test: solo contar los test añadidos al proyecto por cada miembro.
+* Issues: contar las issues asignadas por miembro, incluyendo en las que participa como revisor y las de documentación.
+* Incremento: principal/es incremento funcional/es del que se ha/hayan hecho cargo cada miembro del equipo de proyecto.
 
 ### **1.2 Integración con otros equipos**
 Al tratarse de un proyecto de tipo 'single', no procede.
