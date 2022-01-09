@@ -33,6 +33,8 @@ Al tratarse de un proyecto de tipo 'single', no procede.
 ## **2. Descripción del sistema (1.500 palabras aproximadamente)**
 Decide es un sistema de votación electrónica, es decir, que mediante el uso de un dispositivo como un ordenador permite realizar votaciones tanto a través de Internet como de forma presencial, en este caso orientado al uso educativo. Utiliza un sistema de votación con voto secreto y seguro criptográficamente, además se presenta como un sistema modular y extensible, es decir, está dividido en módulos. Uno de los puntos a favor en la utilización de decide es que es un proyecto de software libre y público, el código base se puede encontrar en el [repositorio](https://github.com/wadobo/decide).
 
+Decide es una aplicación web Python usando el framework Django usando el estilo arquitectónico Modelo Vista Controlador. Usamos Github Workflows desde la rama develop-workflows para la integración continua y el despliegue en heroku y Docker desde la rama develop-docker para empaquetarlo como contenedor.
+
 Este sistema lo componen 8 módulos independientes, por lo que se puede distribuir la carga en diferentes máquinas y es más sencillo a la hora de abordar las tareas, además, entre ellos no tienen dependencia de lenguaje, aunque están conectados entre sí mediante el uso de API(requests).
 
 ![imagen](https://user-images.githubusercontent.com/73030705/148677734-951cab5e-7330-4e2e-9ebf-3c08f8fb16c6.png)
