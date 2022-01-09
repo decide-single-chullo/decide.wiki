@@ -52,7 +52,7 @@ Toda esta información sobre el sistema Decide ha sido obtenida de la siguiente 
 
 Una vez explicado de forma general cada uno de los módulos que componen Decide, procedemos a explicar los diferentes cambios e incrementos de funcionalidad implementados:
 
-* **Mostrar información relevante en tiempo real**: se muestra en la vista de x la informacion x.
+* **Mostrar información relevante en tiempo real**: se muestra en la vista de visualizer la información porcentaje de censo y número total de votos.
 * **Implementar llamada API del Censo**: Al crear una votación, se llama a la API del censo para incluir automáticamente en el censo el ID de todos los superusuarios y el ID de la votación.
 * **Implementar impedir la creación de diferentes preguntas con la misma descripción**: Al crear una pregunta para las distintas votaciones no puede tener la misma descripción que otra pregunta ya almacenada en el sistema.
 * **Implementar impedir la creación de dos o más votaciones con el mismo nombre**: Al crear una votación no puede tener el mismo nombre que otra votación ya almacenada en el sistema.
