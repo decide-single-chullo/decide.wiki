@@ -52,15 +52,15 @@ Toda esta información sobre el sistema Decide ha sido obtenida de la siguiente 
 
 Una vez explicado de forma general cada uno de los módulos que componen Decide, procedemos a explicar los diferentes cambios e incrementos de funcionalidad implementados:
 
-* Mostrar información relevante en tiempo real: se muestra en la vista de x la informacion x.
-* Implementar llamada API del Censo: Al crear una votación, se llama a la API del censo para incluir automáticamente en el censo el ID de todos los superusuarios y el ID de la votación.
-* Implementar impedir la creación de diferentes preguntas con la misma descripción: Al crear una pregunta para las distintas votaciones no puede tener la misma descripción que otra pregunta ya almacenada en el sistema.
-* Implementar impedir la creación de dos o más votaciones con el mismo nombre: Al crear una votación no puede tener el mismo nombre que otra votación ya almacenada en el sistema.
-* Implementar que una votación pueda ser creada con más de una pregunta: Al crear una votación se pueden añadir más de una pregunta, también se ha impedido que se editen y se borren preguntas que pertenezcan a una votación en curso o finalizada.
-* Implementar enviar un email cuando se haga un recuento con el resultado: Al hacer un tally de una votación terminada se envía el recuento de esta al email del administrador que la realiza.
-* Implementar la importación de censo desde csv: Se puede importar un censo directamente utilizando un archivo csv.
-* Implementar autenticación por email en el sistema: Al autenticarse en el sistema, ya sea como usuario administrador o para realizar votaciones puede utilizarse la pareja de email/password en vez de ya implementada nombre de usuario/password.
-* Implementar mensaje emergente con los resultados al hacer tally: Al hacer un tally de una votación terminada se muestra por pantalla un mensaje con los votos que han recibido las opciones en las que se ha votado.
+* **Mostrar información relevante en tiempo real**: se muestra en la vista de x la informacion x.
+* **Implementar llamada API del Censo**: Al crear una votación, se llama a la API del censo para incluir automáticamente en el censo el ID de todos los superusuarios y el ID de la votación.
+* **Implementar impedir la creación de diferentes preguntas con la misma descripción**: Al crear una pregunta para las distintas votaciones no puede tener la misma descripción que otra pregunta ya almacenada en el sistema.
+* **Implementar impedir la creación de dos o más votaciones con el mismo nombre**: Al crear una votación no puede tener el mismo nombre que otra votación ya almacenada en el sistema.
+* **Implementar que una votación pueda ser creada con más de una pregunta**: Al crear una votación se pueden añadir más de una pregunta, también se ha impedido que se editen y se borren preguntas que pertenezcan a una votación en curso o finalizada.
+* **Implementar enviar un email cuando se haga un recuento con el resultado**: Al hacer un tally de una votación terminada se envía el recuento de esta al email del administrador que la realiza.
+* **Implementar la importación de censo desde csv**: Se puede importar un censo directamente utilizando un archivo csv.
+* **Implementar autenticación por email en el sistema**: Al autenticarse en el sistema, ya sea como usuario administrador o para realizar votaciones puede utilizarse la pareja de email/password en vez de ya implementada nombre de usuario/password.
+* **Implementar mensaje emergente con los resultados al hacer tally**: Al hacer un tally de una votación terminada se muestra por pantalla un mensaje con los votos que han recibido las opciones en las que se ha votado.
 
 
 
@@ -75,11 +75,11 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 * Reuniones: Principalmente sesiones online a través de discord. Se repartirán las tareas, atenderán los ruegos y peticiones de los miembros y se trataran temas referentes al proyecto.
 
 * Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
-   * Título: nombre de la tarea. Si es una nueva feature, empezará por "Implementar...", si es una incidencia, comenzará por "Incidencia:"
-   * Personas asignadas: Un desarrollador y una persona encargada de revisar la pull request que cierre la task cuando esté lista.
-   * Etiquetas: una definirá el tipo de issue (feature, configuration, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
-   * Proyecto: El proyecto será uno único durante toda la linea de tiempo de desarrollo del proyecto.
-   * Milestone: Relacionará la tarea con un milestone próximo para el cual deberá estar la tarea realizada.
+   * **Título**: nombre de la tarea. Si es una nueva feature, empezará por "Implementar...", si es una incidencia, comenzará por "Incidencia:"
+   * **Personas asignadas**: Un desarrollador y una persona encargada de revisar la pull request que cierre la task cuando esté lista.
+   * **Etiquetas**: una definirá el tipo de issue (feature, configuration, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
+   * **Proyecto**: El proyecto será uno único durante toda la linea de tiempo de desarrollo del proyecto.
+   * **Milestone**: Relacionará la tarea con un milestone próximo para el cual deberá estar la tarea realizada.
 
   Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será * * 
   revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
