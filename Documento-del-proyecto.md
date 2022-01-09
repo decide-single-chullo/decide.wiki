@@ -220,7 +220,7 @@ Trabajaremos en nuestro repositorio de grupo al ser un proyecto de tipo single. 
 
 ### **6.2 Política de ramas**
 
-En nuestro repositorio, estamos usando una política de ramas basada en GitFlow puesto que ya estamos habituados a ellas de asignaturas previas y consideramos que nos facilita la gestión de las ramas y optimiza el flujo de trabajo.
+Para el flujo de código y ramas en nuestro repositorio, usamos GitFlow debido a que hemos trabajado antes con esta política de ramas y esto es positivo de cara a mejorar nuestra eficiencia y optimización del trabajo.
 
 Por tanto, podemos distinguir dos ramas principales:
 
@@ -228,7 +228,15 @@ Por tanto, podemos distinguir dos ramas principales:
 * Develop: rama en la cual se introducen las nuevas funcionalidades y se desarrollarán futuras versiones principales del proyecto.
 
 **Ramas para features:**
-* Se crea una rama desde develop. El nombre será "feature/XX" siendo XX el identificador de la issue asociada a la feature.
+
+* Para trabajar en nuevos incrementos o funcionalidades en el proyecto se crea una rama desde develop. 
+* El nombre será "feature/XX" siendo XX el identificador de la issue asociada a la feature.
+* Una vez estar listas, estas se integrarán en la rama de desarrollo (develop).
+
+**Ramas para preparar lanzamientos:**
+
+* La rama release nace cuando develop tiene una versión revisada y lista para entrar en pre-producción. Por lo tanto la rama release se crea desde develop, y contiene una versión previa a una versión de producción, hasta que se mergee a master y se convierta en una versión final de entrega.
+* Si se hacen correcciones en la rama release, se deberá mergear tanto en master como en develop, para mantener ambas ramas actualizadas y corregidas.
 
 **Ramas para bugs durante la fase de implementación:**
 * Para esto, deberemos crear una incidencia como se indicó anteriormente. Una vez que un miembro del equipo sea asignado a su resolución, deberá crearse una rama de fix desde develop que se llamará fix/nombre, donde el nombre sea lo más parecido posible a la issue de la incidencia.
