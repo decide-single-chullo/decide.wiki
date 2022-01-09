@@ -8,14 +8,19 @@ Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Acti
 ### **1.1 Indicadores del proyecto**
 _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)_
 
+git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}'
+[18:25]
+git log --author="usuario-git" --pretty=oneline
+[12:09]
+
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro | HH | XX | Y | Z | I | API censo y mensaje con el recuento  |
-| Bueno Gómez, Manuel | HH | XX | Y | Z | I | Votación con varias preguntas |
-| González Boza, Enrique| HH | XX | Y | Z | I | Nombre votación y descripción de pregunta único, despliegue Heroku |
-| Martín Sánchez, José | HH | XX | Y | Z | I | Mostar estadísticas |
-| Muñoz Navarro, Juan Luis | HH | XX | Y | Z | I | Enviar email con el recuento |
-| Santos Ortiz, Pablo | HH | XX | Y | Z | I | Obtener censo mediante un archivo .csv |
+| Baños González, Alejandro | 59 | XX | Y | 6 | 17 | API censo y mensaje con el recuento  |
+| Bueno Gómez, Manuel | 62 | xx | Y | 8 | 25 | Votación con varias preguntas |
+| González Boza, Enrique| 30 | XX | Y | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
+| Martín Sánchez, José | 33 | XX | Y | 6 | 6 | Mostar estadísticas |
+| Muñoz Navarro, Juan Luis | 32| XX | Y | 6 | 15 | Enviar email con el recuento |
+| Santos Ortiz, Pablo | 45 | XX | Y | 6 | 14 | Obtener censo mediante un archivo .csv |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
