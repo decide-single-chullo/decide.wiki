@@ -24,7 +24,7 @@ git log --author="usuario-git" --pretty=oneline
 | Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar email con el recuento |
 | Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Obtener censo mediante un archivo .csv
 
-* Alejandro Baños tiene dos cuentas de GitHub: alejandro y alebangon
+*Alejandro Baños tiene dos cuentas de GitHub: alejandro y alebangon
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
