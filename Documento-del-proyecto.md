@@ -1,4 +1,4 @@
-## **1. Resumen ejecutivo (800 palabras aproximadamente)**
+## **1. Resumen ejecutivo**
 Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, que es un sistema realizado por antiguos alumnos de la asignatura hace unos años, utilizando el framework de desarrollo web Django basado en Python; siguiendo las prácticas de la integración continua, además de gestionar de forma correcta las incidencias y el código fuente.
 
 Nuestro grupo, al ser de proyecto tipo single, nos hemos centrado en seguir las directrices de la guía de la wiki de la asignatura para saber como afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
@@ -28,7 +28,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### **1.2 Integración con otros equipos**
 Al tratarse de un proyecto de tipo 'single', no procede.
 
-## **2. Descripción del sistema (1.500 palabras aproximadamente)**
+## **2. Descripción del sistema**
 Decide es un sistema de votación electrónica, es decir, que mediante el uso de un dispositivo como un ordenador permite realizar votaciones tanto a través de Internet como de forma presencial, en este caso orientado al uso educativo. Utiliza un sistema de votación con voto secreto y seguro criptográficamente, además se presenta como un sistema modular y extensible, es decir, está dividido en módulos. Uno de los puntos a favor en la utilización de decide es que es un proyecto de software libre y público, el código base se puede encontrar en el [repositorio](https://github.com/wadobo/decide).
 
 Decide es una aplicación web Python usando el framework Django usando el estilo arquitectónico Modelo Vista Controlador. Usamos Github Workflows desde la rama develop-workflows para la integración continua y el despliegue en heroku y Docker desde la rama develop-docker para empaquetarlo como contenedor.
