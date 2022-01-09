@@ -287,7 +287,32 @@ Ejemplo de una pull request cerrada y mergeada tras su revisión:
 d
 
 ## **8. Proceso y gestión: lanzamiento, despliegue y entrega**
-d
+
+### **8.1 Lanzamiento**
+
+Como se ha explicado con anterioridad, al hacer uso de GitFlow, con develop lista para entrar en análisis de pre lanzamiento, se saca una rama release de develop. Esta rama tendrá el nombre de release/1.0.0, y estos cambiarán de la forma que si se genera una nueva versión de lanzamiento aumente la X (2.0.0), o si se corrigen bugs menores (2.0.1) o errores importantes (2.1.0). Tras tener la rama release/X.Y.Z, correctamente revisada y preparada, se hace una pull request de la rama de release a master, donde se encuentra el código en producción, y se acepta, mergeando la rama de release a master. 
+
+### **8.2 Despliegue**
+
+Ese proceso pasa por la gestión de integración continua, a través de la rama develop-workflow, se gestiona la construcción y el despliegue tal como se vio en las prácticas de la asignatura.
+
+Los pasos definidos según la configuración son:
+
+ * Ejecutar los tests
+ * Cobertura de codacy
+ * Despliegue en Heroku
+ 
+Si todo funciona correctamente, tras el commit que ejecute todo este proceso, se desplegará automaticamente en Heroku.
+
+### **8.3 Entregas**
+
+La unión de release con master siempre llevará un versionado para controlar las versiones en producción y sus correcciones.
+
+Para el entregable de documentación se realizará una revisión grupal de todos los puntos, viendo que se cumplen los mínimos y está en general lo mejor posible.
+
+Para identificar los entregables utilizaremos la típica nomenclatura de X.Y.Z, donde en la X observaremos "major changes", en la Y observaremos los "minor changes", y la Z se usará para parches menores que no sean considerados ni increments.
+
+Esta nomenclatura se usarán en las ramas releases y en el versionado de github asociado a la rama master.
 
 ## **Ejercicio de propuesta de cambio**
 
