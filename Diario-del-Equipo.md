@@ -15,9 +15,9 @@
 
 # **Resumen de total de reuniones empleadas en el equipo:**
 
-* Total de reuniones: 4
+* Total de reuniones: 5
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 4
+* Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0
 * Total de tiempo empleado en reuniones virtuales: 6h 55m 
 
