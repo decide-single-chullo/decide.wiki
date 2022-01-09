@@ -15,11 +15,11 @@
 
 # **Resumen de total de reuniones empleadas en el equipo:**
 
-* Total de reuniones: 3
+* Total de reuniones: 4
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 3
+* Total de reuniones virtuales: 4
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 3h 25m 
+* Total de tiempo empleado en reuniones virtuales: 6h 55m 
 
 # **Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes**
 
@@ -53,10 +53,10 @@
 
 ## ACTA 2022-01
 
-* Fecha 06/01/2022
+* Fecha 07/01/2022
 * Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, José Martin Sánchez y Pablo Santos Ortiz
 * Acuerdos tomados:
-   * Acuerdo 2022-01-01: 
-   * Acuerdo 2022-01-02: 
-   * Acuerdo 2022-01-03: 
+   * Acuerdo 2022-01-01: Tras la reunión con develop lista en una versión final, volcarla en la rama de integración continua y docker
+   * Acuerdo 2022-01-02: Creación de la primera rama release
+   * Acuerdo 2022-01-03: Reparto de tareas de documentación y fecha del video defensa M3
    * Acuerdo 2022-01-04: Fecha máxima para terminar la documentación
