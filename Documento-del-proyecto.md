@@ -334,9 +334,10 @@ Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la 
 ## **Conclusiones y trabajo futuro**
 Nos gustaría destacar el uso de git, que aunque al principio nos costase y no estuviéramos acostumbrados a utilizarlo desde la consola. A medida que hemos avanzado en el proyecto ha sido muy útil el uso, para por ejemplo cambiar de rama, clonar el repositorios, arreglar commits y recuperar versiones de commits anteriores.
 
-[Ampliar aqui cosas de codacy y esas vainas]
-
 Respecto, al trabajo dentro del grupo hemos seguido el "pair programming", que consistía en que un miembro de la pareja realizaba el incremento/incidencia y el otro miembro del grupo la revisaba, ya que es un modo que hemos utilizado en otras asignaturas y que nos ha resultado muy útil y fácil de aplicar.
+
+Creemos que el hecho de haber trabajo con un framework, como es Django, poco visto en la carrera, hubiera sido beneficioso para agilizar nuestra trabajo, 
+el haber tenido una clase en la que se nos explicase un poco su funcionamiento. Esto habría hecho que le hubiéramos tenido que dedicar algo menos a investigar y habernos dedicado mas tiempo a la gestión de la configuración y a la integración continua que creemos lo mas importante de 
 
 Por ultimo, nos gustaría destacar, la utilidad de esta asignatura. Ya que es algo diferente con respecto a las otras asignaturas que cursamos durante la carrera y permite iniciarnos en otra rama de la informática, como es 'DevOps', es decir la gestión de la configuración.
 
