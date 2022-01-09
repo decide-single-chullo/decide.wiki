@@ -18,7 +18,7 @@ git log --author="usuario-git" --pretty=oneline
 | Baños González, Alejandro | 59 | XX | Y | 6 | 17 | API censo y mensaje con el recuento  |
 | Bueno Gómez, Manuel | 62 | xx | Y | 8 | 25 | Votación con varias preguntas |
 | González Boza, Enrique| 30 | XX | Y | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
-| Martín Sánchez, José | 33 | XX | Y | 6 | 6 | Mostar estadísticas |
+| Martín Sánchez, José | 43 | XX | Y | 6 | 6 | Mostar estadísticas |
 | Muñoz Navarro, Juan Luis | 32| XX | Y | 6 | 15 | Enviar email con el recuento |
 | Santos Ortiz, Pablo | 45 | XX | Y | 6 | 14 | Obtener censo mediante un archivo .csv |
 
