@@ -6,18 +6,10 @@ Nuestro grupo, al ser de proyecto tipo single, nos hemos centrado en seguir las 
 Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código,  Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo. En general son las herramientas proporcionadas por la asignatura, El uso de estas y su gestión se ven en los siguientes puntos. 
 
 ### **1.1 Indicadores del proyecto**
-_(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)_
-
-git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}'
-[18:25]
-
-
-git log --author="usuario-git" --pretty=oneline
-[12:09]
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro | 59 | 22 | 834 | 6 | 17 | API censo y mensaje con el recuento  |
+| Baños González, Alejandro* | 59 | 22 | 834 | 6 | 17 | API censo y mensaje con el recuento  |
 | Bueno Gómez, Manuel | 62 | 31 | 462 | 8 | 25 | Votación con varias preguntas |
 | González Boza, Enrique| 44 | 19 | 218 | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
 | Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostar estadísticas |
