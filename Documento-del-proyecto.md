@@ -7,7 +7,7 @@ Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Acti
 
 ### **1.1 Indicadores del proyecto**
 
-[Clockify_Time_Report_Summary_10_28_2021-01_12_2022.pdf](https://github.com/decide-single-chullo/decide/files/7836151/Clockify_Time_Report_Summary_10_28_2021-01_12_2022.pdf)
+Enalce al reporte de Clockify: [Clockify_Time_Report_Summary_10_28_2021-01_12_2022.pdf](https://github.com/decide-single-chullo/decide/files/7836151/Clockify_Time_Report_Summary_10_28_2021-01_12_2022.pdf)
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
