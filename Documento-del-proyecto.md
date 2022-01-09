@@ -106,9 +106,9 @@ Una vez hecho el _push_ y observado que los cambios están presentes en la rama,
 
 A continuación de aceptarse la pull request, la issue pasará a la columna "Done", y se cerrará.
 
-Tras haberse implementado los cambios en develop, se realizará un análisis de integración con la herramienta vista en prácticas "GitHub Actions", donde se comprobarán errores previos a la integración con master.
+Tras haberse implementado los cambios en develop, y contener esta una versión de pre-producción, se sacará una rama release, donde si se producen bugs, se solucionarán y se integrará la rama en develop y en master.Tras comprobar que no hubiesen errores y está listo se mergeará a master siendo ya una versión de publicación. Si se detectan errores, se arreglarán creando una hotfix/X.Y.Z donde X Y Z es la versión de master que contenía el bug.
 
-Por último, en master se volverán a realizar pruebas de cobertura y se tendrá configurado el despliegue automático con Heroku, para que cuando todo termine sin errores se despliegue correctamente.
+Por último, en master se volverán a realizar pruebas de cobertura y se tendrá configurado el despliegue automático con Heroku (con la rama de develop-workflows, que estára actualizada en código), para que cuando todo termine sin errores se despliegue correctamente.
 
 ## **4. Entorno de desarrollo**
 
