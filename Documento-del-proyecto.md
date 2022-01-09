@@ -1,11 +1,6 @@
 ## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Nuestro objetivo como proyecto single era implementar nuevas funcionalidades al sistema de voto Decide, siguiendo buenas prácticas de la integración continua, las nuevas funcionalidades son:
-* Cargar los datos de un censo mediante un archivo .csv
-* Mostrar un mensaje y enviar un email con los datos tras realizar el recuento de los votos
-* Crear una votación con más de una pregunta, una API Rest para el módulo de censo
-* Mostrar estadísticas de las votaciones
-* Autentificación por email
-* Impedir crear una votación con un nombre repetido y una pregunta con la misma descripción.
+Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, siguiendo las prácticas de la integración continua.
+Alguna de las herramientas que hemos utilizado para el desarrollo continuo son Codacy y GitHub Actions, Heroku para el despligue, GitHub para la organización de tareas y Clockify para medir el tiempo.
 
 ### **1.1 Indicadores del proyecto**
 _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)_
