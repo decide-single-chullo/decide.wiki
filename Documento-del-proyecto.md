@@ -1,6 +1,7 @@
 ## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, siguiendo las prácticas de la integración continua.
-Alguna de las herramientas que hemos utilizado para el desarrollo continuo son Codacy y GitHub Actions, Heroku para el despligue, GitHub para la organización de tareas y Clockify para medir el tiempo.
+Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, siguiendo las prácticas de la integración continua, además de gestionar de forma correcta las incidencias y el código fuente.
+
+Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código,  Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo.
 
 ### **1.1 Indicadores del proyecto**
 _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)_
