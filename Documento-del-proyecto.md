@@ -10,6 +10,8 @@ _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar es
 
 git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}'
 [18:25]
+
+
 git log --author="usuario-git" --pretty=oneline
 [12:09]
 
