@@ -45,7 +45,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 Al tratarse de un proyecto de tipo 'single', no procede.
 
 ## **2. Descripción del sistema (1.500 palabras aproximadamente)**
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+Decide es un sistema de votación electrónica, es decir, que mediante el uso de un dispositivo como un ordenador permite realizar votaciones tanto a través de Internet como de forma presencial, en este caso orientado al uso educativo. Utiliza un sistema de votación con voto secreto y seguro criptográficamente, además se presenta como un sistema modular y extensible, es decir, está dividido en módulos. Uno de los puntos a favor en la utilización de decide es que es un proyecto de software libre y público, el código base se puede encontrar en el [repositorio](https://github.com/wadobo/decide).
 
 ## **3. Visión global del proceso de desarrollo**
 En esta sección se explicarán los procesos que se han seguido durante el desarrollo del proyecto.
