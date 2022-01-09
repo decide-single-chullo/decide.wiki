@@ -14,7 +14,7 @@ Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Acti
 | González Boza, Enrique| 44 | 19 | 218 | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
 | Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostar estadísticas |
 | Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar email con el recuento |
-| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Obtener censo mediante un archivo .csv
+| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Obtener censo mediante un archivo .csv y docker
 
 *Alejandro Baños tiene dos cuentas de GitHub: alejandro y alebangon
 
