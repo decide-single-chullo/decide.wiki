@@ -17,12 +17,14 @@ git log --author="usuario-git" --pretty=oneline
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro | 59 | XX | Y | 6 | 17 | API censo y mensaje con el recuento  |
-| Bueno Gómez, Manuel | 62 | xx | Y | 8 | 25 | Votación con varias preguntas |
-| González Boza, Enrique| 44 | XX | Y | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
-| Martín Sánchez, José | 43 | XX | Y | 6 | 6 | Mostar estadísticas |
-| Muñoz Navarro, Juan Luis | 42 | XX | Y | 6 | 15 | Enviar email con el recuento |
-| Santos Ortiz, Pablo | 45 | XX | Y | 6 | 14 | Obtener censo mediante un archivo .csv
+| Baños González, Alejandro | 59 | 22 | 834 | 6 | 17 | API censo y mensaje con el recuento  |
+| Bueno Gómez, Manuel | 62 | 31 | 462 | 8 | 25 | Votación con varias preguntas |
+| González Boza, Enrique| 44 | 19 | 218 | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
+| Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostar estadísticas |
+| Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar email con el recuento |
+| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Obtener censo mediante un archivo .csv
+
+* Alejandro Baños tiene dos cuentas de GitHub: alejandro y alebangon
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
