@@ -37,6 +37,32 @@ Este sistema lo componen 8 módulos independientes, por lo que se puede distribu
 
 ![imagen](https://user-images.githubusercontent.com/73030705/148677734-951cab5e-7330-4e2e-9ebf-3c08f8fb16c6.png)
 
+En este gráfico se puede observar la distribución de los módulos. A continuación vamos a explicar la funcionalidad de cada uno de estos módulos que hemos visto:
+
+* Authentication (Autenticación): Permite autenticar a los votantes y asegurar que no se vota más de una vez o de que solo se vota en las votaciones para las que se está asignado. 
+* Census (Censo): Es el grupo de personas que pueden votar en una votación. Es importante para controlar el voto único y que ningún votante vota en donde no debe votar. 
+* Voting (Votación): Es el módulo central de la aplicación, todos o casi todos los módulos están relacionados con él, Se encarga de definir las preguntas de una votación con sus respectivas opciones y configuraciones.
+* Booth (Cabina de votación): La interfaz para llevar a cabo una votación.
+* Store (Almacenamiento): La función de este es almacenar los votos cifrados en una base de datos donde se crea la relación entre votante y voto para poder controlar sin saber qué se ha votado quién ha votado y quién no.
+* Mixnet (Recuento): Se encarga de la parte criptográfica de la votación, genera claves compartidas para poder cifrar los votos. Es el proceso se separan votante y voto de forma que cuando se obtengan todos los votos no se sepa quién votó qué.
+* Postproc (Post-procesado): Después de realizar el recuento se obtiene una lista de números que debe traducirse en una lista al resultado de la votación. También se encarga de aplicar otras reglas a los resultados.
+* Visualizer (Visualización): Es el que se encarga de mostrar los datos obtenidos de forma entendible, en gráficas, tablas… También se encarga de generar las diferentes salidas de los resultados.
+
+Toda esta información sobre el sistema Decide ha sido obtenida de la siguiente [fuente](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
+
+Una vez explicado de forma general cada uno de los módulos que componen Decide, procedemos a explicar los diferentes cambios e incrementos de funcionalidad implementados:
+
+* Mostrar información relevante en tiempo real: se muestra en la vista de x la informacion x.
+* Implementar llamada API del Censo: Al crear una votación, se llama a la API del censo para incluir automáticamente en el censo el ID de todos los superusuarios y el ID de la votación.
+* Implementar impedir la creación de diferentes preguntas con la misma descripción: Al crear una pregunta para las distintas votaciones no puede tener la misma descripción que otra pregunta ya almacenada en el sistema.
+* Implementar impedir la creación de dos o más votaciones con el mismo nombre: Al crear una votación no puede tener el mismo nombre que otra votación ya almacenada en el sistema.
+* Implementar que una votación pueda ser creada con más de una pregunta: Al crear una votación se pueden añadir más de una pregunta, también se ha impedido que se editen y se borren preguntas que pertenezcan a una votación en curso o finalizada.
+* Implementar enviar un email cuando se haga un recuento con el resultado: Al hacer un tally de una votación terminada se envía el recuento de esta al email del administrador que la realiza.
+* Implementar la importación de censo desde csv: Se puede importar un censo directamente utilizando un archivo csv.
+* Implementar autenticación por email en el sistema: Al autenticarse en el sistema, ya sea como usuario administrador o para realizar votaciones puede utilizarse la pareja de email/password en vez de ya implementada nombre de usuario/password.
+* Implementar mensaje emergente con los resultados al hacer tally: Al hacer un tally de una votación terminada se muestra por pantalla un mensaje con los votos que han recibido las opciones en las que se ha votado.
+
+
 
 ## **3. Visión global del proceso de desarrollo**
 En esta sección se explicarán los procesos que se han seguido durante el desarrollo del proyecto.
