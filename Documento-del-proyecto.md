@@ -35,7 +35,7 @@ Decide es un sistema de votación electrónica, es decir, que mediante el uso de
 
 Este sistema lo componen 8 módulos independientes, por lo que se puede distribuir la carga en diferentes máquinas y es más sencillo a la hora de abordar las tareas, además, entre ellos no tienen dependencia de lenguaje, aunque están conectados entre sí mediante el uso de API(requests).
 
-![imagen](https://user-images.githubusercontent.com/73030705/148677734-951cab5e-7330-4e2e-9ebf-3c08f8fb16c6.png)
+          ![imagen](https://user-images.githubusercontent.com/73030705/148677734-951cab5e-7330-4e2e-9ebf-3c08f8fb16c6.png)
 
 En este gráfico se puede observar la distribución de los módulos. A continuación vamos a explicar la funcionalidad de cada uno de estos módulos que hemos visto:
 
