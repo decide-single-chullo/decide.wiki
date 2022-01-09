@@ -283,10 +283,10 @@ Ejemplo de una pull request cerrada y mergeada tras su revisión:
 
 ![imagen](https://user-images.githubusercontent.com/61095887/148647436-b4d05f51-ec6d-425d-9289-b9a49a5b71ff.png)
 
-## **7. Gestión de la construcción e integración continua**
+## **7. Proceso y gestión: integración continua**
 d
 
-## **8. Gestión de liberaciones, despliegue y entregas**
+## **8. Proceso y gestión: lanzamiento, despliegue y entrega**
 d
 
 ## **Ejercicio de propuesta de cambio**
