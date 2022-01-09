@@ -1,7 +1,7 @@
 ## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, siguiendo las prácticas de la integración continua, además de gestionar de forma correcta las incidencias y el código fuente.
+Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, que es un sistema realizado por antiguos alumnos de la asignatura hace unos años, utilizando el framework de desarrollo web Django basado en Python; siguiendo las prácticas de la integración continua, además de gestionar de forma correcta las incidencias y el código fuente. Las funcionalidades que hemos añadido se ven con detalle en la descripción del sistema. 
 
-Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código,  Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo.
+Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código,  Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo. El uso de estas herramientas además de la gestión de la integración se ven en los siguientes puntos.
 
 ### **1.1 Indicadores del proyecto**
 _(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)_
