@@ -125,7 +125,7 @@ Una vez hecho el _push_ y observado que los cambios están presentes en la rama,
 
 A continuación de aceptarse la _pull request_, la _issue_ pasará a la columna _Done_, y la cerrará el miembro encargado de revisar la tarea.
 
-Tras haberse implementado los cambios en _develop_, y contener esta una versión de pre-producción, se sacará una rama _release_, donde si se producen _bugs_, se solucionarán y se integrará la rama en _develop_ y en _master_.Tras comprobar que no hubiesen errores y está listo se _mergeará_ a _master_ siendo ya una versión de publicación. Si se detectan errores, se arreglarán creando una _hotfix/X.Y.Z_ donde _X Y Z_ es la versión de _master_ que contenía el _bug_.
+Tras haberse implementado los cambios en _develop_, y contener esta una versión de pre-producción, se sacará una rama _release_, donde si se producen _bugs_, se solucionarán y se integrará la rama en _develop_ y en _master_. Tras comprobar que no hubiesen errores y está listo se _mergeará_ a _master_ siendo ya una versión de publicación. Si se detectan errores, se arreglarán creando una _hotfix/X.Y.Z_ donde _X Y Z_ es la versión de _master_ que contenía el _bug_.
 
 
 ## **4. Entorno de desarrollo**
