@@ -132,19 +132,19 @@ Tras haberse implementado los cambios en _develop_, y contener esta una versión
 
 Todos los miembros del equipo comparten entorno de desarrollo:
 
-* Ubuntu 20.04 de forma nativa en sus ordenadores, utilizando ambos la versión 3.8.10 de Python y Visual Studio Code para programar.
+* _Ubuntu 20.04_ de forma nativa en sus ordenadores, utilizando ambos la versión 3.8.10 de _Python_ y _Visual Studio Code_ como _IDE_ de programación.
 
 A continuación, se exponen los pasos que se deben seguir para la instalación del sistema y desplegarlo en nuestra máquina local:
 
-* Para realizar estos pasos, es necesario tener instalado git, postgres, Python, entorno virtual y librerias y tener un archivo local_settings.py.
+* Para realizar estos pasos, es necesario tener instalado _git_, _postgres_, _Python_, entorno virtual y librerias, y además, tener un archivo _local_settings.py_.
 
   * sudo apt-get update
   * sudo apt-get install python3 python3-venv python3-pip postgresql libpq-dev                      
 
-* Para obtener el proyecto en nuestro equipo hacemos git clone https://github.com/decide-single-chullo/decide.git
-* Luego, en la misma carpeta en la que tengamos el repositorio, hacemos python3 -m venv nombredelentorno para crear nuestro entorno virtual. Hacemos source nombredelentorno/bin/activate/ para abrir el entorno virtual.
-* Dentro del entorno, hacemos cd decide y ejecutamos el comando pip install wheel y después pip install -r requirements.txt para tener las dependencias instaladas.
-* Las dependencias dentro de requirements.txt son las siguientes:
+* Para obtener el proyecto en nuestro equipo hacemos _git clone_ https://github.com/decide-single-chullo/decide.git
+* Luego, en la misma carpeta en la que tengamos el repositorio, hacemos _python3 -m venv nombredelentorno_ para crear nuestro entorno virtual. Hacemos _source nombredelentorno/bin/activate/_ para abrir el entorno virtual.
+* Dentro del entorno, hacemos _cd decide_ y ejecutamos el comando _pip install wheel_ y después _pip install -r requirements.txt_ para tener las dependencias instaladas.
+* Las dependencias dentro de _requirements.txt_ son las siguientes:
   * Django==2.0
   * pycryptodome==3.6.6
   * djangorestframework==3.7.7
@@ -159,29 +159,29 @@ A continuación, se exponen los pasos que se deben seguir para la instalación d
   * django-heroku
   * gunicorn
 
-Estas dependencias nos permiten tanto desplegar en local como ser capaces de desplegar en Heroku. Además de estas nombradas, se necesitan otras herramientas para pruebas, virtualización,... entre otras cosas. Estas son:
-* Locust, Selenium, Chromium y su chromedriver, Docker y sus dependencias, Vagrant y Ansible
+Estas dependencias nos permiten tanto desplegar en local como ser capaces de desplegar en _Heroku_. Además de estas nombradas, se necesitan otras herramientas para pruebas, virtualización, entre otras cosas. Estas son:
+* _Locust_, _Selenium_, _Chromium_ y su _chromedriver_, _Docker_ y sus dependencias, _Vagrant_ y _Ansible_.
 
-* Creamos nuestra base de datos en postgres con los siguientes comandos:
-  * sudo su – postgres, para abrir postgres.
+* Creamos nuestra base de datos en _postgres_ con los siguientes comandos:
+  * sudo su – postgres, para abrir _postgres_.
   * psql -c "create user decide with password 'decide'", para crear nuestro usuario.
   * psql -c "create database decidedb owner decide", para crear la base de datos asociada a nuestro usuario.
-  * exit, para salir de postgres.
-* Ahora, haremos cd decide para entrar en la carpeta decide donde se encuentra el archivo manage.py y una vez dentro hacemos:
+  * exit, para salir de _postgres_.
+* Ahora, haremos _cd decide_ para entrar en la carpeta _decide_ donde se encuentra el archivo _manage.py_ y una vez dentro hacemos:
   * ./manage.py migrate, para realizar las migraciones necesarias a nuestra base de datos.
-  * ./manage.py createsuperuser, que iniciará el proceso para crearnos un superusuario en la aplicación y poder acceder a la parte de administración de django. Rellenamos los campos que nos pide.
-  * ./manage.py runserver para lanzar la aplicación, a la cual podremos acceder en http://localhost:8000, y ya tendríamos corriendo decide, solo haría falta ejecutar este comando cada vez que queramos arrancar la aplicación.
+  * ./manage.py createsuperuser, que iniciará el proceso para crearnos un superusuario en la aplicación y poder acceder a la parte de administración de _django_. Rellenamos los campos que nos pide.
+  * ./manage.py runserver para lanzar la aplicación, a la cual podremos acceder en _http://localhost:8000_, y ya tendríamos corriendo _decide_, solo haría falta ejecutar este comando cada vez que queramos arrancar la aplicación.
 
-Por último, para el que solo quisiera desplegar decide en su máquina y no quiera tocar nada del código, puede optar por usar Docker y seguir los siguientes pasos:
+Por último, para el que solo quisiera desplegar _decide_ en su máquina y no quiera tocar nada del código, puede optar por usar _Docker_ y seguir los siguientes pasos:
 
 * git clone https://github.com/decide-single-chullo/decide.git para obtener el proyecto.
-* Luego, cd decide y entramos en la carpeta docker con cd Docker
-* Dentro de la carpeta hacemos docker-compose up
+* Luego, _cd decide_ y entramos en la carpeta _docker_ con _cd Docker_
+* Dentro de la carpeta hacemos _docker-compose up_
 * Cuando se ejecute el proyecto, accedemos a la línea de comandos del contenedor con el comando
 
 `docker exec -it decide_web sh`
 
-* Dentro de la línea de comandos del contenedor declaramos las variables de entorno con los comandos, donde XXXX e YYYY son valores que tendrán que proporcionar los alumnos debido a que no podemos poner credenciales en github por obvias razones:
+* Dentro de la línea de comandos del contenedor declaramos las variables de entorno con los comandos, donde _XXXX_ e _YYYY_ son valores que tendrán que proporcionar los alumnos debido a que no podemos poner credenciales en _github_ por obvias razones:
 
 `USER_MAIL='XXXX'`
 
