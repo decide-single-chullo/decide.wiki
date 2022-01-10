@@ -7,18 +7,21 @@ Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Acti
 
 ### **1.1 Indicadores del proyecto**
 
-Enalce al reporte de Clockify: [Clockify_Time_Report_Summary_10_28_2021-01_12_2022.pdf](https://github.com/decide-single-chullo/decide/files/7836151/Clockify_Time_Report_Summary_10_28_2021-01_12_2022.pdf)
-
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro* | 59 | 22 | 834 | 6 | 17 | API censo y mensaje con el recuento  |
-| Bueno Gómez, Manuel | 62 | 31 | 462 | 8 | 25 | Votación con varias preguntas |
+| Baños González, Alejandro ***<sub>1</sub>** | 59 | 22 | 834 | 6 | 17 | API censo y mensaje con el recuento  |
+| Bueno Gómez, Manuel | 62 | 31 ***<sub>2</sub>** | 462 | 8 | 25 | Votación con varias preguntas |
 | González Boza, Enrique| 44 | 19 | 218 | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
 | Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostar estadísticas |
 | Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar email con el recuento |
 | Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Obtener censo mediante un archivo .csv y docker
 
-*Alejandro Baños tiene dos cuentas de GitHub: alejandro y alebangon
+***
+
+**ACLARACIONES:**
+* 1. Alejandro Baños González ha realizado commits desde dos distintos perfiles (alejandro y alebangon), ya que ha usado tanto la consola como una interfaz de git. Se le han sumado los commits a [alebangon](https://github.com/alebangon) (ver git log --oneline)
+* 2. Tiene unos commits de más respecto a los compañeros debido a arreglos de incidencias previos a la entrega del M3 (heroku) y de sus tareas del M2 (bugfixes)
+
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
