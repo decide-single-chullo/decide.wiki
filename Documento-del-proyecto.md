@@ -431,11 +431,11 @@ A continuación, la persona que ha desarrollado la tarea, cierra la _issue_ corr
 Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la tarea y que tanto el incremento como la aplicación en general funcionan correctamente. Después de haberlo comprobado, pone un comentario en la _pull request_, la confirma y se lleva a cabo el _merge_ a _develop_. Por último, el encargado de la revisión de la tarea se encarga también de cerrar la tarea.
 
 ## **Conclusiones y trabajo futuro**
-Nos gustaría destacar el uso de _git_, que aunque al principio nos costase y no estuviéramos acostumbrados a utilizarlo desde la consola. A medida que hemos avanzado en el proyecto ha sido muy útil el uso, para por ejemplo cambiar de rama, clonar el repositorios, arreglar _commits_ y recuperar versiones de _commits_ anteriores.
+Nos gustaría destacar el uso de _git_, que aunque al principio nos costase y no estuviéramos acostumbrados a utilizarlo desde la consola. A medida que hemos avanzado en el proyecto ha sido muy útil el uso, para por ejemplo cambiar de rama, clonar el repositorio, arreglar _commits_ y recuperar versiones de _commits_ anteriores.
 
 Respecto, al trabajo dentro del grupo hemos seguido el _pair programming_, que consistía en que un miembro de la pareja realizaba el incremento/incidencia y el otro miembro del grupo la revisaba, ya que es un modo que hemos utilizado en otras asignaturas y que nos ha resultado muy útil y fácil de aplicar.
 
-Creemos que el hecho de haber trabajo con un _framework_, como es _Django_, poco visto en la carrera, hubiera sido beneficioso para agilizar nuestro trabajo, el haber tenido una clase en la que se nos explicase un poco su funcionamiento. Esto habría hecho que le hubiéramos tenido que dedicar algo menos a investigar y habernos dedicado mas tiempo a la gestión de la configuración y a la integración continua que creemos lo mas importante de la asignatura,
+Creemos que el hecho de haber trabajo con un _framework_, como es _Django_, poco visto en la carrera, hubiera sido beneficioso para agilizar nuestro trabajo, el haber tenido una clase en la que se nos explicase un poco su funcionamiento. Esto habría hecho que le hubiéramos tenido que dedicar algo menos a investigar y habernos dedicado más tiempo a la gestión de la configuración y a la integración continua que creemos lo mas importante de la asignatura,
 
 Por ultimo, nos gustaría destacar, la utilidad de esta asignatura. Ya que es algo diferente con respecto a las otras asignaturas que cursamos durante la carrera y permite iniciarnos en otra rama de la informática, como es _DevOps_, es decir la gestión de la configuración.
 
