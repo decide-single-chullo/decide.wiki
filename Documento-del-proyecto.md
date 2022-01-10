@@ -84,48 +84,48 @@ Además, hemos implementado que al ir a la url _/visualizer/x_ siendo _x_ el _ID
 ## **3. Visión global del proceso de desarrollo**
 En esta sección se explicarán los procesos que se han seguido durante el desarrollo del proyecto.
 
-La herramienta de gestión principal del proyecto será Github. Al tratarse se un proyecto single tendremos un repositorio general como grupo.
-Para poder realizar nuestras tareas durante el proceso de desarrollo del proyecto se ha creado nuestro repositorio de grupo a partir del que nos aporta la asignatura como proyecto base "Decide"
+La herramienta de gestión principal del proyecto será _Github_. Al tratarse se un proyecto _Single_ tendremos un repositorio general como grupo.
+Para poder realizar nuestras tareas durante el proceso de desarrollo del proyecto se ha creado nuestro repositorio de grupo a partir del que nos aporta la asignatura como proyecto base Decide.
 
 Durante el desarrollo, existen distintas fases y metodologías a seguir (como hacer eventos que se repiten a lo largo del desarrollo):
 
-* Reuniones: Principalmente sesiones online a través de discord. Se repartirán las tareas, atenderán los ruegos y peticiones de los miembros y se trataran temas referentes al proyecto.
+* Reuniones: Principalmente sesiones _online_ a través de _Discord_. Se repartirán las tareas, atenderán los ruegos y peticiones de los miembros y se trataran temas referentes al proyecto.
 
-* Issues: Se crearán en Github y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada issue:
-   * **Título**: nombre de la tarea. Si es una nueva feature, empezará por "Implementar...", si es una incidencia, comenzará por "Incidencia:"
-   * **Personas asignadas**: Un desarrollador y una persona encargada de revisar la pull request que cierre la task cuando esté lista.
-   * **Etiquetas**: una definirá el tipo de issue (feature, configuration, documentation, deployment...) y otra etiqueta para la prioridad. Se usará la etiqueta bug en caso de que se corresponda con un bug a fixear (la issue empezará por Fallo....)
+* _Issues_: Se crearán en _Github_ y cada una corresponderá a un incremento del sistema. Es muy importante cumplimentar toda la información requerida de cada _issue_:
+   * **Título**: nombre de la tarea. Si es una nueva _feature_, empezará por "Implementar...", si es una incidencia, comenzará por "Incidencia:"
+   * **Personas asignadas**: Un desarrollador y una persona encargada de revisar la _pull request_ que cierre la _task_ cuando esté lista.
+   * **Etiquetas**: una definirá el tipo de _issue_ (_feature_, _configuration_, _documentation_, _deployment_...) y otra etiqueta para la prioridad. Se usará la etiqueta _bug_ en caso de que se corresponda con un _bug_ a _fixear_ (la _issue_ empezará por Fallo....)
    * **Proyecto**: El proyecto será uno único durante toda la linea de tiempo de desarrollo del proyecto.
-   * **Milestone**: Relacionará la tarea con un milestone próximo para el cual deberá estar la tarea realizada.
+   * **Milestone**: Relacionará la tarea con un _milestone_ próximo para el cual deberá estar la tarea realizada.
 
-  Las issues pasarán por el sistema habitual de estados, desde su creación en "To Do", pasando por "In progress", hasta llegar a "Done", donde será * * 
-  revisada antes de ser cerrada. Si una issue está en "Done" y se detecta algún error, volverá a "In progress".
+  Las _issues_ pasarán por el sistema habitual de estados, desde su creación en _To Do_, pasando por _In progress_, hasta llegar a _Done_, donde será * * 
+  revisada antes de ser cerrada. Si una _issue_ está en _Done_ y se detecta algún error, volverá a _In progress_.
 
-* Política de ramas: Utilizaremos el sistema que conocemos llamado GitFlow. Con esta metodología, crearemos una rama "develop" a partir de "master". La rama master contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama "feature" a partir de "develop" y cuando esté finializada se incorporará de nuevo a "develop". Siempre que haya que solucionar algun bug se creará una rama "fix" a partir de "develop". Cuando develop llegue a una versión de preproducción, se sacará una release de develop, y si no se detectan bugs, se mergeará a master como versión de publicación, si se diesen bugs, se solucionan y se mergean a master y develop. Si los fallos salen sobre master, se creearán ramas de hotfix sobre master. **Se explicará con detenimiento en el punto relacionado con la gestión de entregas.**
+* Política de ramas: Utilizaremos el sistema que conocemos llamado _GitFlow_. Con esta metodología, crearemos una rama _develop_ a partir de _master_. La rama _master_ contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama _feature_ a partir de _develop_ y cuando esté finializada se incorporará de nuevo a _develop_. Siempre que haya que solucionar algun _bug_ se creará una rama _fix_ a partir de _develop_. Cuando _develop_ llegue a una versión de preproducción, se sacará una _release_ de _develop_, y si no se detectan _bugs_, se mergeará a _master_ como versión de publicación, si se diesen _bugs_, se solucionan y se mergean tanto a _master_ como a _develop_. Si los fallos salen sobre _master_, se creearán ramas de _hotfix_ sobre _master_. **Se explicará con detenimiento en el punto relacionado con la gestión de entregas.**
 
-* Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la issue (EJ: para la issue de feature #18 -> feature/18). Para subir las nuevas funcionalidades, se utilizará la política de commits descrita en esta documentación.
+* Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la _issue_ (EJ: para la _issue_ de _feature_ #18 -> _feature/18_). Para subir las nuevas funcionalidades, se utilizará la política de _commits_ descrita en esta documentación.
 
-* Pull Request: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una pull request con los cambios. Los nuevos cambios irán a la rama develop y será revisada por otro miembro para aceptarse o rechazarse.
+*_ Pull Request_: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una _pull request_ con los cambios. Los nuevos cambios irán a la rama _develop_ y será revisada por otro miembro para aceptarse o rechazarse.
 
-* Github Actions: Hemos usado github actions para la integración continua realizando una build automática ejecutando todos los tests para comprobar el coverage y que todo funciona correctamente cada vez que se mergea/pusea a la rama "develop-workflows".
+* _Github Actions_: Hemos usado github actions para la integración continua realizando una build automática ejecutando todos los tests para comprobar el coverage y que todo funciona correctamente cada vez que se hace _merge/push_ a la rama _develop-workflows_.
 
-* Codacy: Se utilizará para realizar un análisis del código para buscar la máxima calidad y encontrar posibles problemas de seguridad y bad smells a corregir.
+* _Codacy_: Se utilizará para realizar un análisis del código para buscar la máxima calidad y encontrar posibles problemas de seguridad y _bad smells_ a corregir.
 
-* Heroku: Mediante esta herramienta vamos a ser capaces de desplegar nuestra aplicación de manera remota, ya que al tratarse de un servicio de computación en la nube nos permitirá realizar un alojamiento de la aplicación que estamos desarrollando.
+* _Heroku_: Mediante esta herramienta vamos a ser capaces de desplegar nuestra aplicación de manera remota, ya que al tratarse de un servicio de computación en la nube nos permitirá realizar un alojamiento de la aplicación que estamos desarrollando.
 
-* Clockify: Herramienta de gestión y control del tiempo invertido en tareas. Para contabilizar el tiempo de desarrollo en una issue, se creará una tarea en el proyecto en cuestión con el nombre "Issue #XX desarrollo" y en el caso de contabilizar el tiempo de revisión, será "Issue #XX revisión", siendo XX el código de la issue en cuestión.
+* _Clockify_: Herramienta de gestión y control del tiempo invertido en tareas. Para contabilizar el tiempo de desarrollo en una _issue_, se creará una tarea en el proyecto en cuestión con el nombre _Issue #XX desarrollo_ y en el caso de contabilizar el tiempo de revisión, será _Issue #XX revisión_, siendo _XX_ el código de la _issue_ en cuestión.
 
-* Docker: esta herramienta la vamos a utilizar para el despliegue de la aplicación dentro de un contenedor de software.
+* _Docker_: esta herramienta la vamos a utilizar para el despliegue de la aplicación dentro de un contenedor de _software_.
 
-Como ejemplo, se sugiere una incidencia generada debido a cambios en otras features de compañeros, y habría que añadir por ejemplo, nuevos atributos en algún modelo:
+Como ejemplo, se sugiere una incidencia generada debido a cambios en otras _features_ de compañeros, y habría que añadir, para este ejemplo en concreto nuevos atributos en algún modelo:
 
-Creamos la issue atendiendo al apartado que explica la _Gestión de Incidencias_. Esta issue se completará añadiendo una persona encargada y otra revisora, así como sus etiquetas correspondientes. Después, la issue se pasará a “To Do” cuando se empiece a abordar y se resolverá creando la rama “_fix/editModel_” tal y como se explica en el apartado _Gestión del código fuente_. El desarrollador trabajará en local y una vez haya finalizado realizará el _commit_ siguiendo las pautas comentadas a modo de plantilla en el apartado de _Gestión del código_ _fuente_, asociando la _issue_ en el mensaje de _commit_ (Issue #X) junto a una breve explicación.
+Creamos la _issue_ atendiendo al apartado que explica la _Gestión de Incidencias_. Esta _issue_ se completará añadiendo una persona encargada y otra revisora, así como sus etiquetas correspondientes. Después, la _issue_ se pasará a _To Do_ cuando se empiece a abordar y se resolverá creando la rama _fix/editModel_ tal y como se explica en el apartado _Gestión del código fuente_. El desarrollador trabajará en local y una vez haya finalizado realizará el _commit_ siguiendo las pautas comentadas a modo de plantilla en el apartado de _Gestión del código_ _fuente_, asociando la _issue_ en el mensaje de _commit_ (_Issue #X_) junto a una breve explicación.
 
-Una vez hecho el _push_ y observado que los cambios están presentes en la rama, se debe realizar la _pull request_ a _develop_, donde el compañero asignado para revisión deberá realizar esta revisión para poder después aceptar o rechazar los cambios sugeridos en la _pull request_. Si se acepta, se mergeará la rama a develop y si se rechaza, se continuará desarrollando en la rama hasta resolverse las incidencias.
+Una vez hecho el _push_ y observado que los cambios están presentes en la rama, se debe realizar la _pull request_ a _develop_, donde el compañero asignado para revisar deberá realizar esta revisión para poder después aceptar o rechazar los cambios sugeridos en la _pull request_. Si se acepta, se _mergeará_ la rama a _develop_ y si se rechaza, se continuará desarrollando en la rama hasta resolverse las incidencias.
 
-A continuación de aceptarse la pull request, la issue pasará a la columna "Done", y la cerrará el miembro encargado de revisar la tarea.
+A continuación de aceptarse la _pull request_, la _issue_ pasará a la columna _Done_, y la cerrará el miembro encargado de revisar la tarea.
 
-Tras haberse implementado los cambios en develop, y contener esta una versión de pre-producción, se sacará una rama release, donde si se producen bugs, se solucionarán y se integrará la rama en develop y en master.Tras comprobar que no hubiesen errores y está listo se mergeará a master siendo ya una versión de publicación. Si se detectan errores, se arreglarán creando una hotfix/X.Y.Z donde X Y Z es la versión de master que contenía el bug.
+Tras haberse implementado los cambios en _develop_, y contener esta una versión de pre-producción, se sacará una rama _release_, donde si se producen _bugs_, se solucionarán y se integrará la rama en _develop_ y en _master_.Tras comprobar que no hubiesen errores y está listo se _mergeará_ a _master_ siendo ya una versión de publicación. Si se detectan errores, se arreglarán creando una _hotfix/X.Y.Z_ donde _X Y Z_ es la versión de _master_ que contenía el _bug_.
 
 
 ## **4. Entorno de desarrollo**
