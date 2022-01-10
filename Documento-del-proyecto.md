@@ -105,7 +105,7 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 
 * Pull Request: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una pull request con los cambios. Los nuevos cambios irán a la rama develop y será revisada por otro miembro para aceptarse o rechazarse.
 
-* Github Actions (integración continua): no procede por ahora
+* Github Actions: Hemos usado github actions para la integración continua realizando una build automática ejecutando todos los tests para comprobar el coverage y que todo funciona correctamente cada vez que se mergea/pusea a la rama "develop-workflows".
 
 * Codacy: Se utilizará para realizar un análisis del código para buscar la máxima calidad y encontrar posibles problemas de seguridad y bad smells a corregir.
 
