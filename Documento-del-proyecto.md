@@ -26,14 +26,14 @@ En general son las herramientas proporcionadas por la asignatura, el uso de esta
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* Commits: solo los commits hechos por miembros del equipo, sin contar los commits previos a nuestro fork.
-* LoC (líneas de código): solo contar las líneas insertadas por el equipo indivualmente y no las que ya existían.
-* Test: solo contar los test añadidos al proyecto por cada miembro.
-* Issues: contar las issues asignadas por miembro, incluyendo en las que participa como revisor y las de documentación.
-* Incremento: principal/es incremento funcional/es del que se ha/hayan hecho cargo cada miembro del equipo de proyecto.
+* Commits: todos los commits hechos por miembros del equipo, sin contar los commits previos a nuestro fork.
+* LoC (líneas de código): todas las líneas insertadas por cada miembro del equipo indivualmente y no las que ya existían.
+* Test: todos los test añadidos al proyecto por cada miembro del equipo individualmente.
+* Issues: todas las issues asignadas por miembro del equipo, incluyendo en las que participa como revisor y las de documentación.
+* Incremento: principal/es incremento/s funcional/es del que se ha/hayan hecho cargo cada miembro del equipo del proyecto.
 
 ### **1.2 Integración con otros equipos**
-Al tratarse de un proyecto de tipo 'single', no procede.
+Al tratarse de un proyecto de tipo _Single_, no procede.
 
 ## **2. Descripción del sistema**
 Decide es un sistema de votación electrónica, es decir, que mediante el uso de un dispositivo como un ordenador permite realizar votaciones tanto a través de Internet como de forma presencial, en este caso orientado al uso educativo. Utiliza un sistema de votación con voto secreto y seguro criptográficamente, además se presenta como un sistema modular y extensible, es decir, está dividido en módulos. Uno de los puntos a favor en la utilización de decide es que es un proyecto de software libre y público, el código base se puede encontrar en el [repositorio](https://github.com/wadobo/decide).
