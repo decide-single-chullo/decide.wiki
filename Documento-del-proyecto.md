@@ -304,7 +304,9 @@ Ejemplo de una pull request cerrada y mergeada tras su revisión:
 
 ## **7. Proceso y gestión: integración continua**
 Para la integración continua en nuestro proyecto hemos optado por usar Github actions para ejecutar un conjunto de instrucciones cada vez que se hace push a esta rama o un merge. Estas instrucciones contienen comandos para la ejecución de migraciones, variables del entorno necesarias para la ejecución del proyecto y ejecuta todos los tests del proyecto, además de mostrar el coverage de la aplicación. El fichero tiene este formato:
-`name: Python application
+
+`
+name: Python application
 
 on: [push]
 
@@ -347,10 +349,10 @@ jobs:
           project-token: ${{ secrets.CODACY_PROJECT_TOKEN }}
           coverage-reports: decide/coverage.xml`
 Como podemos observar, se especifica la base de datos y se instalan todos los requirements, además de codacy, que no está incluido en el requirements.txt. En los steps para ejecutar los tests se especifican las siguientes líneas de código:
-`USER_MAIL='${{ secrets.USER_MAIL }}'
-USER_MAIL_PASSWORD='${{ secrets.USER_MAIL_PASSWORD }}'
-export USER_MAIL
-export USER_MAIL_PASSWORD`
+`USER_MAIL='${{ secrets.USER_MAIL }}'`
+`USER_MAIL_PASSWORD='${{ secrets.USER_MAIL_PASSWORD }}'`
+`export USER_MAIL`
+`export USER_MAIL_PASSWORD`
 Estas líneas son dependencias de las librerías que usamos para el envío por correo del recuento de votos y son necesarias para ejecutar cualquier comando de "./manage.py", cogen de los _secrets_ del repositorio las credenciales desde las que se envía el correo. Es importante recalcar que hemos intentado realizar un despliegue automático al completar el _build_ y, de hecho, lo conseguimos para el M2, aún así, al incorporar las nuevas funcionalidades no hemos sido capaces de automatizar el despliegue de esta manera, por lo que al final optamos por volver a usar la rama _develop-heroku_ para hacer un despliegue independiente. Los test de _selenium_ no hemos conseguido que funcionaran con _actions_ ya que daban error de _timeout_ aún especificando que se instalen las dependencias de _selenium_ en el script, por lo que en la rama están actualmente comentados.
 
 ## **8. Proceso y gestión: lanzamiento, despliegue y entrega**
