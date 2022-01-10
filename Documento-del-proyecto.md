@@ -23,7 +23,7 @@ En general son las herramientas proporcionadas por la asignatura, el uso de esta
 * ***<sub>1</sub>** Alejandro Baños González ha realizado _commits_ desde dos distintos perfiles (alejandro y alebangon), ya que ha usado tanto la consola como una interfaz de _git_. Se le han sumado los _commits_ a [alebangon](https://github.com/alebangon) (ver git log --oneline)
 * ***<sub>2</sub>** Manuel Bueno Gómez tiene varios _commits_ de más respecto a los compañeros debido a _mergeos_ de _develop_ a las ramas necesarias, arreglos de incidencias previos a la entrega del M3 (_Heroku_) y de sus tareas del M2 (_bugfixes_)
 
-Para las horas del proyecto por miembro y tarea, ver informe de _Clockify _aquí: ([Informe](https://github.com/decide-single-chullo/decide/files/7842259/Clockify_Time_Report_Summary_10_28_2021-01_10_2022.pdf))
+Para las horas del proyecto por miembro y tarea, ver informe de _Clockify_aquí: ([Informe](https://github.com/decide-single-chullo/decide/files/7842259/Clockify_Time_Report_Summary_10_28_2021-01_10_2022.pdf))
 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
