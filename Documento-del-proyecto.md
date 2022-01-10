@@ -3,18 +3,18 @@ Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcional
 
 Nuestro grupo, al ser de proyecto tipo single, se ha centrado en seguir las directrices de la guía de la wiki de la asignatura para saber como afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
 
-Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código,  Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo. En general son las herramientas proporcionadas por la asignatura, El uso de estas y su gestión se ven en los siguientes puntos. 
+Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código, Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo. En general son las herramientas proporcionadas por la asignatura, El uso de estas y su gestión se ven en los siguientes puntos. 
 
 ### **1.1 Indicadores del proyecto**
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro ***<sub>1</sub>** | 59 | 22 | 834 | 6 | 17 | API censo y mensaje con el recuento  |
+| Baños González, Alejandro ***<sub>1</sub>** | 59 | 22 | 834 | 6 | 17 | API censo y mensaje emergente tras recuento de votos |
 | Bueno Gómez, Manuel | 62 | 31 ***<sub>2</sub>** | 462 | 8 | 25 | Votación con varias preguntas |
-| González Boza, Enrique| 44 | 19 | 218 | 8 | 15 | Nombre votación y descripción de pregunta único, despliegue Heroku |
-| Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostar estadísticas |
+| González Boza, Enrique| 44 | 19 | 218 | 8 | 15 | Nombre votación y de pregunta único y autenticación por email |
+| Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostrar estadísticas de la votación |
 | Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar email con el recuento |
-| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Obtener censo mediante un archivo .csv y docker
+| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Importación del censo en formato .csv |
 
 ***
 
