@@ -268,7 +268,7 @@ Por tanto, podemos distinguir dos ramas principales:
 
 **Ramas para preparar lanzamientos:**
 
-* La rama release nace cuando develop tiene una versión revisada y lista para entrar en pre-producción. Por lo tanto la rama release se crea desde develop, y contiene una versión previa a una versión de producción, hasta que se mergee a master y se convierta en una versión final de entrega.
+* La rama release nace cuando develop tiene una versión revisada y lista para entrar en pre-producción. Por lo tanto la rama release se crea desde develop,y se nombra con la versión que corresponda, por ejemplo, la primera versión de release será _release/1.0.0_ e irá aumentando en versión aplicando la teoría de gestión de versiones mayores, menores o arreglos. Esta rama _release/1.0.0_ contiene una versión previa a una versión de producción, hasta que se mergee a master y se convierta en una versión final de entrega.
 * Si se hacen correcciones en la rama release, se deberá mergear tanto en master como en develop, para mantener ambas ramas actualizadas y corregidas.
 
 **Ramas para bugs durante la fase de implementación:**
