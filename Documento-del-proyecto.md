@@ -305,54 +305,18 @@ Ejemplo de una pull request cerrada y mergeada tras su revisión:
 ## **7. Proceso y gestión: integración continua**
 Para la integración continua en nuestro proyecto hemos optado por usar Github actions para ejecutar un conjunto de instrucciones cada vez que se hace push a esta rama o un merge. Estas instrucciones contienen comandos para la ejecución de migraciones, variables del entorno necesarias para la ejecución del proyecto y ejecuta todos los tests del proyecto, además de mostrar el coverage de la aplicación. El fichero tiene este formato:
 
-`
-name: Python application
+![image](https://user-images.githubusercontent.com/60976606/148824918-25d06cdc-30c4-48ba-82c6-3c5133ea08a2.png)
 
-on: [push]
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    services:
-      postgres:
-        image: postgres:10.8
-        env:
-          POSTGRES_USER: decide
-          POSTGRES_PASSWORD: decide
-          POSTGRES_DB: decide
-        ports:
-          - 5432:5432
-        # needed because the postgres container does not provide a healthcheck
-        options: --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 5
-
-    steps:
-    - uses: actions/checkout@v1
-    - name: Set up Python 3.8
-      uses: actions/setup-python@v1
-      with:
-        python-version: 3.8
-    - name: psycopg2 prerequisites
-      run: sudo apt-get install libpq-dev
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install -r requirements.txt
-        pip install codacy-coverage
-    - name: Run migrations
-      run: cd decide;USER_MAIL='${{ secrets.USER_MAIL }}';USER_MAIL_PASSWORD='${{ secrets.USER_MAIL_PASSWORD }}';export USER_MAIL;export USER_MAIL_PASSWORD;python manage.py makemigrations;python manage.py migrate
-    - name: Run tests     
-      run: cd decide;sudo apt-get install chromium-browser chromium-chromedriver;USER_MAIL='${{ secrets.USER_MAIL }}';USER_MAIL_PASSWORD='${{ secrets.USER_MAIL_PASSWORD }}';export USER_MAIL;export USER_MAIL_PASSWORD;coverage run --branch --source=. ./manage.py test; coverage xml;
-    - name: Codacy Coverage Reporter
-      uses: codacy/codacy-coverage-reporter-action@v1.1.0
-      with:
-          project-token: ${{ secrets.CODACY_PROJECT_TOKEN }}
-          coverage-reports: decide/coverage.xml`
 Como podemos observar, se especifica la base de datos y se instalan todos los requirements, además de codacy, que no está incluido en el requirements.txt. En los steps para ejecutar los tests se especifican las siguientes líneas de código:
+
 `USER_MAIL='${{ secrets.USER_MAIL }}'`
+
 `USER_MAIL_PASSWORD='${{ secrets.USER_MAIL_PASSWORD }}'`
+
 `export USER_MAIL`
+
 `export USER_MAIL_PASSWORD`
+
 Estas líneas son dependencias de las librerías que usamos para el envío por correo del recuento de votos y son necesarias para ejecutar cualquier comando de "./manage.py", cogen de los _secrets_ del repositorio las credenciales desde las que se envía el correo. Es importante recalcar que hemos intentado realizar un despliegue automático al completar el _build_ y, de hecho, lo conseguimos para el M2, aún así, al incorporar las nuevas funcionalidades no hemos sido capaces de automatizar el despliegue de esta manera, por lo que al final optamos por volver a usar la rama _develop-heroku_ para hacer un despliegue independiente. Los test de _selenium_ no hemos conseguido que funcionaran con _actions_ ya que daban error de _timeout_ aún especificando que se instalen las dependencias de _selenium_ en el script, por lo que en la rama están actualmente comentados.
 
 ## **8. Proceso y gestión: lanzamiento, despliegue y entrega**
