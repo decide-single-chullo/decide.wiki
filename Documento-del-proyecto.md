@@ -376,15 +376,13 @@ Como se ha explicado con anterioridad, al hacer uso de _GitFlow_, con _develop_ 
 
 ### **8.2 Despliegue**
 
-Ese proceso pasa por la gestión de integración continua, a través de la rama _develop-workflow_, se gestiona la construcción y el despliegue tal como se vio en las prácticas de la asignatura.
+El despliegue en nuestro proyecto se realiza en la rama develop-heroku, cuando aparece una release, es decir, develop llega a una versión de lanzamiento, develop se mergea a las tres ramas auxiliares para gestionar integración continua, docker y heroku.
 
-Los pasos definidos según la configuración son:
+Para este caso, develop-heroku, como ha habido antes un deploy exitoso donde funciona heroku completamente probado, al hacerse cambios en la rama que gestiona el deploy bastará con hacer:
 
- * Ejecutar los _tests_
- * Cobertura de _Codacy_
- * Despliegue en _Heroku_
- 
-Si todo funciona correctamente, tras el _commit_ que ejecute todo este proceso, se desplegará automaticamente en _Heroku_.
+_**git push heroku develop-heroku:master**_
+
+Esto forzará el re-despliegue y se podrá acceder a la aplicación correctamente desplegada si no hay errores, en el mejor de los casos.
 
 ### **8.3 Entregas**
 
