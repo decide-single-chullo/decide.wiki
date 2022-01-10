@@ -61,12 +61,12 @@ Toda esta información sobre el sistema Decide ha sido obtenida de la siguiente 
 Una vez explicado de forma general cada uno de los módulos que componen Decide, procedemos a explicar los diferentes cambios e incrementos de funcionalidad implementados:
 
 * **Mostrar información relevante en tiempo real**: se muestra en la vista de _visualizer_ la información porcentaje de censo y número total de votos.
-* **Implementar llamada API del Censo**: Al crear una votación, se llama a la _API_ del censo para incluir automáticamente en el censo el _ID_ de todos los superusuarios y el _ID_ de la votación.
+* **Implementar llamada _API_ del Censo**: Al crear una votación, se llama a la _API_ del censo para incluir automáticamente en el censo el _ID_ de todos los superusuarios y el _ID_ de la votación.
 * **Implementar impedir la creación de diferentes preguntas con la misma descripción**: Al crear una pregunta para las distintas votaciones no puede tener la misma descripción que otra pregunta ya almacenada en el sistema.
 * **Implementar impedir la creación de dos o más votaciones con el mismo nombre**: Al crear una votación no puede tener el mismo nombre que otra votación ya almacenada en el sistema.
 * **Implementar que una votación pueda ser creada con más de una pregunta**: Al crear una votación se pueden añadir más de una pregunta, también se ha impedido que se editen y se borren preguntas que pertenezcan a una votación en curso o finalizada.
-* **Implementar enviar un email cuando se haga un recuento con el resultado**: Al hacer un _tally_ de una votación terminada se envía el recuento de esta al email del administrador que la realiza.
-* **Implementar la importación de censo desde csv**: Se puede importar un censo directamente utilizando un archivo _csv_.
+* **Implementar enviar un _email_ cuando se haga un recuento con el resultado**: Al hacer un _tally_ de una votación terminada se envía el recuento de esta al email del administrador que la realiza.
+* **Implementar la importación de censo desde _csv_**: Se puede importar un censo directamente utilizando un archivo _csv_.
 * **Implementar autenticación por _email_ en el sistema**: Al autenticarse en el sistema, ya sea como usuario administrador o para realizar votaciones puede utilizarse la pareja de _email/password_ en vez de ya implementada nombre de usuario/password.
 * **Implementar mensaje emergente con los resultados al hacer _tally_**: Al hacer un _tally_ de una votación terminada se muestra por pantalla un mensaje con los votos que han recibido las opciones en las que se ha votado.
 
