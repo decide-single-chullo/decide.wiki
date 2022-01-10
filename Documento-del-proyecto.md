@@ -45,7 +45,7 @@ Este sistema lo componen 8 módulos independientes, por lo que se puede distribu
 
 ![imagen](https://user-images.githubusercontent.com/73030705/148677734-951cab5e-7330-4e2e-9ebf-3c08f8fb16c6.png)
 
-En este gráfico se puede observar la distribución de los módulos. A continuación vamos a explicar la funcionalidad de cada uno de estos módulos que hemos visto:
+En este gráfico se puede observar la distribución de los módulos. A continuación vamos a explicar la funcionalidad de cada uno de estos:
 
 * **Authentication (Autenticación)**: Permite autenticar a los votantes y asegurar que no se vota más de una vez o de que solo se vota en las votaciones para las que se está asignado. 
 * **Census (Censo)**: Es el grupo de personas que pueden votar en una votación. Es importante para controlar el voto único y que ningún votante vota en donde no debe votar. 
