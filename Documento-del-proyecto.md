@@ -10,12 +10,12 @@ En general son las herramientas proporcionadas por la asignatura, el uso de esta
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro ***<sub>1</sub>** | 59 | 22 | 834 | 6 | 17 | _API_ censo y mensaje emergente tras recuento de votos |
-| Bueno Gómez, Manuel | 62 | 31 ***<sub>2</sub>** | 462 | 8 | 25 | Votación con varias preguntas |
-| González Boza, Enrique| 44 | 19 | 218 | 9 | 16 | Nombre votación único, descripción pregunta único y autenticación por _email_ |
-| Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostrar estadísticas de la votación |
-| Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar _email_ con el recuento |
-| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Importación del censo en formato _.csv_ |
+| Baños González, Alejandro ***<sub>1</sub>** | 59 | 22 | 834 | 6 | 18 | _API_ censo y mensaje emergente tras recuento de votos |
+| Bueno Gómez, Manuel | 62 | 31 ***<sub>2</sub>** | 462 | 8 | 26 | Votación con varias preguntas |
+| González Boza, Enrique| 44 | 19 | 218 | 9 | 17 | Nombre votación único, descripción pregunta único y autenticación por _email_ |
+| Martín Sánchez, José | 43 | 11 | 150 | 6 | 7 | Mostrar estadísticas de la votación |
+| Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 16 | Enviar _email_ con el recuento |
+| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 15 | Importación del censo en formato _.csv_ |
 
 ***
 
