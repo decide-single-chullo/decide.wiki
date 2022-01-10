@@ -9,7 +9,7 @@
 * [Baños González, Alejandro](https://github.com/alebangon)
 * [Bueno Gómez, Manuel](https://github.com/manbuegom)
 * [González Boza, Enrique](https://github.com/enrgonboz)
-* [Martin Sánchez, José](https://github.com/josmarsan24)
+* [Martín Sánchez, José](https://github.com/josmarsan24)
 * [Muñoz Navarro, Juan Luis](https://github.com/juamunnav)
 * [Santos Ortiz, Pablo](https://github.com/pabsanort2) 
 
@@ -36,7 +36,7 @@
 ## ACTA 2021-02
 
 * Fecha 13/11/2021
-* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, Pablo Santos Ortiz y José Martin Sánchez
+* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, Pablo Santos Ortiz y José Martín Sánchez
 * Acuerdos tomados:
    * Acuerdo 2021-02-01: Reparto de tareas de los incrementos del proyecto
    * Acuerdo 2021-02-02: Aclaración de procesos de trabajo a seguir durante el desarrollo.
@@ -44,7 +44,7 @@
 ## ACTA 2021-03
 
 * Fecha 30/12/2021
-* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro y José Martin Sánchez
+* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro y José Martín Sánchez
 * Acuerdos tomados:
    * Acuerdo 2021-03-01: Fecha para terminar incrementos del m2 que han dado problemas.
    * Acuerdo 2021-03-02: Puesto en conocimiento el 20% restante del proyecto y las fechas de finalización para entrega de M3.
@@ -54,7 +54,7 @@
 ## ACTA 2022-01
 
 * Fecha 07/01/2022
-* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, José Martin Sánchez y Pablo Santos Ortiz
+* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, José Martín Sánchez y Pablo Santos Ortiz
 * Acuerdos tomados:
    * Acuerdo 2022-01-01: Tras la reunión con develop lista en una versión final, volcarla en la rama de integración continua y docker
    * Acuerdo 2022-01-02: Creación de la primera rama release
@@ -64,7 +64,7 @@
 ## ACTA 2022-02
 
 * Fecha 09/01/2022
-* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, José Martin Sánchez y Pablo Santos Ortiz
+* Asistentes: Alejandro Baños González, Manuel Bueno Gómez, Enrique González Boza, Juan Luis Muñoz Navarro, José Martín Sánchez y Pablo Santos Ortiz
 * Acuerdos tomados:
    * Acuerdo 2022-02-01: Grabado el video y entregado el formulario. Revisado detalles finales
    * Acuerdo 2022-02-02: Version final publicada en master y listo para la entrega
