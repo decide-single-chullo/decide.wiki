@@ -20,8 +20,8 @@ En general son las herramientas proporcionadas por la asignatura, el uso de esta
 ***
 
 **ACLARACIONES:**
-* *¹ Alejandro Baños González ha realizado commits desde dos distintos perfiles (alejandro y alebangon), ya que ha usado tanto la consola como una interfaz de git. Se le han sumado los commits a [alebangon](https://github.com/alebangon) (ver git log --oneline)
-* *2 Tiene unos commits de más respecto a los compañeros debido a arreglos de incidencias previos a la entrega del M3 (heroku) y de sus tareas del M2 (bugfixes)
+*¹ Alejandro Baños González ha realizado commits desde dos distintos perfiles (alejandro y alebangon), ya que ha usado tanto la consola como una interfaz de git. Se le han sumado los commits a [alebangon](https://github.com/alebangon) (ver git log --oneline)
+*2 Tiene unos commits de más respecto a los compañeros debido a arreglos de incidencias previos a la entrega del M3 (heroku) y de sus tareas del M2 (bugfixes)
 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
