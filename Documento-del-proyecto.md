@@ -1,4 +1,4 @@
-* **NOTA:** Ante cualquier similitud de información que haya entre el README.txt del apartado _<Code>_ de _github_ y esta _Wiki_, se priorizará y tendrá preferencia siempre, el contenido que se presenta en el apartado a continuación, es decir, esta documentación.
+* **NOTA:** Ante cualquier similitud de información que haya entre el README.txt del apartado _Code_ de _github_ y esta _Wiki_, se priorizará y tendrá preferencia siempre, el contenido que se presenta en el apartado a continuación, es decir, esta documentación.
 
 ## **1. Resumen ejecutivo**
 Nuestro objetivo como proyecto _Single_ era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico _Decide_, que es un proyecto de origen educativo, utilizando el _framework_ de desarrollo web _Django_ basado en _Python_; siguiendo prácticas de integración continua, de gestión de incidencias y de gestión de código fuente.
