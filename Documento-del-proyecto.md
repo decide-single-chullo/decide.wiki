@@ -68,6 +68,14 @@ Una vez explicado de forma general cada uno de los módulos que componen Decide,
 * **Implementar autenticación por email en el sistema**: Al autenticarse en el sistema, ya sea como usuario administrador o para realizar votaciones puede utilizarse la pareja de email/password en vez de ya implementada nombre de usuario/password.
 * **Implementar mensaje emergente con los resultados al hacer tally**: Al hacer un tally de una votación terminada se muestra por pantalla un mensaje con los votos que han recibido las opciones en las que se ha votado.
 
+Para lograr votar como administrador, un usuario deberá hacer login como superusuario en "/admin" y crear una auth cuya url sea la url en la que esté desplegada la aplicación, una vez hecho esto deberá crear las preguntas, que tendrán diferentes opciones(mínimo 2). Ahora el usuario podrá crear una votación especificando un nombre y descripción únicos, la(s) pregunta(s) que quiera encuestar y seleccionar el auth creado anteriormente. Una vez se ha creado la votación se deberá iniciar usando la opción "Start" en el menú desplegable dentro del listado de votaciones, con esta acción se añadirán al censo todos los superusuarios del sistema, por lo que no hará falta añadirlos manualmente, eso sí, para incluir más usuarios en el censo habría que, o bien añadirlos uno a uno manualmente con la id del usuario y la id de la votación(podemos obtener ambas desde la url para editarlos), o bien añadir un fichero csv a "/census/upload" con el siguiente formato:
+![image](https://user-images.githubusercontent.com/60976606/148803730-066bec7b-7267-4e16-95de-610755f956ba.png)
+
+Una vez se hayan añadido al censo los usuarios que vayan a votar, tendrán habilitado el voto desde "/booth/x/y" donde "x" es la ID de la votación e "y" es la ID de la primera pregunta de la votación. Cuando se decida terminar la votación, se accederá de nuevo a "/admin/voting/voting", se seleccionará la votación y se marcará en el menú desplegable la opción "Stop", una vez parada, podremos seleccionar la opción "Tally" dentro del desplegable para recontar los votos. Tras ejecutarse el recuento, saldrá un mensaje emergente en la parte superior de la página indicando las opciones de la votación que han recibido votos y los votos que ha recibido cada una, además, se recibirá un correo en el email asignado al usuario que inicia el recuento que contendrá el número total de votos que ha recibido la votación.
+
+Además, hemos implementado que al ir a la url "/visualizer/x" siendo "x" el ID de la votación, podremos ver qué porcentaje del censo a votado y el número de votos reales a tiempo real
+
+![image](https://user-images.githubusercontent.com/60976606/148810638-d7c70fdf-3783-4447-85fc-3ef3673cdcca.png)
 
 
 ## **3. Visión global del proceso de desarrollo**
