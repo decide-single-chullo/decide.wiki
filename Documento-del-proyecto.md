@@ -1,5 +1,5 @@
 ## **1. Resumen ejecutivo**
-Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, que es un proyecto de origen educativo, utilizando el framework de desarrollo web Django basado en Python; siguiendo las prácticas de la integración continua, además de gestionar de forma correcta las incidencias y el código fuente.
+Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico Decide, que es un proyecto de origen educativo, utilizando el framework de desarrollo web Django basado en Python; siguiendo prácticas de integración continua, de gestión de incidencias y de gestión de código fuente.
 
 Nuestro grupo, al ser de proyecto tipo single, se ha centrado en seguir las directrices de la guía de la wiki de la asignatura para saber como afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
 
