@@ -107,7 +107,7 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 
 * Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la _issue_ (EJ: para la _issue_ de _feature_ #18 -> _feature/18_). Para subir las nuevas funcionalidades, se utilizará la política de _commits_ descrita en esta documentación.
 
-*_Pull Request_: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una _pull request_ con los cambios. Los nuevos cambios irán a la rama _develop_ y será revisada por otro miembro para aceptarse o rechazarse.
+* _Pull Request_: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una _pull request_ con los cambios. Los nuevos cambios irán a la rama _develop_ y será revisada por otro miembro para aceptarse o rechazarse.
 
 * _Github Actions_: Hemos usado github actions para la integración continua realizando una build automática ejecutando todos los tests para comprobar el coverage y que todo funciona correctamente cada vez que se hace _merge/push_ a la rama _develop-workflows_.
 
