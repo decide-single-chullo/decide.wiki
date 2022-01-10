@@ -1,9 +1,9 @@
 ## **1. Resumen ejecutivo**
 Nuestro objetivo como proyecto _Single_ era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico _Decide_, que es un proyecto de origen educativo, utilizando el _framework_ de desarrollo web _Django_ basado en _Python_; siguiendo prácticas de integración continua, de gestión de incidencias y de gestión de código fuente.
 
-Nuestro grupo, al ser de proyecto tipo _Single_, se ha centrado en seguir las directrices de la guía de la _Wiki_ de la asignatura para saber como afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
+Nuestro grupo, al ser de proyecto tipo _Single_, se ha centrado en seguir las directrices de la guía de la _Wiki_ de la asignatura para saber cómo afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
 
-Las herramientas que hemos utilizado son: para la integración continua _GitHub Actions_, para calidad del código _Codacy_, para el despligue _Heroku_, para el repositorio de código y la organización de tareas _GitHub_, y para la medición de los tiempos dedicados a cada tarea _Clockify_.
+Las herramientas que hemos utilizado son: para la integración continua _GitHub Actions_, para calidad del código _Codacy_, para el despliegue _Heroku_, para el repositorio de código y la organización de tareas _GitHub_, y para la medición de los tiempos dedicados a cada tarea _Clockify_.
 En general son las herramientas proporcionadas por la asignatura, el uso de estas y sus distintas gestiones se tratan más a fondo en el resto de la _Wiki_. 
 
 ### **1.1 Indicadores del proyecto**
@@ -27,7 +27,7 @@ En general son las herramientas proporcionadas por la asignatura, el uso de esta
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
 * **Commits**: todos los _commits_ hechos por miembros del equipo, sin contar los _commits_ previos a nuestro _fork_.
-* **LoC** (líneas de código): todas las líneas insertadas por cada miembro del equipo indivualmente y no las que ya existían.
+* **LoC** (líneas de código): todas las líneas insertadas por cada miembro del equipo individualmente y no las que ya existían.
 * **Test**: todos los test añadidos al proyecto por cada miembro del equipo individualmente.
 * **Issues**: todas las _issues_ asignadas por miembro del equipo, incluyendo en las que participa como revisor y las de documentación.
 * **Incremento**: principal/es incremento/s funcional/es del que se ha/hayan hecho cargo cada miembro del equipo del proyecto.
@@ -101,7 +101,7 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
   Las _issues_ pasarán por el sistema habitual de estados, desde su creación en _To Do_, pasando por _In progress_, hasta llegar a _Done_, donde será * * 
   revisada antes de ser cerrada. Si una _issue_ está en _Done_ y se detecta algún error, volverá a _In progress_.
 
-* Política de ramas: Utilizaremos el sistema que conocemos llamado _GitFlow_. Con esta metodología, crearemos una rama _develop_ a partir de _master_. La rama _master_ contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama _feature_ a partir de _develop_ y cuando esté finializada se incorporará de nuevo a _develop_. Siempre que haya que solucionar algun _bug_ se creará una rama _fix_ a partir de _develop_. Cuando _develop_ llegue a una versión de preproducción, se sacará una _release_ de _develop_, y si no se detectan _bugs_, se mergeará a _master_ como versión de publicación, si se diesen _bugs_, se solucionan y se mergean tanto a _master_ como a _develop_. Si los fallos salen sobre _master_, se creearán ramas de _hotfix_ sobre _master_. **Se explicará con detenimiento en el punto relacionado con la gestión de entregas.**
+* Política de ramas: Utilizaremos el sistema que conocemos llamado _GitFlow_. Con esta metodología, crearemos una rama _develop_ a partir de _master_. La rama _master_ contendrá las versiones mayores y principales del proyecto, lista para entregables. Para trabajar en incrementos se utilizará una rama _feature_ a partir de _develop_ y cuando esté finalizada se incorporará de nuevo a _develop_. Siempre que haya que solucionar algun _bug_ se creará una rama _fix_ a partir de _develop_. Cuando _develop_ llegue a una versión de preproducción, se sacará una _release_ de _develop_, y si no se detectan _bugs_, se mergeará a _master_ como versión de publicación, si se diesen _bugs_, se solucionan y se mergean tanto a _master_ como a _develop_. Si los fallos salen sobre _master_, se crearán ramas de _hotfix_ sobre _master_. **Se explicará con detenimiento en el punto relacionado con la gestión de entregas.**
 
 * Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la _issue_ (EJ: para la _issue_ de _feature_ #18 -> _feature/18_). Para subir las nuevas funcionalidades, se utilizará la política de _commits_ descrita en esta documentación.
 
@@ -136,7 +136,7 @@ Todos los miembros del equipo comparten entorno de desarrollo:
 
 A continuación, se exponen los pasos que se deben seguir para la instalación del sistema y desplegarlo en nuestra máquina local:
 
-* Para realizar estos pasos, es necesario tener instalado _git_, _postgres_, _Python_, entorno virtual y librerias, y además, tener un archivo _local_settings.py_.
+* Para realizar estos pasos, es necesario tener instalado _git_, _postgres_, _Python_, entorno virtual y librerías, y además, tener un archivo _local_settings.py_.
 
   * sudo apt-get update
   * sudo apt-get install python3 python3-venv python3-pip postgresql libpq-dev                      
@@ -286,7 +286,7 @@ Por tanto, podemos distinguir dos ramas principales:
 
 En el proceso de gestión de código de nuestro proyecto, como en la mayoría de los proyectos, la importancia del _testeo_ ha aumentado gradualmente según los miembros han desarrollado más y más sobre el proyecto.
 
-Los miembros de desarrollo han tenido como principal acuerdo desarrollar los _tests_ de las funcionalidades que han tenido que añadir ellos mismos como incrementos, y también, si fuese necesario por cumplir mínimos, añadir algunos más de operaciones, modulos o métodos que faltasen por _testear_.
+Los miembros de desarrollo han tenido como principal acuerdo desarrollar los _tests_ de las funcionalidades que han tenido que añadir ellos mismos como incrementos, y también, si fuese necesario por cumplir mínimos, añadir algunos más de operaciones, módulos o métodos que faltasen por _testear_.
 
 Hablando un poco más sobre las técnicas de diseño de pruebas que hemos estudiado en la asignatura, durante el proceso de _testing_ de _decide-single-chullo_, hemos utilizado las siguientes técnicas:
 
@@ -301,9 +301,9 @@ Para el caso de los **_Valores límites_**, cuyo nombre es bastante descriptivo 
 
 De la técnicas más usadas en experiencias en otros proyectos, se encuentra **_Error guessing_**, una técnica que se define como utilizar la intuición o, la experiencia previa, en errores conocidos que son muy usuales en tipos de proyectos con los que nos enfrentamos en nuestra carrera. Por ejemplificar esta técnica, podemos destacar la comprobación de divisiones entre 0, hacer _submit_ de valores no permitidos o hacer _upload_ de archivos no permitidos, entre otras.
 
-Por último, en la técnica de la _**Cobertura CRUD**_, teniendo en cuenta que hemos realizado _tests_ sobre incrementos o funcionalidades que hemos añadido en _decide_, los miembros que han realizado incrementos que suponen cambios en modelos o cambios en como se realizan operaciones _CRUD_, ha realizado su _tests_ teniendo en cuenta la importacia de probar toda la linea de cobertura de _CREATE_, _READ/RETRIEVE_, _UPDATE_ Y _DELETE_.
+Por último, en la técnica de la _**Cobertura CRUD**_, teniendo en cuenta que hemos realizado _tests_ sobre incrementos o funcionalidades que hemos añadido en _decide_, los miembros que han realizado incrementos que suponen cambios en modelos o cambios en como se realizan operaciones _CRUD_, ha realizado su _tests_ teniendo en cuenta la importancia de probar toda la línea de cobertura de _CREATE_, _READ/RETRIEVE_, _UPDATE_ Y _DELETE_.
 
-En lineas generales son las técnicas que más en cuenta hemos tenido a la hora de idear tests y en los debates en reuniones cuando existian dudas a la hora de como afrontar la creación de _tests_, para hacerlos más eficientes respecto al tiempo que se invierte en ellos.
+En líneas generales son las técnicas que más en cuenta hemos tenido a la hora de idear tests y en los debates en reuniones cuando existían dudas a la hora de como afrontar la creación de _tests_, para hacerlos más eficientes respecto al tiempo que se invierte en ellos.
 
 ### **6.4 _Commits_**
 
@@ -420,7 +420,7 @@ Después de haber pasado los _tests_ y comprobado que tanto el cambio como la ap
 
 `git add nombre_del_archivo` para poner un archivo en _stage_.
 
-`git commit -m "feature: Implementacion de importación de censo desde csv" -m "Se ha implementado la funcionalidad para importar censos desde un archivo _csv_. El formato del archivo debe ser: primera columna, id de la votacion, segunda columna, id del votante. Cada fila es un nuevo censo. Se permite la duplicacion de censos mediante la importacion, se abordara el problema mas adelante. Issue#12."` para subir los cambios al repositorio local.
+`git commit -m "feature: Implementación de importación de censo desde csv" -m "Se ha implementado la funcionalidad para importar censos desde un archivo _csv_. El formato del archivo debe ser: primera columna, id de la votación, segunda columna, id del votante. Cada fila es un nuevo censo. Se permite la duplicación de censos mediante la importación, se abordara el problema mas adelante. Issue#12."` para subir los cambios al repositorio local.
 
 `git push` para subir los cambios al repositorio remoto.
 
