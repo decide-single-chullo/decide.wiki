@@ -41,7 +41,7 @@ Decide es un sistema de votación electrónica, es decir, que mediante el uso de
 Decide es una aplicación web _Python_ que hace uso del framework _Django_, está implementado utilizando el estilo arquitectónico _Modelo-Vista-Controlador(MVC)_.
 Para la integración continua hemos utilizado la herramienta _Github Actions_ desde la rama _develop-workflows_, para el despliegue en _Heroku_ hemos utilizado la rama _develop_heroku_ y para el empaquetado como contenedor _Docker_ desde la rama _develop-docker_.
 
-Este sistema lo componen 8 módulos independientes, por lo que se puede distribuir la carga en diferentes máquinas y es más sencillo a la hora de abordar las tareas, además, entre ellos no tienen dependencia de lenguaje, aunque están conectados entre sí mediante el uso de API(requests).
+Este sistema lo componen 8 módulos independientes, por lo que se puede distribuir la carga en diferentes máquinas y es más sencillo a la hora de abordar las tareas, además, entre ellos no tienen dependencia de lenguaje, aunque están conectados entre sí mediante el uso de _API(requests)_.
 
 ![imagen](https://user-images.githubusercontent.com/73030705/148677734-951cab5e-7330-4e2e-9ebf-3c08f8fb16c6.png)
 
