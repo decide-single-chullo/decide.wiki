@@ -103,7 +103,7 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 
 * Funcionalidades: se utilizará la rama correspondiente a dicha funcionalidad descrita en la issue (EJ: para la issue de feature #18 -> feature/18). Para subir las nuevas funcionalidades, se utilizará la política de commits descrita en esta documentación.
 
-* Pull Request: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una pull request con los cambios. Los nuevos cambios irán a la rama develop y será revisada por otra pareja para aceptarse o rechazarse.
+* Pull Request: Cada vez que una tarea esté lista para ser integrada en el proyecto, se hará una pull request con los cambios. Los nuevos cambios irán a la rama develop y será revisada por otro miembro para aceptarse o rechazarse.
 
 * Github Actions (integración continua): no procede por ahora
 
@@ -112,6 +112,8 @@ Durante el desarrollo, existen distintas fases y metodologías a seguir (como ha
 * Heroku: Mediante esta herramienta vamos a ser capaces de desplegar nuestra aplicación de manera remota, ya que al tratarse de un servicio de computación en la nube nos permitirá realizar un alojamiento de la aplicación que estamos desarrollando.
 
 * Clockify: Herramienta de gestión y control del tiempo invertido en tareas. Para contabilizar el tiempo de desarrollo en una issue, se creará una tarea en el proyecto en cuestión con el nombre "Issue #XX desarrollo" y en el caso de contabilizar el tiempo de revisión, será "Issue #XX revisión", siendo XX el código de la issue en cuestión.
+
+* Docker: esta herramienta la vamos a utilizar para el despliegue de la aplicación dentro de un contenedor de software.
 
 Como ejemplo, se sugiere una incidencia generada debido a cambios en otras features de compañeros, y habría que añadir por ejemplo, nuevos atributos en algún modelo:
 
