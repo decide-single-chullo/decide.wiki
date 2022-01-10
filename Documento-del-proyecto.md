@@ -121,7 +121,7 @@ Creamos la issue atendiendo al apartado que explica la _Gestión de Incidencias_
 
 Una vez hecho el _push_ y observado que los cambios están presentes en la rama, se debe realizar la _pull request_ a _develop_, donde el compañero asignado para revisión deberá realizar esta revisión para poder después aceptar o rechazar los cambios sugeridos en la _pull request_. Si se acepta, se mergeará la rama a develop y si se rechaza, se continuará desarrollando en la rama hasta resolverse las incidencias.
 
-A continuación de aceptarse la pull request, la issue pasará a la columna "Done", y se cerrará.
+A continuación de aceptarse la pull request, la issue pasará a la columna "Done", y la cerrará el miembro encargado de revisar la tarea.
 
 Tras haberse implementado los cambios en develop, y contener esta una versión de pre-producción, se sacará una rama release, donde si se producen bugs, se solucionarán y se integrará la rama en develop y en master.Tras comprobar que no hubiesen errores y está listo se mergeará a master siendo ya una versión de publicación. Si se detectan errores, se arreglarán creando una hotfix/X.Y.Z donde X Y Z es la versión de master que contenía el bug.
 
