@@ -198,18 +198,18 @@ Por último, para el que solo quisiera desplegar _decide_ en su máquina y no qu
 
 ## **5. Gestión de incidencias**
 
-Tras identificarse una incidencia, se añadirá al proyecto del repositorio de Github para que esté gestionada en el tablero Kanban (columna "To Do" nada más crearse). Tras ser asignada a un miembro, este pasará a completar información sobre la misma y a moverla a la columna "In progress" en el momento en el que empiece a trabajar en ella. Cuando esté terminada y en la columna "Done", el revisor de la incidencia será el responsable de verificar que está resuelta, mergear los cambios y cerrar la issue. Si hubiera algún problema (como detectarse que no está resuelta correctamente), se volvería a mover a "In progress".
+Tras identificarse una incidencia, se añadirá al proyecto del repositorio de _Github_ para que esté gestionada en el tablero _Kanban_ (columna _To Do_ nada más crearse). Tras ser asignada a un miembro, este pasará a completar información sobre la misma y a moverla a la columna _In progress_ en el momento en el que empiece a trabajar en ella. Cuando esté terminada y en la columna _Done_, el revisor de la incidencia será el responsable de verificar que está resuelta, _mergear_ los cambios y cerrar la _issue_. Si hubiera algún problema (como detectarse que no está resuelta correctamente), se volvería a mover a _In progress_.
 
-El identificador principal de cada issue será el número identificativo que le da Github (#XX), siendo XX este número en cuestión.
+El identificador principal de cada _issue_ será el número identificativo que le da _Github_ _(#XX)_, siendo _XX_ este número en cuestión.
 
-La incidencia tendrá una **plantilla** (ejemplo para una feature):
+La incidencia tendrá una **plantilla** (ejemplo para una _feature_):
 * **Título**: Implementar la creación de votaciones con más de una pregunta.
 
 * **Asignados**: Una persona asignada para solucionar la incidencia y otra para su posterior revisión. 
 
-* **Descripción**: Detallando lo que hay que hacer e información sobre la issue (relevante). 
+* **Descripción**: Detallando lo que hay que hacer e información sobre la _issue_ (relevante). 
 
-* **Etiqueta**: indicando el tipo de issue y prioridad de la misma.
+* **Etiqueta**: indicando el tipo de _issue_ y prioridad de la misma.
 
 Aquí un ejemplo:
 
@@ -217,110 +217,110 @@ Aquí un ejemplo:
 
 Nuestro equipo ha distinguido los siguientes tipos:
 
-* documentation
-* bug
-* feature
-* configuration
-* deployment
-* high/medium/low priority
+* _documentation_
+* _bug_
+* _feature_
+* _configuration_
+* _deployment_
+* _high/medium/low priority_
 
 Según que etiqueta contenga la incidencia, se definen los tipos:
 
-* Para las issues de **Documentation**: Son aquellas en las que se requiere la redacción de algún tipo de documento que luego debe ser añadido al proyecto. Su título será el nombre del documento o apartado dentro de la wiki a desarrollar. No requieren creación de rama y pueden ser autoasignables. Todas estas tareas serán revisadas en común, en la revisión final de la wiki del repositorio.
+* Para las issues de **_Documentation_**: Son aquellas en las que se requiere la redacción de algún tipo de documento que luego debe ser añadido al proyecto. Su título será el nombre del documento o apartado dentro de la _Wiki_ a desarrollar. No requieren creación de rama y pueden ser autoasignables. Todas estas tareas serán revisadas en común, en la revisión final de la _Wiki_ del repositorio.
 
-* Para las issues de **Bug**: aquellas relacionadas con la resolución de algún fallo de nuestro sistema. Si alguien observa un problema, debe redactar él mismo una incidencia en la que lo explique. Esta incidencia, en caso de tratarse de un fallo, contará de un título descriptivo que indique brevemente dónde está el fallo y luego en la descripción de la misma se explicará más detalladamente cuál es el problema, los pasos que hay que seguir para replicarlo y una imagen que lo muestre, opcionalmente. Si se tratara de un comportamiento no deseado, simplemente se indicará qué es lo que está mal y el comportamiento que se desea obtener. En ambos casos, la **plantilla** es la siguiente:
-La incidencia tendrá una **plantilla** (ejemplo para una feature):
+* Para las _issues_ de **_Bug_**: aquellas relacionadas con la resolución de algún fallo de nuestro sistema. Si alguien observa un problema, debe redactar él mismo una incidencia en la que lo explique. Esta incidencia, en caso de tratarse de un fallo, contará de un título descriptivo que indique brevemente dónde está el fallo y luego en la descripción de la misma se explicará más detalladamente cuál es el problema, los pasos que hay que seguir para replicarlo y una imagen que lo muestre, opcionalmente. Si se tratara de un comportamiento no deseado, simplemente se indicará qué es lo que está mal y el comportamiento que se desea obtener. En ambos casos, la **plantilla** es la siguiente:
+La incidencia tendrá una **plantilla** (ejemplo para una _feature_):
   
   * **Título**: Incidencia: titulo breve descriptivo de la incidencia.
 
-  * **Asignados**: Una persona asignada para solucionar la incidencia (puede ser quien crea la issue u otra, a decidir por quien cree la issue), y asignará otra como revisor (su pareja). 
+  * **Asignados**: Una persona asignada para solucionar la incidencia (puede ser quien crea la _issue_ u otra, a decidir por quien cree la _issue_), y asignará otra como revisor (su pareja). 
 
-  * **Descripción**: Descripción del bug en general, comentar como proceder para replicar el problema y por ultimo dar algunas posibles claves de lo que puede estar fallando si se conoce. Añadir al final de la descripción quien es el revisor de los dos miembros asignados en la issue.
+  * **Descripción**: Descripción del _bug_ en general, comentar como proceder para replicar el problema y por ultimo dar algunas posibles claves de lo que puede estar fallando si se conoce. Añadir al final de la descripción quien es el revisor de los dos miembros asignados en la _issue_.
 
-  * **Etiqueta**: indicando que es de tipo bug y su prioridad.
+  * **Etiqueta**: indicando que es de tipo _bug_ y su prioridad.
 
-Ejemplo de una issue de bug:
+Ejemplo de una _issue_ de _bug_:
 
 ![imagen](https://user-images.githubusercontent.com/61095887/148647564-3dda4406-327a-43bf-b86b-fe10ae4d6509.png)
 
 
-* Para las issues de **Feature**: se produce un incremento en la funcionalidad del sistema. En este caso, el título sería de la forma “Título descriptivo”, y la descripción contendría un breve resumen de lo que hay que hacer y los roles asignados, como se explicaba más arriba.
+* Para las _issues_ de **_Feature_**: se produce un incremento en la funcionalidad del sistema. En este caso, el título sería de la forma “Título descriptivo”, y la descripción contendría un breve resumen de lo que hay que hacer y los roles asignados, como se explicaba más arriba.
 
-* Para las issues de **Configuration**: se configuran y modifican elementos que no suponen un incremento de la funcionalidad como tal, pero que nos permite hacer cosas como desplegar la aplicación en Docker. La creación de este tipo de incidencias sería igual a las de la etiqueta Feature.
+* Para las _issues_ de **_Configuration_**: se configuran y modifican elementos que no suponen un incremento de la funcionalidad como tal, pero que nos permite hacer cosas como desplegar la aplicación en _Docker_. La creación de este tipo de incidencias sería igual a las de la etiqueta _Feature_.
 
-* Para las issues de **Deployment**: son aquellas relacionadas con el despliegue de la página en la web, en nuestro caso en una app de Heroku. La creación de este tipo de incidencias también sigue el mismo procedimiento que las incidencias con la etiqueta Feature. 
+* Para las _issues_ de **_Deployment_**: son aquellas relacionadas con el despliegue de la página en la web, en nuestro caso en una _app_ de _Heroku_. La creación de este tipo de incidencias también sigue el mismo procedimiento que las incidencias con la etiqueta _Feature_. 
 
 
 ## **6. Gestión del código fuente**
 
 ### **6.1 Estructura de la organización**
-Trabajaremos en nuestro repositorio de grupo al ser un proyecto de tipo single. Aquí iremos subiendo los cambios y gestionando las incidencias y cambios que surjan.
+Trabajaremos en nuestro repositorio de grupo al ser un proyecto de tipo _Single_. Aquí iremos subiendo los cambios y gestionando las incidencias y cambios que surjan.
 
 ### **6.2 Política de ramas**
 
-Para el flujo de código y ramas en nuestro repositorio, usamos GitFlow debido a que hemos trabajado antes con esta política de ramas y esto es positivo de cara a mejorar nuestra eficiencia y optimización del trabajo.
+Para el flujo de código y ramas en nuestro repositorio, usamos _GitFlow_ debido a que hemos trabajado antes con esta política de ramas y esto es positivo de cara a mejorar nuestra eficiencia y optimización del trabajo.
 
 Por tanto, podemos distinguir dos ramas principales:
 
-* Master: versión en producción, todo lo que se suba a esta rama tiene que estar preparado y revisado correctamente.
-* Develop: rama en la cual se introducen las nuevas funcionalidades y se desarrollarán futuras versiones principales del proyecto.
+* _Master_: versión en producción, todo lo que se suba a esta rama tiene que estar preparado y revisado correctamente.
+* _Develop_: rama en la cual se introducen las nuevas funcionalidades y se desarrollarán futuras versiones principales del proyecto.
 
-**Ramas para features:**
+**Ramas para _features_:**
 
-* Para trabajar en nuevos incrementos o funcionalidades en el proyecto se crea una rama desde develop. 
-* El nombre será "feature/XX" siendo XX el identificador de la issue asociada a la feature.
-* Una vez estar listas, estas se integrarán en la rama de desarrollo (develop).
+* Para trabajar en nuevos incrementos o funcionalidades en el proyecto se crea una rama desde _develop_. 
+* El nombre será _feature/XX_ siendo _XX_ el identificador de la _issue_ asociada a la _feature_.
+* Una vez estar listas, estas se integrarán en la rama de desarrollo (_develop_).
 
 **Ramas para preparar lanzamientos:**
 
-* La rama release nace cuando develop tiene una versión revisada y lista para entrar en pre-producción. Por lo tanto la rama release se crea desde develop,y se nombra con la versión que corresponda, por ejemplo, la primera versión de release será _release/1.0.0_ e irá aumentando en versión aplicando la teoría de gestión de versiones mayores, menores o arreglos. Esta rama _release/1.0.0_ contiene una versión previa a una versión de producción, hasta que se mergee a master y se convierta en una versión final de entrega.
-* Si se hacen correcciones en la rama release, se deberá mergear tanto en master como en develop, para mantener ambas ramas actualizadas y corregidas.
+* La rama _release_ nace cuando _develop_ tiene una versión revisada y lista para entrar en pre-producción. Por lo tanto la rama _release_ se crea desde _develop_,y se nombra con la versión que corresponda, por ejemplo, la primera versión de _release_ será _release/1.0.0_ e irá aumentando en versión aplicando la teoría de gestión de versiones mayores, menores o arreglos. Esta rama _release/1.0.0_ contiene una versión previa a una versión de producción, hasta que se _mergee_ a _master_ y se convierta en una versión final de entrega.
+* Si se hacen correcciones en la rama _release_, se deberá _mergear_ tanto en _master_ como en _develop_, para mantener ambas ramas actualizadas y corregidas.
 
-**Ramas para bugs durante la fase de implementación:**
-* Para esto, deberemos crear una incidencia como se indicó anteriormente. Una vez que un miembro del equipo sea asignado a su resolución, deberá crearse una rama de fix desde develop que se llamará fix/nombre, donde el nombre sea lo más parecido posible a la issue de la incidencia.
+**Ramas para _bugs_ durante la fase de implementación:**
+* Para esto, deberemos crear una incidencia como se indicó anteriormente. Una vez que un miembro del equipo sea asignado a su resolución, deberá crearse una rama de _fix_ desde _develop_ que se llamará _fix/nombre_, donde el nombre sea lo más parecido posible a la _issue_ de la incidencia.
 
-**Ramas para bugs durante la fase de producción:**
-* Se debe crear una rama hotfix desde la rama master. El nombre sera hotfix/X.Y.Z, donde "X.Y.Z" será la versión de master en ese momento. Es importante destacar que esta rama debe mergearse a master y a develop, puesto que ambas contendrán el bug.
+**Ramas para _bugs_ durante la fase de producción:**
+* Se debe crear una rama _hotfix_ desde la rama _master_. El nombre sera _hotfix/X.Y.Z_, donde _X.Y.Z_ será la versión de _master_ en ese momento. Es importante destacar que esta rama debe _mergearse_ a _master_ y a _develop_, puesto que ambas contendrán el _bug_.
 
-### **6.3 Técnicas de Testeo**
+### **6.3 Técnicas de _Testeo_**
 
-En el proceso de gestión de código de nuestro proyecto, como en la mayoría de los proyectos, la importancia del testeo ha aumentado gradualmente según los miembros han desarrollado más y más sobre el proyecto.
+En el proceso de gestión de código de nuestro proyecto, como en la mayoría de los proyectos, la importancia del _testeo_ ha aumentado gradualmente según los miembros han desarrollado más y más sobre el proyecto.
 
-Los miembros de desarrollo han tenido como principal acuerdo desarrollar los tests de las funcionalidades que han tenido que añadir ellos mismos como incrementos, y también, si fuese necesario por cumplir mínimos, añadir algunos más de operaciones, modulos o métodos que faltasen por testear.
+Los miembros de desarrollo han tenido como principal acuerdo desarrollar los _tests_ de las funcionalidades que han tenido que añadir ellos mismos como incrementos, y también, si fuese necesario por cumplir mínimos, añadir algunos más de operaciones, modulos o métodos que faltasen por _testear_.
 
-Hablando un poco más sobre las técnicas de diseño de pruebas que hemos estudiado en la asignatura, durante el proceso de testing de decide-single-chullo, hemos utilizado las siguientes técnicas:
+Hablando un poco más sobre las técnicas de diseño de pruebas que hemos estudiado en la asignatura, durante el proceso de _testing_ de _decide-single-chullo_, hemos utilizado las siguientes técnicas:
 
 * 1. Particiones equivalentes (_equivalent partitioning_)
 * 2. Valores límite (_boundary analysis_)
 * 3. Errores conocidos (_error guessing_)
 * 4. Cobertura _CRUD_
 
-Hemos tenido en cuenta el uso de **_Particiones equivalentes_** gracias al cual hemos aplicado "_inputs_" de datos divididos en grupos con un total similar comportamiento durante el _testing_, es decir cada una de las subdivisiones de estos conjuntos funcionan igual que las otras subdivisiones, y favoreciendo a acotar mucho el número de tests a realizar ya que es suficiente con utilizar uno de cada grupo de cada "partición equivalente" para probar su funcionamiento.
+Hemos tenido en cuenta el uso de **_Particiones equivalentes_** gracias al cual hemos aplicado _inputs_ de datos divididos en grupos con un total similar comportamiento durante el _testing_, es decir cada una de las subdivisiones de estos conjuntos funcionan igual que las otras subdivisiones, y favoreciendo a acotar mucho el número de tests a realizar ya que es suficiente con utilizar uno de cada grupo de cada _partición equivalente_ para probar su funcionamiento.
 
-Para el caso de los **_Valores límites_**, cuyo nombre es bastante descriptivo y tiene bastante relación con la técnica de **Particiones equivalentes**, ya que va enfocada en poner interés en probar valores límites dentro de un rango de valores a probar, o valores disponibles a tener en cuenta. Esta técnica a la hora de idear y construir _tests_ ayuda a reducir el tiempo de creación de _tests_ y de hacer _tests_ justos pero cubriendo lo necesario.
+Para el caso de los **_Valores límites_**, cuyo nombre es bastante descriptivo y tiene bastante relación con la técnica de **_Particiones equivalentes_**, ya que va enfocada en poner interés en probar valores límites dentro de un rango de valores a probar, o valores disponibles a tener en cuenta. Esta técnica a la hora de idear y construir _tests_ ayuda a reducir el tiempo de creación de _tests_ y de hacer _tests_ justos pero cubriendo lo necesario.
 
 De la técnicas más usadas en experiencias en otros proyectos, se encuentra **_Error guessing_**, una técnica que se define como utilizar la intuición o, la experiencia previa, en errores conocidos que son muy usuales en tipos de proyectos con los que nos enfrentamos en nuestra carrera. Por ejemplificar esta técnica, podemos destacar la comprobación de divisiones entre 0, hacer _submit_ de valores no permitidos o hacer _upload_ de archivos no permitidos, entre otras.
 
-Por último, en la técnica de la _**Cobertura CRUD**_, teniendo en cuenta que hemos realizado tests sobre incrementos o funcionalidades que hemos añadido en decide, los miembros que han realizado incrementos que suponen cambios en modelos o cambios en como se realizan operaciones CRUD, ha realizado su tests teniendo en cuenta la importacia de probar toda la linea de cobertura de _CREATE_, _READ/RETRIEVE_, _UPDATE_ Y _DELETE_.
+Por último, en la técnica de la _**Cobertura CRUD**_, teniendo en cuenta que hemos realizado _tests_ sobre incrementos o funcionalidades que hemos añadido en _decide_, los miembros que han realizado incrementos que suponen cambios en modelos o cambios en como se realizan operaciones _CRUD_, ha realizado su _tests_ teniendo en cuenta la importacia de probar toda la linea de cobertura de _CREATE_, _READ/RETRIEVE_, _UPDATE_ Y _DELETE_.
 
-En lineas generales son las técnicas que más en cuenta hemos tenido a la hora de idear tests y en los debates en reuniones cuando existian dudas a la hora de como afrontar la creación de tests, para hacerlos más eficientes respecto al tiempo que se invierte en ellos.
+En lineas generales son las técnicas que más en cuenta hemos tenido a la hora de idear tests y en los debates en reuniones cuando existian dudas a la hora de como afrontar la creación de _tests_, para hacerlos más eficientes respecto al tiempo que se invierte en ellos.
 
-### **6.4 Commits**
+### **6.4 _Commits_**
 
-Se va a definir una política sencilla para proceder en caso de realizar commits:
+Se va a definir una política sencilla para proceder en caso de realizar _commits_:
 
-* Tipo: feature, fix, refactor y docs.
-* Asunto: tras el tipo correspondiente, una breve descripción del commit. Ej: feature:Se ha añadido el borrado de X.
-* Cuerpo: descripción de lo realizado en el commit. Se menciona la issue asociada al commit.  
+* Tipo: _feature_, _fix_, _refactor_ y _docs_.
+* Asunto: tras el tipo correspondiente, una breve descripción del _commit_. Ej: feature:Se ha añadido el borrado de X.
+* Cuerpo: descripción de lo realizado en el _commit_. Se menciona la _issue_ asociada al _commit_.  
 
-A continuación un ejemplo de un commit realizado correctamente:
+A continuación un ejemplo de un _commit_ realizado correctamente:
 
 ![imagen](https://user-images.githubusercontent.com/61095887/148647124-4a8ffb13-234e-42a4-b378-0fdc8150b60e.png)
 
 
-### **6.5 Pull requests**
+### **6.5 _Pull requests_**
 
-Cada desarrollador tendrá una pareja a la que revisará los pull requests que haga y se encargará de hacer el merge una vez compruebe que todo está correcto, y viceversa.
+Cada desarrollador tendrá una pareja a la que revisará los _pull requests_ que haga y se encargará de hacer el _merge_ una vez compruebe que todo está correcto, y viceversa.
 
 Las parejas son:
 
@@ -330,23 +330,23 @@ Las parejas son:
 
 El proceso definido para la revisión de una tarea que esté lista para ser revisada será el siguiente.
 
-* El desarrollador pasará la tarea a la columna "Done".
-* El desarrollador creará la Pull Request de la rama en cuestión a mergear.
+* El desarrollador pasará la tarea a la columna _Done_.
+* El desarrollador creará la _Pull Request_ de la rama en cuestión a _mergear_.
 * El revisor desplegará el sistema en su máquina y probará su implementación.
-* Si no encuentra ningún problema comentará la PR y la aprobará dando por cerrada la PR y mergeandose. También cerrará la Issue.
-* Si el mergeo tiene conflictos, es el revisor quien con ayuda del que abre la PR, resuelve y después, mergea.
-* Si encuentra algún problema lo comentará en los comentarios y rechazará el mergeo, devolviendo la tarea a "In progress" (issues).
+* Si no encuentra ningún problema comentará la _PR_ y la aprobará dando por cerrada la _PR_ y _mergeandose_. También cerrará la _Issue_.
+* Si el _mergeo_ tiene conflictos, es el revisor quien con ayuda del que abre la _PR_, resuelve y después, _mergea_.
+* Si encuentra algún problema lo comentará en los comentarios y rechazará el _mergeo_, devolviendo la tarea a _In progress_ (_issues_).
 
-Ejemplo de una pull request cerrada y mergeada tras su revisión:
+Ejemplo de una _pull request_ cerrada y _mergeada_ tras su revisión:
 
 ![imagen](https://user-images.githubusercontent.com/61095887/148647436-b4d05f51-ec6d-425d-9289-b9a49a5b71ff.png)
 
 ## **7. Proceso y gestión: integración continua**
-Para la integración continua en nuestro proyecto hemos optado por usar Github actions para ejecutar un conjunto de instrucciones cada vez que se hace push a esta rama o un merge. Estas instrucciones contienen comandos para la ejecución de migraciones, variables del entorno necesarias para la ejecución del proyecto y ejecuta todos los tests del proyecto, además de mostrar el coverage de la aplicación. El fichero tiene este formato:
+Para la integración continua en nuestro proyecto hemos optado por usar _Github actions_ para ejecutar un conjunto de instrucciones cada vez que se hace _push_ a esta rama o un _merge_. Estas instrucciones contienen comandos para la ejecución de migraciones, variables del entorno necesarias para la ejecución del proyecto y ejecuta todos los _tests_ del proyecto, además de mostrar el _coverage_ de la aplicación. El fichero tiene este formato:
 
 ![image](https://user-images.githubusercontent.com/60976606/148824918-25d06cdc-30c4-48ba-82c6-3c5133ea08a2.png)
 
-Como podemos observar, se especifica la base de datos y se instalan todos los requirements, además de codacy, que no está incluido en el requirements.txt. En los steps para ejecutar los tests se especifican las siguientes líneas de código:
+Como podemos observar, se especifica la base de datos y se instalan todos los _requirements_, además de _Codacy_, que no está incluido en el _requirements.txt_. En los _steps_ para ejecutar los _tests_ se especifican las siguientes líneas de código:
 
 `USER_MAIL='${{ secrets.USER_MAIL }}'`
 
@@ -356,43 +356,43 @@ Como podemos observar, se especifica la base de datos y se instalan todos los re
 
 `export USER_MAIL_PASSWORD`
 
-Estas líneas son dependencias de las librerías que usamos para el envío por correo del recuento de votos y son necesarias para ejecutar cualquier comando de "./manage.py", cogen de los _secrets_ del repositorio las credenciales desde las que se envía el correo. Es importante recalcar que hemos intentado realizar un despliegue automático al completar el _build_ y, de hecho, lo conseguimos para el M2, aún así, al incorporar las nuevas funcionalidades no hemos sido capaces de automatizar el despliegue de esta manera, por lo que al final optamos por volver a usar la rama _develop-heroku_ para hacer un despliegue independiente. Los test de _selenium_ no hemos conseguido que funcionaran con _actions_ ya que daban error de _timeout_ aún especificando que se instalen las dependencias de _selenium_ en el script, por lo que en la rama están actualmente comentados.
+Estas líneas son dependencias de las librerías que usamos para el envío por correo del recuento de votos y son necesarias para ejecutar cualquier comando de _./manage.py_, cogen de los _secrets_ del repositorio las credenciales desde las que se envía el correo. Es importante recalcar que hemos intentado realizar un despliegue automático al completar el _build_ y, de hecho, lo conseguimos para el M2, aún así, al incorporar las nuevas funcionalidades no hemos sido capaces de automatizar el despliegue de esta manera, por lo que al final optamos por volver a usar la rama _develop-heroku_ para hacer un despliegue independiente. Los _test_ de _Selenium_ no hemos conseguido que funcionaran con _Github actions_ ya que daban error de _timeout_ aún especificando que se instalen las dependencias de _selenium_ en el _script_, por lo que en la rama están actualmente comentados.
 
 ## **8. Proceso y gestión: lanzamiento, despliegue y entrega**
 
 ### **8.1 Lanzamiento**
 
-Como se ha explicado con anterioridad, al hacer uso de GitFlow, con develop lista para entrar en análisis de pre lanzamiento, se saca una rama release de develop. Esta rama tendrá el nombre de release/1.0.0, y estos cambiarán de la forma que si se genera una nueva versión de lanzamiento aumente la X (2.0.0), o si se corrigen bugs menores (2.0.1) o errores importantes (2.1.0). Tras tener la rama release/X.Y.Z, correctamente revisada y preparada, se hace una pull request de la rama de release a master, donde se encuentra el código en producción, y se acepta, mergeando la rama de release a master. 
+Como se ha explicado con anterioridad, al hacer uso de _GitFlow_, con _develop_ lista para entrar en análisis de pre lanzamiento, se saca una rama _release_ de _develop_. Esta rama tendrá el nombre de _release/1.0.0_, y estos cambiarán de la forma que si se genera una nueva versión de lanzamiento aumente la _X_ (2.0.0), o si se corrigen _bugs_ menores (2.0.1) o errores importantes (2.1.0). Tras tener la rama _release/X.Y.Z_, correctamente revisada y preparada, se hace una _pull request_ de la rama de _release_ a _master_, donde se encuentra el código en producción, y se acepta, _mergeando_ la rama de _release_ a _master_. 
 
 ### **8.2 Despliegue**
 
-Ese proceso pasa por la gestión de integración continua, a través de la rama develop-workflow, se gestiona la construcción y el despliegue tal como se vio en las prácticas de la asignatura.
+Ese proceso pasa por la gestión de integración continua, a través de la rama _develop-workflow_, se gestiona la construcción y el despliegue tal como se vio en las prácticas de la asignatura.
 
 Los pasos definidos según la configuración son:
 
- * Ejecutar los tests
- * Cobertura de codacy
- * Despliegue en Heroku
+ * Ejecutar los _tests_
+ * Cobertura de _Codacy_
+ * Despliegue en _Heroku_
  
-Si todo funciona correctamente, tras el commit que ejecute todo este proceso, se desplegará automaticamente en Heroku.
+Si todo funciona correctamente, tras el _commit_ que ejecute todo este proceso, se desplegará automaticamente en _Heroku_.
 
 ### **8.3 Entregas**
 
-La unión de release con master siempre llevará un versionado para controlar las versiones en producción y sus correcciones.
+La unión de _release_ con _master_ siempre llevará un versionado para controlar las versiones en producción y sus correcciones.
 
 Para el entregable de documentación se realizará una revisión grupal de todos los puntos, viendo que se cumplen los mínimos y está en general lo mejor posible.
 
-Para identificar los entregables utilizaremos la típica nomenclatura de X.Y.Z, donde en la X observaremos "major changes", en la Y observaremos los "minor changes", y la Z se usará para parches menores que no sean considerados ni increments.
+Para identificar los entregables utilizaremos la típica nomenclatura de _X.Y.Z_, donde en la _X_ observaremos _major changes_, en la _Y_ observaremos los _minor changes_, y la _Z_ se usará para parches menores que no sean considerados ni _increments_.
 
-Esta nomenclatura se usarán en las ramas releases y en el versionado de github asociado a la rama master.
+Esta nomenclatura se usarán en las ramas _release_ y en el versionado de _github_ asociado a la rama _master_.
 
 ## **Ejercicio de propuesta de cambio**
 
-En este apartado se detallarán los pasos necesarios para llevar a cabo de manera correcta un cambio en el proyecto. Para ello, analizaremos una [tarea real ](https://github.com/decide-single-chullo/decide/issues/12) ya existente en el proyecto: poder crear un censo a partir de un csv.
+En este apartado se detallarán los pasos necesarios para llevar a cabo de manera correcta un cambio en el proyecto. Para ello, analizaremos una [tarea real ](https://github.com/decide-single-chullo/decide/issues/12) ya existente en el proyecto: poder crear un censo a partir de un _csv_.
 
 ![image](https://user-images.githubusercontent.com/72545577/148647792-a014480a-2c05-4dc9-8ee3-2c01bf57aa94.png)
 
-En primer lugar, uno de los miembros del equipo accede al panel de Issues del repositorio y pulsa el botón de crear issue:
+En primer lugar, uno de los miembros del equipo accede al panel de _Issues_ del repositorio y pulsa el botón de crear _issue_:
 
 ![image](https://user-images.githubusercontent.com/72545577/148647826-944bff73-456e-4ccc-a49c-c0ee7cf69b75.png)
 
@@ -404,41 +404,41 @@ A continuación, uno de los asignados de la tarea, encargado de desarrollarla, c
 
 `git clone https://github.com/decide-single-chullo`
 
-Y creamos una rama con el formato descrito en el apartado **Visión global del proceso de desarrollo**, a partir de develop con los comandos:
+Y creamos una rama con el formato descrito en el apartado **Visión global del proceso de desarrollo**, a partir de _develop_ con los comandos:
 
 `git checkout devevelop`
 
 `git checkout -b "feature/12"`
 
-A continuación se usará VScode para editar el código del proyecto lo necesario para llevar a cabo el incremento. Se realizarán pruebas informales y crearán tests pertinentes para cerciorarnos de que el cambio en la aplicación se efectúa de manera correcta y sin afectar a los demás módulos. Para ejecutar los tests del proyecto se usa el comando:
+A continuación se usará _VScode_ para editar el código del proyecto lo necesario para llevar a cabo el incremento. Se realizarán pruebas informales y crearán _tests_ pertinentes para cerciorarnos de que el cambio en la aplicación se efectúa de manera correcta y sin afectar a los demás módulos. Para ejecutar los _tests_ del proyecto se usa el comando:
 
 `./manage.py test`
 
-Después de haber pasado los tests y comprobado que tanto el cambio como la aplicación en general funcionan correctamente, pasamos a subir el cambio al repositorio con los comandos. Para ello, primero miramos los distintos cambios que hemos realizado en los documentos y seleccionamos aquellos archivos que realmente queremos subir, pera no subir archivos de configuración o migraciones de django:
+Después de haber pasado los _tests_ y comprobado que tanto el cambio como la aplicación en general funcionan correctamente, pasamos a subir el cambio al repositorio con los comandos. Para ello, primero miramos los distintos cambios que hemos realizado en los documentos y seleccionamos aquellos archivos que realmente queremos subir, pera no subir archivos de configuración o migraciones de _Django_:
 
-`git status` para ver los cambios que hemos realizado
+`git status` para ver los cambios que hemos realizado.
 
-`git add nombre_del_archivo` para poner un archivo en stage.
+`git add nombre_del_archivo` para poner un archivo en _stage_.
 
-`git commit -m "feature: Implementacion de importación de censo desde csv" -m "Se ha implementado la funcionalidad para importar censos desde un archivo csv. El formato del archivo debe ser: primera columna, id de la votacion, segunda columna, id del votante. Cada fila es un nuevo censo. Se permite la duplicacion de censos mediante la importacion, se abordara el problema mas adelante. Issue#12."` para subir los cambios al repositorio local
+`git commit -m "feature: Implementacion de importación de censo desde csv" -m "Se ha implementado la funcionalidad para importar censos desde un archivo _csv_. El formato del archivo debe ser: primera columna, id de la votacion, segunda columna, id del votante. Cada fila es un nuevo censo. Se permite la duplicacion de censos mediante la importacion, se abordara el problema mas adelante. Issue#12."` para subir los cambios al repositorio local.
 
-`git push` para subir los cambios al repositorio remoto
+`git push` para subir los cambios al repositorio remoto.
 
-A continuación, la persona que ha desarrollado la tarea, cierra la issue correspondiente y abre la pestaña de pull request del repositorio en github y  crea una pull request desde la rama en la que ha estado trabajando hasta develop, explicando a su vez todos los cambios que lleva dicha pull request:
+A continuación, la persona que ha desarrollado la tarea, cierra la _issue_ correspondiente y abre la pestaña de _pull request_ del repositorio en _github_ y  crea una _pull request_ desde la rama en la que ha estado trabajando hasta _develop_, explicando a su vez todos los cambios que lleva dicha _pull request_:
 
 ![image](https://user-images.githubusercontent.com/72545577/148647950-97dfe046-b485-4920-a528-74c5d57883cf.png)
 
-Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la tarea y que tanto el incremento como la aplicación en general funcionan correctamente. Después de haberlo comprobado, pone un comentario en la pull request, la confirma y se lleva a cabo el merge a develop. Por último, el encargado de la revisión de la tarea se encarga también de cerrar la tarea
+Luego, el otro asignado de la tarea en el tablero es el encargado de revisar la tarea y que tanto el incremento como la aplicación en general funcionan correctamente. Después de haberlo comprobado, pone un comentario en la _pull request_, la confirma y se lleva a cabo el _merge_ a _develop_. Por último, el encargado de la revisión de la tarea se encarga también de cerrar la tarea.
 
 ## **Conclusiones y trabajo futuro**
-Nos gustaría destacar el uso de git, que aunque al principio nos costase y no estuviéramos acostumbrados a utilizarlo desde la consola. A medida que hemos avanzado en el proyecto ha sido muy útil el uso, para por ejemplo cambiar de rama, clonar el repositorios, arreglar commits y recuperar versiones de commits anteriores.
+Nos gustaría destacar el uso de _git_, que aunque al principio nos costase y no estuviéramos acostumbrados a utilizarlo desde la consola. A medida que hemos avanzado en el proyecto ha sido muy útil el uso, para por ejemplo cambiar de rama, clonar el repositorios, arreglar _commits_ y recuperar versiones de _commits_ anteriores.
 
-Respecto, al trabajo dentro del grupo hemos seguido el "pair programming", que consistía en que un miembro de la pareja realizaba el incremento/incidencia y el otro miembro del grupo la revisaba, ya que es un modo que hemos utilizado en otras asignaturas y que nos ha resultado muy útil y fácil de aplicar.
+Respecto, al trabajo dentro del grupo hemos seguido el _pair programming_, que consistía en que un miembro de la pareja realizaba el incremento/incidencia y el otro miembro del grupo la revisaba, ya que es un modo que hemos utilizado en otras asignaturas y que nos ha resultado muy útil y fácil de aplicar.
 
-Creemos que el hecho de haber trabajo con un framework, como es Django, poco visto en la carrera, hubiera sido beneficioso para agilizar nuestra trabajo, 
+Creemos que el hecho de haber trabajo con un _framework_, como es _Django_, poco visto en la carrera, hubiera sido beneficioso para agilizar nuestra trabajo, 
 el haber tenido una clase en la que se nos explicase un poco su funcionamiento. Esto habría hecho que le hubiéramos tenido que dedicar algo menos a investigar y habernos dedicado mas tiempo a la gestión de la configuración y a la integración continua que creemos lo mas importante de 
 
-Por ultimo, nos gustaría destacar, la utilidad de esta asignatura. Ya que es algo diferente con respecto a las otras asignaturas que cursamos durante la carrera y permite iniciarnos en otra rama de la informática, como es 'DevOps', es decir la gestión de la configuración.
+Por ultimo, nos gustaría destacar, la utilidad de esta asignatura. Ya que es algo diferente con respecto a las otras asignaturas que cursamos durante la carrera y permite iniciarnos en otra rama de la informática, como es _DevOps_, es decir la gestión de la configuración.
 
-Como posibles propuestas de mejora dentro de Decide:
-- Unificar el botón de Stop y Tally, ya que mayoritariamente cuando se para la votación se quiere hacer el recuento de esta.
+Como posibles propuestas de mejora dentro de _Decide_:
+- Unificar el botón de _Stop_ y _Tally_, ya que mayoritariamente cuando se para la votación se quiere hacer el recuento de esta.
