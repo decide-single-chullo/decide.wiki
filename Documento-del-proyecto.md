@@ -1,5 +1,5 @@
 ## **1. Resumen ejecutivo**
-Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico _Decide_, que es un proyecto de origen educativo, utilizando el framework de desarrollo web Django basado en Python; siguiendo prácticas de integración continua, de gestión de incidencias y de gestión de código fuente.
+Nuestro objetivo como proyecto _Single_ era mejorar e implementar nuevas funcionalidades al sistema de voto electrónico _Decide_, que es un proyecto de origen educativo, utilizando el _framework_ de desarrollo web _Django_ basado en _Python_; siguiendo prácticas de integración continua, de gestión de incidencias y de gestión de código fuente.
 
 Nuestro grupo, al ser de proyecto tipo _Single_, se ha centrado en seguir las directrices de la guía de la _Wiki_ de la asignatura para saber como afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
 
@@ -10,26 +10,26 @@ En general son las herramientas proporcionadas por la asignatura, el uso de esta
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baños González, Alejandro ***<sub>1</sub>** | 59 | 22 | 834 | 6 | 17 | API censo y mensaje emergente tras recuento de votos |
+| Baños González, Alejandro ***<sub>1</sub>** | 59 | 22 | 834 | 6 | 17 | _API_ censo y mensaje emergente tras recuento de votos |
 | Bueno Gómez, Manuel | 62 | 31 ***<sub>2</sub>** | 462 | 8 | 25 | Votación con varias preguntas |
-| González Boza, Enrique| 44 | 19 | 218 | 9 | 16 | Nombre votación único, descripción pregunta único y autenticación por email |
+| González Boza, Enrique| 44 | 19 | 218 | 9 | 16 | Nombre votación único, descripción pregunta único y autenticación por _email_ |
 | Martín Sánchez, José | 43 | 11 | 150 | 6 | 6 | Mostrar estadísticas de la votación |
-| Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar email con el recuento |
-| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Importación del censo en formato .csv |
+| Muñoz Navarro, Juan Luis | 42 | 18 | 213 | 6 | 15 | Enviar _email_ con el recuento |
+| Santos Ortiz, Pablo | 45 | 23 | 925 | 6 | 14 | Importación del censo en formato _.csv_ |
 
 ***
 
 **ACLARACIONES:**
-* ***<sub>1</sub>** Alejandro Baños González ha realizado commits desde dos distintos perfiles (alejandro y alebangon), ya que ha usado tanto la consola como una interfaz de git. Se le han sumado los commits a [alebangon](https://github.com/alebangon) (ver git log --oneline)
-* ***<sub>2</sub>** Manuel Bueno Gómez tiene varios commits de más respecto a los compañeros debido a mergeos de develop a las ramas necesarioas, arreglos de incidencias previos a la entrega del M3 (heroku) y de sus tareas del M2 (bugfixes)
+* ***<sub>1</sub>** Alejandro Baños González ha realizado _commits_ desde dos distintos perfiles (alejandro y alebangon), ya que ha usado tanto la consola como una interfaz de _git_. Se le han sumado los _commits_ a [alebangon](https://github.com/alebangon) (ver git log --oneline)
+* ***<sub>2</sub>** Manuel Bueno Gómez tiene varios _commits_ de más respecto a los compañeros debido a _mergeos_ de _develop_ a las ramas necesarias, arreglos de incidencias previos a la entrega del M3 (_Heroku_) y de sus tareas del M2 (_bugfixes_)
 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* **Commits**: todos los commits hechos por miembros del equipo, sin contar los commits previos a nuestro fork.
+* **Commits**: todos los _commits_ hechos por miembros del equipo, sin contar los _commits_ previos a nuestro _fork_.
 * **LoC** (líneas de código): todas las líneas insertadas por cada miembro del equipo indivualmente y no las que ya existían.
 * **Test**: todos los test añadidos al proyecto por cada miembro del equipo individualmente.
-* **Issues**: todas las issues asignadas por miembro del equipo, incluyendo en las que participa como revisor y las de documentación.
+* **Issues**: todas las _issues_ asignadas por miembro del equipo, incluyendo en las que participa como revisor y las de documentación.
 * **Incremento**: principal/es incremento/s funcional/es del que se ha/hayan hecho cargo cada miembro del equipo del proyecto.
 
 ### **1.2 Integración con otros equipos**
@@ -74,9 +74,9 @@ Para lograr votar como administrador, un usuario deberá hacer login como superu
 
 ![image](https://user-images.githubusercontent.com/60976606/148803730-066bec7b-7267-4e16-95de-610755f956ba.png)
 
-Una vez se hayan añadido al censo los usuarios que vayan a votar, tendrán habilitado el voto desde "/booth/x/y" donde "x" es la ID de la votación e "y" es la ID de la primera pregunta de la votación. Cuando se decida terminar la votación, se accederá de nuevo a "/admin/voting/voting", se seleccionará la votación y se marcará en el menú desplegable la opción "Stop", una vez parada, podremos seleccionar la opción "Tally" dentro del desplegable para recontar los votos. Tras ejecutarse el recuento, saldrá un mensaje emergente en la parte superior de la página indicando las opciones de la votación que han recibido votos y los votos que ha recibido cada una, además, se recibirá un correo en el email asignado al usuario que inicia el recuento que contendrá el número total de votos que ha recibido la votación.
+Una vez se hayan añadido al censo los usuarios que vayan a votar, tendrán habilitado el voto desde _/booth/x/y_ donde _x_ es la _ID_ de la votación e _y_ es la _ID_ de la primera pregunta de la votación. Cuando se decida terminar la votación, se accederá de nuevo a _/admin/voting/voting_, se seleccionará la votación y se marcará en el menú desplegable la opción _Stop_, una vez parada, podremos seleccionar la opción _tally_ dentro del desplegable para recontar los votos. Tras ejecutarse el recuento, saldrá un mensaje emergente en la parte superior de la página indicando las opciones de la votación que han recibido votos y los votos que ha recibido cada una, además, se recibirá un correo en el _email_ asignado al usuario que inicia el recuento que contendrá el número total de votos que ha recibido la votación.
 
-Además, hemos implementado que al ir a la url "/visualizer/x" siendo "x" el ID de la votación, podremos ver qué porcentaje del censo a votado y el número de votos reales a tiempo real
+Además, hemos implementado que al ir a la url _/visualizer/x_ siendo _x_ el _ID_ de la votación, podremos ver qué porcentaje del censo a votado y el número de votos reales a tiempo real
 
 ![image](https://user-images.githubusercontent.com/60976606/148810638-d7c70fdf-3783-4447-85fc-3ef3673cdcca.png)
 
@@ -126,6 +126,8 @@ Una vez hecho el _push_ y observado que los cambios están presentes en la rama,
 A continuación de aceptarse la pull request, la issue pasará a la columna "Done", y la cerrará el miembro encargado de revisar la tarea.
 
 Tras haberse implementado los cambios en develop, y contener esta una versión de pre-producción, se sacará una rama release, donde si se producen bugs, se solucionarán y se integrará la rama en develop y en master.Tras comprobar que no hubiesen errores y está listo se mergeará a master siendo ya una versión de publicación. Si se detectan errores, se arreglarán creando una hotfix/X.Y.Z donde X Y Z es la versión de master que contenía el bug.
+
+Por último, en master se volverán a realizar pruebas de cobertura y se tendrá configurado el despliegue automático con Heroku (con la rama de develop-workflows, que estára actualizada en código), para que cuando todo termine sin errores se despliegue correctamente.
 
 ## **4. Entorno de desarrollo**
 
