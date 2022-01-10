@@ -442,4 +442,3 @@ Por ultimo, nos gustaría destacar, la utilidad de esta asignatura. Ya que es al
 
 Como posibles propuestas de mejora dentro de Decide:
 - Unificar el botón de Stop y Tally, ya que mayoritariamente cuando se para la votación se quiere hacer el recuento de esta.
-- Utilizar URLs mas acertadas para las APIS
