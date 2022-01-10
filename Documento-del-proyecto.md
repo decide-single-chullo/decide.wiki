@@ -435,8 +435,7 @@ Nos gustaría destacar el uso de _git_, que aunque al principio nos costase y no
 
 Respecto, al trabajo dentro del grupo hemos seguido el _pair programming_, que consistía en que un miembro de la pareja realizaba el incremento/incidencia y el otro miembro del grupo la revisaba, ya que es un modo que hemos utilizado en otras asignaturas y que nos ha resultado muy útil y fácil de aplicar.
 
-Creemos que el hecho de haber trabajo con un _framework_, como es _Django_, poco visto en la carrera, hubiera sido beneficioso para agilizar nuestra trabajo, 
-el haber tenido una clase en la que se nos explicase un poco su funcionamiento. Esto habría hecho que le hubiéramos tenido que dedicar algo menos a investigar y habernos dedicado mas tiempo a la gestión de la configuración y a la integración continua que creemos lo mas importante de 
+Creemos que el hecho de haber trabajo con un _framework_, como es _Django_, poco visto en la carrera, hubiera sido beneficioso para agilizar nuestro trabajo, el haber tenido una clase en la que se nos explicase un poco su funcionamiento. Esto habría hecho que le hubiéramos tenido que dedicar algo menos a investigar y habernos dedicado mas tiempo a la gestión de la configuración y a la integración continua que creemos lo mas importante de la asignatura,
 
 Por ultimo, nos gustaría destacar, la utilidad de esta asignatura. Ya que es algo diferente con respecto a las otras asignaturas que cursamos durante la carrera y permite iniciarnos en otra rama de la informática, como es _DevOps_, es decir la gestión de la configuración.
 
