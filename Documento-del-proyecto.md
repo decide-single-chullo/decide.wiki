@@ -183,7 +183,7 @@ Por último, para el que solo quisiera desplegar _decide_ en su máquina y no qu
 * git clone https://github.com/decide-single-chullo/decide.git para obtener el proyecto.
 * Luego, _cd decide_ y entramos en la carpeta _docker_ con _cd Docker_
 * Dentro de la carpeta hacemos _docker-compose up_
-* Cuando se ejecute el proyecto, accedemos a la línea de comandos del contenedor con el comando
+* Cuando esté levantado el contenedor, abrimos una nueva terminal y accedemos a la línea de comandos del contenedor con el comando:
 
 `docker exec -it decide_web sh`
 
