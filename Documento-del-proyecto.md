@@ -21,16 +21,16 @@ En general son las herramientas proporcionadas por la asignatura, el uso de esta
 
 **ACLARACIONES:**
 * ***<sub>1</sub>** Alejandro Baños González ha realizado commits desde dos distintos perfiles (alejandro y alebangon), ya que ha usado tanto la consola como una interfaz de git. Se le han sumado los commits a [alebangon](https://github.com/alebangon) (ver git log --oneline)
-* ***<sub>2</sub>** Tiene unos commits de más respecto a los compañeros debido a arreglos de incidencias previos a la entrega del M3 (heroku) y de sus tareas del M2 (bugfixes)
+* ***<sub>2</sub>** Manuel Bueno Gómez iene unos commits de más respecto a los compañeros debido a arreglos de incidencias previos a la entrega del M3 (heroku) y de sus tareas del M2 (bugfixes)
 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* Commits: todos los commits hechos por miembros del equipo, sin contar los commits previos a nuestro fork.
-* LoC (líneas de código): todas las líneas insertadas por cada miembro del equipo indivualmente y no las que ya existían.
-* Test: todos los test añadidos al proyecto por cada miembro del equipo individualmente.
-* Issues: todas las issues asignadas por miembro del equipo, incluyendo en las que participa como revisor y las de documentación.
-* Incremento: principal/es incremento/s funcional/es del que se ha/hayan hecho cargo cada miembro del equipo del proyecto.
+* **Commits**: todos los commits hechos por miembros del equipo, sin contar los commits previos a nuestro fork.
+* **LoC** (líneas de código): todas las líneas insertadas por cada miembro del equipo indivualmente y no las que ya existían.
+* **Test**: todos los test añadidos al proyecto por cada miembro del equipo individualmente.
+* **Issues**: todas las issues asignadas por miembro del equipo, incluyendo en las que participa como revisor y las de documentación.
+* **Incremento**: principal/es incremento/s funcional/es del que se ha/hayan hecho cargo cada miembro del equipo del proyecto.
 
 ### **1.2 Integración con otros equipos**
 Al tratarse de un proyecto de tipo _Single_, no procede.
