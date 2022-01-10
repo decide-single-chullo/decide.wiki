@@ -167,6 +167,12 @@ Estas dependencias nos permiten tanto desplegar en local como ser capaces de des
   * psql -c "create user decide with password 'decide'", para crear nuestro usuario.
   * psql -c "create database decidedb owner decide", para crear la base de datos asociada a nuestro usuario.
   * exit, para salir de _postgres_.
+* A continuación debemos declarar algunas variables necesarias para que la aplicación funcione correctamente, con los comandos:
+  * USER_MAIL='XXXX'
+  * USER_MAIL_PASSWORD='YYYY'
+  * export USER_MAIL
+  * export USER_MAIL_PASSWORD
+* _XXXX_ e _YYYY_ son valores que tendrán que proporcionar los alumnos debido a que no podemos poner credenciales en _github_ por obvias razones
 * Ahora, haremos _cd decide_ para entrar en la carpeta _decide_ donde se encuentra el archivo _manage.py_ y una vez dentro hacemos:
   * ./manage.py migrate, para realizar las migraciones necesarias a nuestra base de datos.
   * ./manage.py createsuperuser, que iniciará el proceso para crearnos un superusuario en la aplicación y poder acceder a la parte de administración de _django_. Rellenamos los campos que nos pide.
@@ -181,7 +187,7 @@ Por último, para el que solo quisiera desplegar _decide_ en su máquina y no qu
 
 `docker exec -it decide_web sh`
 
-* Dentro de la línea de comandos del contenedor declaramos las variables de entorno con los comandos, donde _XXXX_ e _YYYY_ son valores que tendrán que proporcionar los alumnos debido a que no podemos poner credenciales en _github_ por obvias razones:
+* Dentro de la línea de comandos del contenedor declaramos las variables de entorno con los comandos, donde _XXXX_ e _YYYY_ son valores que tendrán que proporcionar los alumnos debido ya que no podemos poner credenciales en _github_ por obvias razones:
 
 `USER_MAIL='XXXX'`
 
