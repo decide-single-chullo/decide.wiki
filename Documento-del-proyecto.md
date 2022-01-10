@@ -177,7 +177,18 @@ Por último, para el que solo quisiera desplegar decide en su máquina y no quie
 
 * git clone https://github.com/decide-single-chullo/decide.git para obtener el proyecto.
 * Luego, cd decide y entramos en la carpeta docker con cd Docker
-* Por último, dentro de la carpeta hacemos docker-compose up
+* Dentro de la carpeta hacemos docker-compose up
+* Cuando se ejecute el proyecto, accedemos a la línea de comandos del contenedor con el comando
+`docker exec -it decide_web sh`
+* Dentro de la línea de comandos del contenedor declaramos las variables de entorno con los comandos, donde XXXX e YYYY son valores que tendrán que proporcionar los alumnos debido a que no podemos poner credenciales en github por obvias razones:
+`USER_MAIL='XXXX'`
+`USER_MAIL_PASSWORD='YYYY'`
+`export USER_MAIL`
+`export USER_MAIL_PASSWORD`
+`./manage.py runserver`
+* Después de esto, el contenedor estaría totalmente listo con la aplicación corriendo
+
+
 
 
 ## **5. Gestión de incidencias**
