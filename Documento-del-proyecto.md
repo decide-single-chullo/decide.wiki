@@ -279,13 +279,13 @@ Hablando un poco más sobre las técnicas de diseño de pruebas que hemos estudi
 * 3. Errores conocidos (_error guessing_)
 * 4. Cobertura _CRUD_
 
-Hemos tenido en cuenta el uso de **Particiones equivalentes** gracias al cual hemos aplicado "_inputs_" de datos divididos en grupos con un total similar comportamiento durante el _testing_, es decir cada una de las subdivisiones de estos conjuntos funcionan igual que las otras subdivisiones, y favoreciendo a acotar mucho el número de tests a realizar ya que es suficiente con utilizar uno de cada grupo de cada "partición equivalente" para probar su funcionamiento.
+Hemos tenido en cuenta el uso de **_Particiones equivalentes_** gracias al cual hemos aplicado "_inputs_" de datos divididos en grupos con un total similar comportamiento durante el _testing_, es decir cada una de las subdivisiones de estos conjuntos funcionan igual que las otras subdivisiones, y favoreciendo a acotar mucho el número de tests a realizar ya que es suficiente con utilizar uno de cada grupo de cada "partición equivalente" para probar su funcionamiento.
 
 Para el caso de los **_Valores límites_**, cuyo nombre es bastante descriptivo y tiene bastante relación con la técnica de **Particiones equivalentes**, ya que va enfocada en poner interés en probar valores límites dentro de un rango de valores a probar, o valores disponibles a tener en cuenta. Esta técnica a la hora de idear y construir _tests_ ayuda a reducir el tiempo de creación de _tests_ y de hacer _tests_ justos pero cubriendo lo necesario.
 
 De la técnicas más usadas en experiencias en otros proyectos, se encuentra **_Error guessing_**, una técnica que se define como utilizar la intuición o, la experiencia previa, en errores conocidos que son muy usuales en tipos de proyectos con los que nos enfrentamos en nuestra carrera. Por ejemplificar esta técnica, podemos destacar la comprobación de divisiones entre 0, hacer _submit_ de valores no permitidos o hacer _upload_ de archivos no permitidos, entre otras.
 
-Por último, en la técnica de la _Cobertura CRUD_, teniendo en cuenta que hemos realizado tests sobre incrementos o funcionalidades que hemos añadido en decide, los miembros que han realizado incrementos que suponen cambios en modelos o cambios en como se realizan operaciones CRUD, ha realizado su tests teniendo en cuenta la importacia de probar toda la linea de cobertura de _CREATE_, _READ/RETRIEVE_, _UPDATE_ Y _DELETE_.
+Por último, en la técnica de la _**Cobertura CRUD**_, teniendo en cuenta que hemos realizado tests sobre incrementos o funcionalidades que hemos añadido en decide, los miembros que han realizado incrementos que suponen cambios en modelos o cambios en como se realizan operaciones CRUD, ha realizado su tests teniendo en cuenta la importacia de probar toda la linea de cobertura de _CREATE_, _READ/RETRIEVE_, _UPDATE_ Y _DELETE_.
 
 En lineas generales son las técnicas que más en cuenta hemos tenido a la hora de idear tests y en los debates en reuniones cuando existian dudas a la hora de como afrontar la creación de tests, para hacerlos más eficientes respecto al tiempo que se invierte en ellos.
 
