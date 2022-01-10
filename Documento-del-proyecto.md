@@ -54,7 +54,7 @@ En este gráfico se puede observar la distribución de los módulos. A continuac
 * **Store (Almacenamiento)**: La función de este es almacenar los votos cifrados en una base de datos donde se crea la relación entre votante y voto para poder controlar, sin saber qué se ha votado, quién ha votado y quién no.
 * **Mixnet (Recuento)**: Se encarga de la parte criptográfica de la votación, genera claves compartidas para poder cifrar los votos. Es el proceso se separan votante y voto de forma que cuando se obtengan todos los votos no se sepa quién votó qué.
 * **Postproc (Post-procesado)**: Después de realizar el recuento se obtiene una lista de números que debe traducirse en una lista al resultado de la votación. También se encarga de aplicar otras reglas a los resultados.
-* **Visualizer (Visualización)**: Es el que se encarga de mostrar los datos obtenidos de forma entendible, en gráficas, tablas… También se encarga de generar las diferentes salidas de los resultados.
+* **Visualizer (Visualización)**: Es el que se encarga de mostrar los datos obtenidos de forma entendible en una tabla, también se encarga de generar las diferentes salidas de los resultados y mostrar el estado de la votación.
 
 Toda esta información sobre el sistema Decide ha sido obtenida de la siguiente [fuente](https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md).
 
