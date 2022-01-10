@@ -3,7 +3,8 @@ Nuestro objetivo como proyecto single era mejorar e implementar nuevas funcional
 
 Nuestro grupo, al ser de proyecto tipo single, se ha centrado en seguir las directrices de la guía de la wiki de la asignatura para saber como afrontar los incrementos y la gestión general. Las funcionalidades que hemos añadido en nuestros incrementos se verán con más detalle en la descripción del sistema.
 
-Las herramientas que hemos utilizado para el desarrollo continuo son GitHub Actions, Codacy para calidad del código, Heroku para el despligue, GitHub para el repositorio y la organización de tareas y Clockify para medir el tiempo. En general son las herramientas proporcionadas por la asignatura, El uso de estas y su gestión se ven en los siguientes puntos. 
+Las herramientas que hemos utilizado son: para la integración continua, _GitHub Actions_, para calidad del código _Codacy_,para el despligue _Heroku_,para el repositorio de código y la organización de tareas, _GitHub_, y para la medición de los tiempos dedicados a cada tarea, _Clockify_.
+En general son las herramientas proporcionadas por la asignatura, el uso de estas y sus distintas gestiones se tratan más a fondo en el resto de la _Wiki_. 
 
 ### **1.1 Indicadores del proyecto**
 
